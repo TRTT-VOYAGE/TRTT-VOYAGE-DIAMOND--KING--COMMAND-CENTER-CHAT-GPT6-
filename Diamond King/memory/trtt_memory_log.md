@@ -1733,3 +1733,27 @@ Policy: append-only; preserve all earlier entries.
 - **Safety:** No secrets, credentials, repository contents through the adapter, writes to target repositories, workflow dispatches, publishing, Telegram delivery or production deployment.
 - **GitLab/Blogger/Telegram:** NOT TESTED.
 - **Marker:** trtt-dr-dk-autonomous-capability-contract-readonly-adapter-20261128
+
+
+## 2026-11-28 — GO: Contract-Aware Central Router v2
+- **Timestamp:** 2026-11-28, Europe/Rome (exact minute not captured).
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger summary:** Owner sent the short trigger `GO`, authorizing the next previously proposed stage: connect the Sovereign OS central router to provisional repository capability contracts and the read-only GitHub metadata adapter.
+- **GitHub-first inspection:** Re-fetched Sovereign OS repository metadata, router implementation/tests, read-only adapter/tests, workflow, router documentation, capability-contract documentation, two pilot contracts and the repository registry. Confirmed the three core records are listed with `inspect` and `dry_run`, while their contracts remain `not_enrolled` and runtime disabled.
+- **Decision:** Implement contract-aware metadata-only inspection for exact registered repositories with a matching contract. Keep `dry_run` policy-only. No target content reads, auth tokens, writes, workflow dispatch, publishing, Telegram or production deployment.
+- **Feature branch:** `feature/drdk-contract-aware-router-v2-20261128`; memory mirror branch: `feature/memory-contract-aware-router-v2-20261128`.
+- **Verification:** Source inspection PASS. Router implementation, tests, workflow update and PR/CI/merge verification pending.
+- **GitLab/Blogger/Telegram:** NOT TESTED.
+- **Marker:** trtt-dr-dk-contract-aware-router-v2-20261128
+
+
+## 2026-11-28 — Contract-Aware Central Router v2 result
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger:** GO.
+- **Implementation:** PR #5 in `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` upgraded `inspect` to require one exact registry record and exactly one matching capability contract, then use the unauthenticated GET-only adapter for public repository metadata. `dry_run` remains policy-only.
+- **Safety controls:** Rejects missing/duplicate contracts, unsafe global gates, missing metadata capability, enabled runtime and mismatched returned repository identity. No credentials, source contents, issues, PRs, Actions or secrets are read. No writes, dispatch, publishing, Telegram or deployment.
+- **Verification:** GitHub Actions run 46175029916 completed SUCCESS. Job log confirms 17 unit tests ran and all passed. PR #5 re-fetched closed/merged; merge SHA `ad3f9ff7792fb39f24f7e898b9be6ed9aec23b82`. All four changed files re-read from main.
+- **Live adapter/API invocation:** NOT TESTED. The PR workflow ran unit tests; its manual workflow_dispatch branch was skipped.
+- **Memory:** Trigger and result are appended here and mirrored in `trttmagic.html`; post-merge verification pending.
+- **GitLab/Blogger/Telegram:** NOT TESTED.
+- **Marker:** trtt-dr-dk-contract-aware-router-v2-result-20261128
