@@ -1827,3 +1827,21 @@ Policy: append-only; preserve all earlier entries.
 - **GitLab:** Exact project searches for Sovereign OS and Command Center returned zero projects; mirror NOT TESTED and no new project created.
 - **Blogger/Telegram:** NOT TESTED; no draft or delivery.
 - **Marker:** trtt-dr-dk-batch01-metadata-complete-20261128
+
+
+---
+
+## Entry — 2026-11-28 — DR-DK Unified Local Diamond Brain Starter
+
+- **Timestamp:** 2026-11-28 20:xx Europe/Rome (exact minute not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner requested one integrated DR-DK OS starter containing main.py, diamond_brain.py, app.jsx and README.md, combining React, VS Code, LangChain and Ollama, with mobile-first/no-install guidance and Ollama Llama 3 prepared.
+- **Architecture decision:** Keep upstream React, VS Code, Ollama and LangChain repositories independent; integrate their responsibilities through a browser UI, local Python gateway, Ollama HTTP API and optional LangChain ChatOllama adapter. Do not copy/physically merge upstream repositories with different histories, licenses and build systems.
+- **Repository reconnaissance:** Main OS exists at TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS. Canonical upstream metadata fetched for react/react, microsoft/vscode, ollama/ollama and langchain-ai/langchain. Three supplied TRTT module paths under TRTT-VOYAGE (DR-DK-DIAMOND-BRAIN, DR-DK-CRYPTAL/DR-DK-CRYSTAL, DR-DK-NEURAL-CORE) returned 404 and remain NOT VERIFIED.
+- **Main OS implementation PR:** https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/9 — branch feature/drdk-unified-local-brain-starter-20261128. Added main.py, diamond_brain.py, app.jsx, index.html, tests/test_diamond_brain.py, .github/workflows/local-brain-ci.yml and an additive README section. PR is OPEN at memory-entry time; not merged.
+- **Implementation:** main.py uses Python standard library and binds only to 127.0.0.1. diamond_brain.py uses LangChain Ollama if installed, otherwise direct Ollama HTTP. index.html + app.jsx provide a React UI and browser-only demonstration. Llama 3 requires Ollama runtime and model download. GitHub Pages does not run Python or host local inference.
+- **No-install boundary:** Static UI can be published to GitHub Pages without installing software on the phone. Real local inference still requires a host running Ollama and Python gateway. Optional LangChain package is not required for the direct HTTP fallback.
+- **Safety:** No secrets accessed, no external repository writes, no upstream code copied, no target enrollment, no production deployment, no Blogger publication, no Telegram send. GitHub Pages not deployed; Ollama model not downloaded or executed.
+- **Verification:** Repository metadata and source files were read back from feature branch. PR mergeable was true at latest read; no workflow runs were returned for the latest head SHA at memory-entry time. Python unit tests, JSX CI, browser runtime, Android physical testing and actual Ollama inference remain NOT TESTED.
+- **Files changed in this memory update:** append-only memory log and additive command-center HTML trace on this feature branch.
+- **Next action:** Wait for CI evidence on PR #9; re-fetch exact head SHA and mergeability before considering routine merge. After merge, read back files. Then separately configure Pages only if authorized and verify a real Ollama host before claiming AI inference works.
