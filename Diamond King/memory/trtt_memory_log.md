@@ -1814,3 +1814,16 @@ Policy: append-only; preserve all earlier entries.
 - **Verification at trigger:** Core-03 pilot verified successful: 17 unit tests and three metadata jobs passed; PR #6 merged. Batch-01 requests and workflow are not yet executed.
 - **Safety:** No secrets accessed; no target contents or workflows executed; no writes, enrollment, publishing, Telegram, production deployment, DNS or security settings changes.
 - **Marker:** trtt-dr-dk-batch01-metadata-trigger-20261128
+
+
+## Completion addendum — Batch-01 Operations Metadata Reconnaissance — 2026-11-28
+
+- **Sovereign OS PR #7:** merged; merge SHA ce96c29f39f0fc131cd8f812fecc024bab8e175a. Added six provisional GET-only contracts and fixed-matrix metadata workflow.
+- **Actions:** Batch-01 run 46177152098 SUCCESS — all six jobs PASS. Router unit-test run 46177152104 SUCCESS. Evidence contracts PR #8 merged; merge SHA 0c7de5bef945b8ea2da02171a3b8150f400b29da. Post-merge read-back PASS for all six contracts and both workflows.
+- **Verified public metadata:** TRTTVOYAG-BLOG ID 1475148501; Cocvghuj-trtt-news-bot ID 1397728099; newspaper-bot-tg ID 1475777131; trtt-voyage-affiliate-compass ID 1474706490; trttvoyage-smart-invoice-saas ID 1475402329; trtt-ai ID 1474962096. All returned default branch main, visibility public, archived=false, decision READ_ONLY_METADATA_FETCHED.
+- **Evidence update:** PR #8 records the metadata in each contract with repository_metadata_fetched=true. All six remain contract_status=provisional_read_only, enrollment_status=not_enrolled, runtime_enabled=false; source_contents_reviewed=false; provenance/license/security review not complete.
+- **Retry note:** A later repeat of the six-job workflow hit GitHub HTTP 403 rate limit on affiliate-compass; only that failed job was rerun and passed. Final retry run 46177408094 had all six jobs SUCCESS. An incidental Core-03 workflow triggered by broad contracts/** filters hit HTTP 403 rate limit on abu-taher; workflow path filters were narrowed to contracts/core/**, preventing Batch-01 contract updates from repeatedly invoking Core-03.
+- **Security boundary:** Metadata GET did not read source contents or execute any target workflow. Cocvghuj-trtt-news-bot and newspaper-bot-tg remain security_review_required; metadata success is not security/provenance/license approval or enrollment. Blogger live publishing and Telegram remain disabled.
+- **GitLab:** Exact project searches for Sovereign OS and Command Center returned zero projects; mirror NOT TESTED and no new project created.
+- **Blogger/Telegram:** NOT TESTED; no draft or delivery.
+- **Marker:** trtt-dr-dk-batch01-metadata-complete-20261128
