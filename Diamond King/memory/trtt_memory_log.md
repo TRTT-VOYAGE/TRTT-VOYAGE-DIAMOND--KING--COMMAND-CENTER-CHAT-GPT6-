@@ -2122,3 +2122,27 @@ Policy: append-only; preserve all earlier entries.
 - **Next:** Wait for CI completion, re-fetch PR head and mergeability, inspect diff, then merge if all required checks pass; read back all eight files. GitLab mirroring and live commerce/distribution remain unverified/not performed.
 - **File changes:** Append-only memory entry and HTML mirror marker; no prior memory history overwritten.
 - **Verification:** Memory PR and post-merge read-back pending.
+
+
+## 2026-11-28 — STAGE 5 PARTNER OFFER VERIFICATION INTAKE
+
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner sent `Start stage 5`.
+- **GitHub-first inspection:** Re-fetched Sovereign OS, TRTT Blog and memory repositories. Confirmed Stage 5 commerce foundation PR #19 is merged to Sovereign OS main at `8574c3c6b6a9878b0f4717483bf7819f57f0b59c`; its CI had completed SUCCESS and its eight files were read back.
+- **Source review:** TRTT Blog `data/travelpayout-partners.json` declares 43 source entries, 40 active-catalogue entries and three excluded GigSky entries. The source register says partner redirect/campaign status is not independently verified. `data/amazon-picks.json` contains six Owner-supplied items and forbids URL changes without Owner approval. Neither source file was modified or auto-imported.
+- **Decision:** Build a separate evidence-intake gate. Owner-supplied URLs remain pending; a verified offer requires provider-official or affiliate-dashboard evidence, a timezone-aware timestamp no older than 30 days, and a reviewer. No price, commission, availability, campaign approval or eligibility is inferred.
+- **Files added on Sovereign OS feature branch:** `schemas/partner-offer-evidence.schema.json`, `examples/partner-offer-evidence.json` (empty), `scripts/partner_offer_intake.py`, `tests/test_partner_offer_intake.py`, `docs/PARTNER-OFFER-VERIFICATION-WORKFLOW-V1.md`; commerce CI workflow extended.
+- **Sovereign OS PR:** #20 — https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/20. Branch `feature/drdk-partner-offer-verification-v1-20261128`; head `043cc832376ebe943109d27d7b508e2e716a911e`. PR open, mergeable; not merged.
+- **CI:** Commerce Distribution CI run `46195923420` SUCCESS. Compile, full unit test suite, empty commerce catalogue validation and empty partner evidence intake validation all PASS. Other PR workflows also passed except one unrelated Core-03 metadata GET job for the memory repository; that failed job was re-run and its final outcome remains pending verification at this entry.
+- **Safety:** Validator is offline-only; no HTTP requests or affiliate-account checks. No partner URLs imported, no Amazon URL changes, no prices/commissions invented, no payment, analytics collection, Blogger publication, Telegram send, GitLab write, secrets or production deployment.
+- **Memory files:** This entry and matching HTML trace are appended on a feature branch; memory PR and post-merge read-back pending.
+- **Next:** Verify the Core-03 retry and all PR checks; inspect and merge PR #20 only if checks are successful and the exact head remains unchanged. Then prepare the next draft-first distribution substage.
+
+
+## 2026-11-28 — STAGE 5 PARTNER OFFER INTAKE RESULT
+
+- **Sovereign OS PR #20:** MERGED; merge SHA `c259ce42b1bf6e59397615af72455be7c973e027`.
+- **Checks:** Commerce Distribution CI run `46195923420` SUCCESS. All six workflow runs on the exact PR head completed SUCCESS after retrying the unrelated Core-03 metadata GET job; retry attempt 2 succeeded. Commerce job steps: compile both validators, full unit test suite, validate empty commerce catalogue and empty partner evidence intake — all SUCCESS.
+- **Post-merge verification:** All six changed files fetched from Sovereign OS `main` and matched the reviewed branch blob SHAs. Files: workflow, verification workflow docs, empty evidence example, JSON schema, Python validator and unit tests.
+- **Memory status:** This outcome addendum is appended to the same feature branch; PR and final read-back pending.
+- **No external side effects:** GitLab mirror, live partner-account checks, Blogger draft creation, Blogger live publishing, payments, analytics collection and Telegram delivery remain NOT TESTED/not performed.
