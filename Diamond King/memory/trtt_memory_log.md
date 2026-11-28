@@ -1884,3 +1884,16 @@ Policy: append-only; preserve all earlier entries.
 - **Changes:** This entry and matching HTML trace are appended only; no prior memory history or application source modified.
 - **Safety:** No site settings, backend, secrets, paid services, deployment configuration, Blogger, Telegram, GitLab, or production source changed.
 - **Status:** Source-level responsive review PASS; live mobile rendering NOT VERIFIED; Android physical test NOT VERIFIED.
+
+
+## Entry — 2026-11-28 — DR-DK Mobile UI Fix
+
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger:** Owner sent `FIX MOBILE UI` after source-level mobile review.
+- **GitHub-first inspection:** Re-fetched DR-DK-SOVEREIGN-AI-OS main and reviewed `index.html`, `app.jsx`, `README.md`, and the local-brain CI workflow. Existing layout had a viewport tag and fluid shell but no explicit narrow-screen breakpoints, long-content wrapping rules, safe-area viewport fit, or touch-target sizing.
+- **Decision:** Apply a minimal static HTML/CSS-only mobile hardening patch. Preserve app logic, backend, dependencies, and deployment settings.
+- **Application change:** On feature branch `feature/drdk-mobile-ui-fix-20261128`, update `index.html`: add `viewport-fit=cover`; constrain root/layout children against narrow-screen overflow; enable long text wrapping; use min-width-safe form layout; set textarea to 16px minimum font size and a usable minimum height; set 44px button touch target; add responsive spacing and breakpoints at 600px and 360px; improve message panel scroll behavior.
+- **Files not changed:** `app.jsx`, `main.py`, Ollama configuration, secrets, GitHub Pages workflow, repository settings.
+- **Verification at entry time:** Source patch committed to feature branch (commit `47139c3fc62610f8fe9796b96808e606f8c3279e`). Branch read-back, static checks, CI, PR review/merge, and post-merge read-back pending. Actual Android/browser rendering remains NOT VERIFIED; no paid browser service used.
+- **Safety:** No backend, secret, account/security, DNS, production setting, Blogger, Telegram, or GitLab action.
+- **Next:** Run source-level/static checks, open a PR, verify required checks, merge only if clean, and read back merged files.
