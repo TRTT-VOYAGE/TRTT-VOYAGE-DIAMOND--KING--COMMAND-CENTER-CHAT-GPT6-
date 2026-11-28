@@ -1870,3 +1870,17 @@ Policy: append-only; preserve all earlier entries.
 - **Runtime boundary:** Only static repository files are deployed. Python gateway and Ollama model/runtime are not hosted by GitHub Pages. React/Babel are loaded from public CDN.
 - **GitLab:** Exact search for `DR-DK-SOVEREIGN-AI-OS` returned no matching project; mirror NOT TESTED.
 - **Blogger/Telegram:** Not in scope; no draft or message sent.
+
+
+## Entry — 2026-11-28 — DR-DK Mobile UI Verification Trigger
+
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger:** Owner requested `VERIFY MOBILE UI` for the deployed DR-DK SOVEREIGN AI OS GitHub Pages interface.
+- **GitHub-first inspection:** Read current main versions of `index.html`, `app.jsx`, `main.py`, `README.md`, and `.github/workflows/deploy-pages.yml`. Repository remains public; default branch main.
+- **Source review findings:** Viewport meta tag present; centered max-width 900px shell with 16px outer padding; heading uses CSS `clamp()`; textarea width 100% and border-box; panels use responsive natural flow. UI includes status badge, chat panel, and integrated components list. No explicit media query or automated viewport test is present in the source.
+- **Live browser QA:** Attempted read-only multi-viewport browser check at 320px, 360px, and 390px. Browser automation did not start because the connected TinyFish wallet balance was negative; no paid top-up was made (free-only project rule). A direct web fetch of the Pages URL was also inaccessible through the available web reader. Therefore rendered viewport behavior, horizontal overflow, CDN availability, and Android physical-device behavior are **NOT VERIFIED**.
+- **Technical assessment:** Static CSS/source review indicates a fluid layout, but cannot establish a mobile PASS without actual browser rendering. React and Babel load from unpkg CDN, so the interface depends on network/CDN availability.
+- **Memory PR:** Prior Pages deployment evidence PR #152 was re-fetched; CodeQL run `46182622999` completed SUCCESS; exact head SHA `94803e56b76f29e914c1b6fff9e48ff6e3c9afff` remained unchanged; PR #152 merged as `bafb76a7f21c09c51a4fc64b770365d0745155f4`.
+- **Changes:** This entry and matching HTML trace are appended only; no prior memory history or application source modified.
+- **Safety:** No site settings, backend, secrets, paid services, deployment configuration, Blogger, Telegram, GitLab, or production source changed.
+- **Status:** Source-level responsive review PASS; live mobile rendering NOT VERIFIED; Android physical test NOT VERIFIED.
