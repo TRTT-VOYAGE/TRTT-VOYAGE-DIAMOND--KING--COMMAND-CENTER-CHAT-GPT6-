@@ -1955,3 +1955,12 @@ Policy: append-only; preserve all earlier entries.
 - **Actions:** No repository visibility, code, permissions, secrets, workflow, deployment, DNS, Blogger or Telegram settings changed. No public/private conversion attempted. GitLab backup not checked in this stage.
 - **Verification:** Repository visibility **PASS** (GitHub metadata); licensing and full repository exposure audit **NOT TESTED**.
 - **Memory marker:** `trtt-dr-dk-public-code-privacy-guidance-20261128`.
+
+
+## DR-TRTT-OPS-001 — PRIVATE ENGINE CONSOLIDATION PROPOSAL — 2026-11-28
+- **Trigger:** Owner proposed consolidating all DR-DK engines into the assumed-private Diamond King repository and leaving the other repositories public with README landing pages.
+- **GitHub-first verification:** Queried GitHub metadata for 13 known TRTT-VOYAGE repositories, including `trttvoyage-diamond-king-chatgpt-6` and `DR-DK-SOVEREIGN-AI-OS`. All 13 returned visibility **PUBLIC**, including the presumed private memory/control repository. Therefore the premise that the known Diamond King repository is private is **NOT CORRECT** based on current metadata.
+- **Proposal assessment:** A private master repository plus public documentation/showcase repositories is a sound target architecture, subject to ownership, license, dependency, Pages/Actions, secrets, and history review. Do not delete, overwrite, or make existing repositories private as part of this proposal without a separate approved migration plan. Previously cloned/forked public code cannot be recalled by changing visibility.
+- **Decision:** No repository created, transferred, made private/public, or modified in this stage. No engine code copied. Recommend first identify/create an actually private master repository, then inventory each engine's source, dependencies, licenses, workflows, Pages deployment, secrets references and external consumers; migrate in controlled batches and retain public README landing pages only after validating their links and required public artifacts.
+- **Verification:** Visibility metadata **PASS** for the 13 named repositories; full organization inventory and private-repository availability **NOT TESTED**. No GitLab sync attempted in this stage.
+- **Memory marker:** `trtt-dr-dk-private-engine-consolidation-proposal-20261128`.
