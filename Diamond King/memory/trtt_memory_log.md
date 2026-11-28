@@ -2109,3 +2109,16 @@ Policy: append-only; preserve all earlier entries.
 - **Limits:** No live SaaS backend, database/auth/billing, arbitrary model-generated code, hosted runner, browser/device QA, commercial validation, deployment or publishing. Those require separate reviewed integrations and gates.
 - **Next roadmap:** Stage 5 Commerce & Distribution and Stage 6 Scale & Sovereign Operations remain outstanding; do not mark complete.
 - **Memory status:** This outcome entry and HTML mirror append are committed on a feature branch; PR and post-merge read-back pending.
+
+## 2026-11-28T23:05:00+01:00 — STAGE 5 COMMERCE & DISTRIBUTION STARTED
+
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner asked whether Stage 5 should begin; execution started.
+- **GitHub:** Opened Sovereign OS PR #19, `feature/drdk-commerce-distribution-v1-20261128`, head `34bd4692af433a0f0624896fc771434e9089f566`. Eight files added: commerce product schema, local catalogue validator/static page renderer, empty example catalogue, tests, readiness documentation, support/onboarding template, analytics event contract, and CI workflow.
+- **Scope:** Offline catalogue validation and static product-page generation; only approved entries are eligible. HTTPS destination checks, affiliate disclosure requirement, price freshness timestamp, duplicate ID rejection, safe HTML escaping, and no-overwrite behavior.
+- **Privacy/safety:** Analytics event taxonomy is documentation only; analytics disabled. No payment processing, checkout, Blogger publishing, Telegram send, credentials, or production deployment.
+- **CI status:** PR #19 open and mergeable. Commerce Distribution CI run `46194585162` was in progress at memory-record time; do not claim PASS until completed SUCCESS.
+- **Other runs:** Router, engine foundation, core metadata and local brain workflows were also in progress at memory-record time.
+- **Next:** Wait for CI completion, re-fetch PR head and mergeability, inspect diff, then merge if all required checks pass; read back all eight files. GitLab mirroring and live commerce/distribution remain unverified/not performed.
+- **File changes:** Append-only memory entry and HTML mirror marker; no prior memory history overwritten.
+- **Verification:** Memory PR and post-merge read-back pending.
