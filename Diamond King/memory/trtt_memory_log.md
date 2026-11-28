@@ -1964,3 +1964,11 @@ Policy: append-only; preserve all earlier entries.
 - **Decision:** No repository created, transferred, made private/public, or modified in this stage. No engine code copied. Recommend first identify/create an actually private master repository, then inventory each engine's source, dependencies, licenses, workflows, Pages deployment, secrets references and external consumers; migrate in controlled batches and retain public README landing pages only after validating their links and required public artifacts.
 - **Verification:** Visibility metadata **PASS** for the 13 named repositories; full organization inventory and private-repository availability **NOT TESTED**. No GitLab sync attempted in this stage.
 - **Memory marker:** `trtt-dr-dk-private-engine-consolidation-proposal-20261128`.
+
+
+## 2026-11-28T20:26:22.617Z — trtt-dr-dk-one-shot-ecosystem-rebuild-master-prompt-20261128
+- Project: DR-TRTT-OPS-001 / DR-DK SOVEREIGN AI OS
+- Trigger summary: Owner requests one consolidated master prompt to audit, reorganize and rebuild all TRTT repositories and Blogger theme, then build market-ready apps and themes; English-only public-facing system; remove unrelated third-party branding where legally permissible; preserve the owner's own brand and authorship.
+- Decisions: Prepare a single comprehensive execution brief; inventory all accessible repositories before changes; define a unified architecture and dependency map; audit Blogger theme and publishing setup; redesign brand/UI in English; prioritize working site/theme and mobile usability; then build and validate apps/themes for release. Preserve Git history and append-only records. Do not erase legitimate third-party copyright, license notices, attribution, or upstream authorship. Do not transfer ownership, rename repositories, change visibility, overwrite production Blogger theme, publish live, alter DNS/secrets/security, or deploy production without the required explicit authorization and verified rollback plan.
+- File changes: Only this append-only memory entry and its HTML mirror are proposed in this PR; no product repositories or Blogger settings changed.
+- Verification: Trigger recorded; full repo inventory, theme audit, redesign, application build, release and marketplace publication NOT TESTED. Await one-shot master trigger.
