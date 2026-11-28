@@ -1785,3 +1785,17 @@ Policy: append-only; preserve all earlier entries.
 - **Enrollment/runtime:** All three contracts remain provisional_read_only and not_enrolled; runtime disabled. No target contents, secrets or write endpoints accessed.
 - **GitLab/Blogger/Telegram:** NOT TESTED.
 - **Marker:** trtt-dr-dk-core-metadata-pilot-result-20261128
+
+
+## Completion addendum — Live Read-Only Metadata Pilot — Core-03 — 2026-11-28
+
+- **Sovereign OS PR:** #6 merged; merge SHA 661858ea8537f0fb43f6fcbb979b99d9d24219c8. Post-merge read-back PASS for the pilot workflow, router workflow path filter and direct CLI import fix.
+- **Final feature head:** 9aa941561cd004adaf090da3ee30ea79ccf20545.
+- **CI:** GitHub Actions run 46176281016 SUCCESS; 17 unit tests PASS. Pilot run 46176281020 SUCCESS; its unit-test job and all three public metadata jobs completed SUCCESS.
+- **Live metadata evidence:** Unauthenticated GET only. DR-DK-SOVEREIGN-AI-OS — repository ID 1475803227, default branch main, public, not archived. trttvoyage-diamond-king-chatgpt-6 — repository ID 1471727658, default branch main, public, not archived. abu-taher — repository ID 529331693, default branch main, public, not archived. Every job returned READ_ONLY_METADATA_FETCHED; target_write_performed=false; secrets_accessed=false; runtime_enabled=false; enrollment_status=not_enrolled.
+- **Defect/fix:** First smoke attempt exposed direct-file Python package import failure. Router now inserts its repository root into sys.path before importing the adapter. Subsequent 3-repository pilot passed.
+- **Memory:** Trigger/result PR #146 merged; merge SHA 5e90ed828c38239df9501a38e406863ae173c504. This completion addendum is being appended separately to preserve append-only history.
+- **GitLab:** Searches for exact Sovereign OS and Command Center project names returned no matching projects. Mirror NOT TESTED; no unrelated project created or modified.
+- **Blogger/Telegram:** NOT TESTED; not part of this pilot.
+- **Safety:** No repository enrollment, runtime activation, target contents read, secrets accessed, writes, cross-repository dispatch, publishing, Telegram, production deployment, DNS or security settings changes.
+- **Marker:** trtt-dr-dk-core-metadata-pilot-complete-20261128
