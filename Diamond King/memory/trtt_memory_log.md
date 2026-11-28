@@ -1733,3 +1733,15 @@ Policy: append-only; preserve all earlier entries.
 - **Safety:** No secrets, credentials, repository contents through the adapter, writes to target repositories, workflow dispatches, publishing, Telegram delivery or production deployment.
 - **GitLab/Blogger/Telegram:** NOT TESTED.
 - **Marker:** trtt-dr-dk-autonomous-capability-contract-readonly-adapter-20261128
+
+
+## 2026-11-28 — GO: Contract-Aware Central Router v2
+- **Timestamp:** 2026-11-28, Europe/Rome (exact minute not captured).
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger summary:** Owner sent the short trigger `GO`, authorizing the next previously proposed stage: connect the Sovereign OS central router to provisional repository capability contracts and the read-only GitHub metadata adapter.
+- **GitHub-first inspection:** Re-fetched Sovereign OS repository metadata, router implementation/tests, read-only adapter/tests, workflow, router documentation, capability-contract documentation, two pilot contracts and the repository registry. Confirmed the three core records are listed with `inspect` and `dry_run`, while their contracts remain `not_enrolled` and runtime disabled.
+- **Decision:** Implement contract-aware metadata-only inspection for exact registered repositories with a matching contract. Keep `dry_run` policy-only. No target content reads, auth tokens, writes, workflow dispatch, publishing, Telegram or production deployment.
+- **Feature branch:** `feature/drdk-contract-aware-router-v2-20261128`; memory mirror branch: `feature/memory-contract-aware-router-v2-20261128`.
+- **Verification:** Source inspection PASS. Router implementation, tests, workflow update and PR/CI/merge verification pending.
+- **GitLab/Blogger/Telegram:** NOT TESTED.
+- **Marker:** trtt-dr-dk-contract-aware-router-v2-20261128
