@@ -1845,3 +1845,16 @@ Policy: append-only; preserve all earlier entries.
 - **Verification:** Repository metadata and source files were read back from feature branch. PR mergeable was true at latest read; no workflow runs were returned for the latest head SHA at memory-entry time. Python unit tests, JSX CI, browser runtime, Android physical testing and actual Ollama inference remain NOT TESTED.
 - **Files changed in this memory update:** append-only memory log and additive command-center HTML trace on this feature branch.
 - **Next action:** Wait for CI evidence on PR #9; re-fetch exact head SHA and mergeability before considering routine merge. After merge, read back files. Then separately configure Pages only if authorized and verify a real Ollama host before claiming AI inference works.
+
+
+## Entry — 2026-11-28 20:41 Europe/Rome (UTC+01:00) — DR-DK GitHub Pages Publish Trigger
+
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger summary:** Owner sent `PUBLISH PAGES` for the unified DR-DK Sovereign OS browser interface.
+- **Repository inspection:** Confirmed `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` is public, default branch `main`, and includes `index.html`, `app.jsx`, Python gateway, and local-brain CI. No Pages deployment workflow existed at inspection.
+- **Decision:** Publish only the static browser interface via GitHub Pages. Do not expose or deploy Python `main.py`, local Ollama endpoint/model, secrets, or any local runtime. Preserve existing files; add a least-privilege Pages workflow on a feature branch and PR.
+- **Technical boundary:** The current HTML loads React/Babel from public CDN; Pages serves the UI only. Browser UI without local gateway remains demo/unavailable mode. Actual inference requires the Python gateway and Ollama on the same local device.
+- **Changes:** Proposed additive `.github/workflows/deploy-pages.yml`; no source files or existing workflows overwritten.
+- **Verification at memory entry:** Repository and relevant source files read from main. Pages settings, deployment run, and public URL are not yet verified. Memory and HTML append-only PR in progress.
+- **Safety:** No secrets, target repositories, GitLab, Blogger, Telegram, DNS, account security, or destructive operations touched.
+- **Status:** GitHub source inspection PASS; Pages deployment NOT TESTED at entry creation.
