@@ -1908,3 +1908,17 @@ Policy: append-only; preserve all earlier entries.
 - **Browser/Android:** No live browser or physical Android viewport test was completed. Visual overflow, actual rendering at 320/360/390px, CDN behavior, and Pages redeployment are NOT VERIFIED.
 - **Safety:** No backend, secrets, account/security settings, DNS, production configuration, Blogger draft/live publish, or Telegram distribution changed.
 - **Result:** Source/CI/mobile CSS patch PASS; real mobile rendering NOT VERIFIED.
+
+
+## Entry — 2026-11-28 — VERIFY PAGES DEPLOY
+
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger:** Owner sent `VERIFY PAGES DEPLOY` after the mobile UI fix was merged.
+- **GitHub-first inspection:** Re-fetched the Sovereign OS repository metadata, `.github/workflows/deploy-pages.yml`, and deployed `index.html`. Confirmed the repository is public, default branch `main`, and the Pages workflow uses least-privilege contents:read/pages:write/id-token:write permissions with checkout, configure-pages, upload-pages-artifact, and deploy-pages actions.
+- **Current deployment commit:** `015f641bd9e54429d8dc264c4e45c0b34f568f49` (includes mobile UI CSS fix).
+- **Deployment workflow run:** `46184195402`, event push on main, completed SUCCESS. Deploy job `141100295638`: checkout PASS; Configure GitHub Pages PASS; upload static site PASS; deploy to GitHub Pages PASS.
+- **Pages platform build:** dynamic Pages run `46184195032`, head SHA matches `015f641bd9e54429d8dc264c4e45c0b34f568f49`, completed SUCCESS.
+- **Deployment log evidence:** artifact `github-pages` uploaded successfully (artifact ID `15278732851`, SHA-256 `6051a9483e8b859a4bc300ce32fc1b12c22bb7321286757883fa82807995a204`). Deploy action created deployment for the exact mobile-fix commit and reported success. Environment URL emitted by the action: `https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/`.
+- **Live HTTP/browser reachability:** NOT VERIFIED. Web page reader returned an internal access error; no independent browser/HTTP response was obtained. Therefore GitHub deployment success is PASS, public endpoint reachability is NOT VERIFIED.
+- **Scope/safety:** Static Pages content only. Python local gateway/Ollama are not hosted. No workflow settings, secrets, DNS, production backend, Blogger, Telegram, or GitLab writes changed.
+- **Next:** If desired, separately run free browser/device smoke test when an accessible browser is available; no paid service used.
