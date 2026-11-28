@@ -1772,3 +1772,16 @@ Policy: append-only; preserve all earlier entries.
 - **Verification at entry:** Existing router and contracts read-back PASS. Live metadata calls, new workflow execution, PR/CI, merge, and post-merge read-back are pending. GitLab, Blogger and Telegram are not part of this stage.
 - **Safety:** No secrets accessed; no target contents read; no target writes, enrollment, cross-repository dispatch, publishing, Telegram, production deployment, DNS or security settings changed.
 - **Marker:** trtt-dr-dk-core-metadata-pilot-trigger-20261128
+
+
+## Verification addendum — Core-03 Metadata Pilot — 2026-11-28
+
+- **Sovereign OS PR:** #6 — https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/6
+- **Branch/head:** feature/drdk-core-metadata-pilot-20261128; latest head SHA 3652441321eb38ca3d2f4a10ec90b8d18b5017c9.
+- **Files:** Added .github/workflows/core-metadata-pilot.yml; updated .github/workflows/sovereign-command-router.yml so the PR unit-test workflow also runs when the pilot workflow changes.
+- **Read-back:** PASS for the pilot workflow, router workflow and both memory mirrors on their feature branches. Pilot workflow is restricted to the three fixed Core-03 repositories, unauthenticated GET-only adapter, contents:read permission, and no secret inputs.
+- **PR/CI:** PR #6 is OPEN. Latest re-fetch reports mergeable=false (possibly recalculating); no PR workflow runs or combined status checks were returned at verification time. Merge is withheld until the head/check state is re-fetched and acceptable.
+- **Live metadata GET:** NOT VERIFIED. The available GitHub connector does not expose a workflow-dispatch or branch-push run-list action; the commit workflow-run lookup returns PR-triggered runs only. No successful adapter invocation is claimed.
+- **Enrollment/runtime:** All three contracts remain provisional_read_only and not_enrolled; runtime disabled. No target contents, secrets or write endpoints accessed.
+- **GitLab/Blogger/Telegram:** NOT TESTED.
+- **Marker:** trtt-dr-dk-core-metadata-pilot-result-20261128
