@@ -1897,3 +1897,14 @@ Policy: append-only; preserve all earlier entries.
 - **Verification at entry time:** Source patch committed to feature branch (commit `47139c3fc62610f8fe9796b96808e606f8c3279e`). Branch read-back, static checks, CI, PR review/merge, and post-merge read-back pending. Actual Android/browser rendering remains NOT VERIFIED; no paid browser service used.
 - **Safety:** No backend, secret, account/security, DNS, production setting, Blogger, Telegram, or GitLab action.
 - **Next:** Run source-level/static checks, open a PR, verify required checks, merge only if clean, and read back merged files.
+
+## Verification Addendum — DR-DK Mobile UI Fix — 2026-11-28
+
+- **Application PR:** https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/11 — merged to main; merge SHA `015f641bd9e54429d8dc264c4e45c0b34f568f49`.
+- **CI:** GitHub Actions run `46184138160` completed SUCCESS. Python compile/unit-test job PASS; React JSX syntax job PASS.
+- **Changed source:** Only `index.html`; final main blob SHA `cafe223c311d8a0f619af2fbc465b5fe3ea27275`. Post-merge read-back confirms `viewport-fit=cover`, 600px and 360px media queries, 44px button minimum height, and 16px textarea font.
+- **Memory trigger PR:** PR #154 merged as `2843a0320d69991713d35f15d00273afd1167064`; post-merge read-back confirmed this entry and the matching HTML trace.
+- **GitLab:** Exact project searches for both `DR-DK-SOVEREIGN-AI-OS` and `trttvoyage-diamond-king-chatgpt-6` returned no projects; mirror NOT TESTED.
+- **Browser/Android:** No live browser or physical Android viewport test was completed. Visual overflow, actual rendering at 320/360/390px, CDN behavior, and Pages redeployment are NOT VERIFIED.
+- **Safety:** No backend, secrets, account/security settings, DNS, production configuration, Blogger draft/live publish, or Telegram distribution changed.
+- **Result:** Source/CI/mobile CSS patch PASS; real mobile rendering NOT VERIFIED.
