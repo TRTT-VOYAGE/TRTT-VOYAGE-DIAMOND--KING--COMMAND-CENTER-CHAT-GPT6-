@@ -1858,3 +1858,15 @@ Policy: append-only; preserve all earlier entries.
 - **Verification at memory entry:** Repository and relevant source files read from main. Pages settings, deployment run, and public URL are not yet verified. Memory and HTML append-only PR in progress.
 - **Safety:** No secrets, target repositories, GitLab, Blogger, Telegram, DNS, account security, or destructive operations touched.
 - **Status:** GitHub source inspection PASS; Pages deployment NOT TESTED at entry creation.
+
+
+## Verification Addendum — DR-DK GitHub Pages Publish — 2026-11-28
+
+- **Pages workflow PR:** #10 merged; merge commit `2f53bdb5da55dee6a95358aef305882b19bfc394`.
+- **Memory PR:** #151 merged; merge commit `3b261ee3e4e9c027e0ecf4e30ef0cb55b114e2bc`.
+- **Deployment run:** GitHub Actions run `46182558701` completed with conclusion `success`; job `deploy` and all steps, including Configure GitHub Pages, Upload static site, and Deploy to GitHub Pages, completed successfully.
+- **Post-merge read-back:** `.github/workflows/deploy-pages.yml`, `Diamond King/memory/trtt_memory_log.md`, and `Diamond King/trttmagic.html` verified on main. Memory trigger and HTML trace markers present.
+- **Public URL:** Expected project URL is `https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/`; independent HTTP/browser reachability verification was not completed in this session. Deployment action success is verified; public URL reachability remains NOT VERIFIED.
+- **Runtime boundary:** Only static repository files are deployed. Python gateway and Ollama model/runtime are not hosted by GitHub Pages. React/Babel are loaded from public CDN.
+- **GitLab:** Exact search for `DR-DK-SOVEREIGN-AI-OS` returned no matching project; mirror NOT TESTED.
+- **Blogger/Telegram:** Not in scope; no draft or message sent.
