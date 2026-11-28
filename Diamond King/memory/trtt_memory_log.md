@@ -1799,3 +1799,18 @@ Policy: append-only; preserve all earlier entries.
 - **Blogger/Telegram:** NOT TESTED; not part of this pilot.
 - **Safety:** No repository enrollment, runtime activation, target contents read, secrets accessed, writes, cross-repository dispatch, publishing, Telegram, production deployment, DNS or security settings changes.
 - **Marker:** trtt-dr-dk-core-metadata-pilot-complete-20261128
+
+
+## Entry — 2026-11-28 — Batch-01 Operations Metadata Reconnaissance
+
+- **Timestamp:** 2026-11-28 (Europe/Rome)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner sent GO after successful Core-03 live read-only metadata pilot. Start Batch-01 operational repository metadata reconnaissance.
+- **Scope:** TRTT-VOYAGE/TRTTVOYAG-BLOG; TRTT-VOYAGE/Cocvghuj-trtt-news-bot; TRTT-VOYAGE/newspaper-bot-tg; TRTT-VOYAGE/trtt-voyage-affiliate-compass; TRTT-VOYAGE/trttvoyage-smart-invoice-saas; TRTT-VOYAGE/trtt-ai.
+- **Preflight:** Sovereign OS router and adapter re-fetched. Router requires one exact capability contract and a unique registry entry; adapter is unauthenticated GET /repos/{owner}/{repo} only. Batch-01 queue is a review queue, not enrollment. Registry records remain inspect/dry_run only; global safety gates false.
+- **Decision:** Create six provisional read-only metadata contracts and a dedicated workflow for exactly these repositories. Run only public repository metadata GETs; do not read source contents, execute target workflows, access secrets, create target branches, or enable target runtime. Keep all enrollment statuses not_enrolled and runtime disabled.
+- **Special restrictions:** News bot and newspaper-bot fork remain security-review-required; metadata-only requests do not constitute security review, provenance approval, or execution permission. Blogger publishing remains disabled.
+- **Branches:** Sovereign OS feature/drdk-batch01-metadata-pilot-20261128; memory feature/memory-batch01-metadata-pilot-20261128.
+- **Verification at trigger:** Core-03 pilot verified successful: 17 unit tests and three metadata jobs passed; PR #6 merged. Batch-01 requests and workflow are not yet executed.
+- **Safety:** No secrets accessed; no target contents or workflows executed; no writes, enrollment, publishing, Telegram, production deployment, DNS or security settings changes.
+- **Marker:** trtt-dr-dk-batch01-metadata-trigger-20261128
