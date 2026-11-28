@@ -2039,3 +2039,22 @@ Policy: append-only; preserve all earlier entries.
 - **Security:** A sensitive runner-token field appeared in GitLab project metadata output. Its value was not copied into memory or repository files. Owner should rotate/revoke that token in GitLab settings; no settings change was performed.
 - **Limitations:** 192 inventory metadata reconciled, but full per-repository source, dependency, license and security audit is not complete. Fork metadata is not proof of authorship. Third-party engines are references/adapters only, not copied into TRTT source. No repo visibility changes, deletion, secrets changes, deployment, Blogger publish, Telegram send, billing, or production activation.
 - **Status:** GitHub Stage 2 metadata/contracts PASS; GitLab backup NOT VERIFIED; Blogger and Telegram NOT TESTED.
+
+
+## 2026-11-28T21:31:42.759Z — REBUILD THE BLOG (Stage 3)
+
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Start Stage 3 — REBUILD THE BLOG.
+- **Decision:** Build an additive, reviewable TRTT Voyage Diamond Horizon Generation 2 Blogger theme candidate. Preserve the canonical theme, existing posts/pages, widget IDs/order and approved navigation. Do not import or publish live.
+- **Repository:** `TRTT-VOYAGE/TRTTVOYAG-BLOG`.
+- **Branch:** `feature/trtt-blog-generation-2-mobile-search-verified-20261128`.
+- **PR:** [#8](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/8), open and not merged at memory entry time; head `ecddeeadb3955c261d1f5bbef4fc8a848078bde9`.
+- **Files:** Added `blogger/theme/TRTT-Voyage-Diamond-Horizon-Gen2-Mobile-Search.xml`, `blogger/pages/diary.html`, `blogger/pages/thinking-room.html`, `scripts/validate_theme_upgrade.py`, `tests/test_theme_upgrade.py`, and `docs/STAGE-3-BLOGGER-GENERATION-2-UPGRADE.md`.
+- **Implementation:** Added Blogger GET search form, accessible mobile menu toggle with expanded state, separate Diary and Thinking Room landing pages linking to public label archives. Existing six-item menu, four homepage discovery cards, approved routes, dark/light switch, complete Blog1 structure and 20 widget IDs/order preserved. Existing theme file and affiliate catalogs unchanged.
+- **Verification:** GitHub Actions run 46191889196 SUCCESS. Existing package validator PASS; 20 unit tests PASS including the new candidate contract. Branch read-back confirms theme (60,003 chars), visible search, mobile toggle, Diary/Thinking Room sources and validator.
+- **Correction trail:** Initial CI run 46191845375 failed on a quote-sensitive archive-route assertion; validator corrected. Superseded PR #7 closed unmerged; corrected candidate re-opened as PR #8 and fresh CI passed.
+- **Blogger:** Live Blogger compiler/import, live Layout, static-page installation, search results, mobile browser/device behavior, screen-reader QA and live post inventory NOT TESTED. No live theme/page/post changes, no publishing, no secrets accessed.
+- **GitLab:** No Stage 3 mirror update performed; backup parity NOT VERIFIED.
+- **Telegram:** No message sent; waiting for confirmed live publication and explicit approval.
+- **Next gate:** Owner reviews/merges PR #8. Before live import, export current Blogger theme and record widgets/layout/menu/page URLs/comments/pagination; live theme import and page installation require separate Owner approval.
+- **Status:** GitHub candidate + CI PASS; Blogger runtime NOT TESTED; GitLab backup NOT VERIFIED; Telegram NOT TESTED.
