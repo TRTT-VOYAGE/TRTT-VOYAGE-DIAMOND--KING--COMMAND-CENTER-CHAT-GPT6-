@@ -2026,3 +2026,16 @@ Policy: append-only; preserve all earlier entries.
 - Inventory caveat: inventory report confirms 192 connected repos, but registry/repositories.json still has an older 190-record snapshot. Registry reconciliation and per-repository provenance/source audit remain TODO; do not claim all 192 are fully classified.
 - No repository was deleted, archived, renamed, transferred or visibility-changed. No secrets read or changed. No live app, Blogger post, Telegram message, SaaS billing or production deployment occurred.
 - Next stage: connect and contract the repository engines; build registry reconciliation and PR-only factory job contracts.
+
+## 2026-11-28 — CONNECT THE ENGINES (repeat trigger; Stage 2 execution record)
+
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** CONNECT THE ENGINES
+- **Decision:** Continue Stage 2 only. Reconcile the connected GitHub repository inventory; add metadata-only provenance and engine contracts; keep all engines runtime-disabled and un-enrolled; no direct writes to linked engine repositories.
+- **GitHub:** Sovereign OS PR #17 merged. Merge commit: `7a059df29ca323dd5a14e53a0d547c3e0cf2358c`. Feature head: `565afec74e95823bc43cdcc7cfe79dd20706b1b2`.
+- **Files:** `registry/repositories.json` (192 records, 191 public / 1 private), `registry/repository-provenance.json` (17 sample records), `registry/engine-map.json` (13 engines / 7 relationships), `registry/integration-batches.json`, `registry/gitlab-mirror-status.json`, `contracts/engine-integration.schema.json`, eight `contracts/engine-foundation/*.json` files, `scripts/validate_engine_registry.py`, `tests/test_engine_registry.py`, two read-only metadata/validation workflows, `docs/ENGINE-CONNECTION-MATRIX.md`, and README links.
+- **Verification:** Post-merge read-back confirms main at merge commit; repository inventory 192 with 192 unique IDs; engine map 13 engines and 7 relationships; provenance sample 17. Registry validation, governed router, core metadata, engine foundation metadata and local brain CI runs completed successfully.
+- **GitLab:** No verified mirror for Sovereign OS or command-memory repo. Existing news-bot GitLab import is divergent from current TRTT-VOYAGE GitHub source; backup parity NOT VERIFIED. No GitLab write performed.
+- **Security:** A sensitive runner-token field appeared in GitLab project metadata output. Its value was not copied into memory or repository files. Owner should rotate/revoke that token in GitLab settings; no settings change was performed.
+- **Limitations:** 192 inventory metadata reconciled, but full per-repository source, dependency, license and security audit is not complete. Fork metadata is not proof of authorship. Third-party engines are references/adapters only, not copied into TRTT source. No repo visibility changes, deletion, secrets changes, deployment, Blogger publish, Telegram send, billing, or production activation.
+- **Status:** GitHub Stage 2 metadata/contracts PASS; GitLab backup NOT VERIFIED; Blogger and Telegram NOT TESTED.
