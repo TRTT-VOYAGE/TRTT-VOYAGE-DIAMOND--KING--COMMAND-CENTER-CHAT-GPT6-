@@ -2137,3 +2137,12 @@ Policy: append-only; preserve all earlier entries.
 - **Safety:** Validator is offline-only; no HTTP requests or affiliate-account checks. No partner URLs imported, no Amazon URL changes, no prices/commissions invented, no payment, analytics collection, Blogger publication, Telegram send, GitLab write, secrets or production deployment.
 - **Memory files:** This entry and matching HTML trace are appended on a feature branch; memory PR and post-merge read-back pending.
 - **Next:** Verify the Core-03 retry and all PR checks; inspect and merge PR #20 only if checks are successful and the exact head remains unchanged. Then prepare the next draft-first distribution substage.
+
+
+## 2026-11-28 — STAGE 5 PARTNER OFFER INTAKE RESULT
+
+- **Sovereign OS PR #20:** MERGED; merge SHA `c259ce42b1bf6e59397615af72455be7c973e027`.
+- **Checks:** Commerce Distribution CI run `46195923420` SUCCESS. All six workflow runs on the exact PR head completed SUCCESS after retrying the unrelated Core-03 metadata GET job; retry attempt 2 succeeded. Commerce job steps: compile both validators, full unit test suite, validate empty commerce catalogue and empty partner evidence intake — all SUCCESS.
+- **Post-merge verification:** All six changed files fetched from Sovereign OS `main` and matched the reviewed branch blob SHAs. Files: workflow, verification workflow docs, empty evidence example, JSON schema, Python validator and unit tests.
+- **Memory status:** This outcome addendum is appended to the same feature branch; PR and final read-back pending.
+- **No external side effects:** GitLab mirror, live partner-account checks, Blogger draft creation, Blogger live publishing, payments, analytics collection and Telegram delivery remain NOT TESTED/not performed.
