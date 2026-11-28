@@ -1757,3 +1757,18 @@ Policy: append-only; preserve all earlier entries.
 - **Memory:** Trigger and result are appended here and mirrored in `trttmagic.html`; post-merge verification pending.
 - **GitLab/Blogger/Telegram:** NOT TESTED.
 - **Marker:** trtt-dr-dk-contract-aware-router-v2-result-20261128
+
+
+## Entry — 2026-11-28 — Live Read-Only Metadata Pilot — Core-03
+
+- **Timestamp:** 2026-11-28 19:26 Europe/Rome (UTC+01:00)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner sent GO to begin the next stage after Contract-Aware Central Router v2. Objective: verify the existing GET-only adapter against the three Core-03 public repositories without enrolling them or enabling runtime.
+- **Preflight:** Re-fetched Sovereign OS router, workflow, documentation, registry and all three core capability contracts. Confirmed contracts are provisional_read_only, enrollment remains not_enrolled, runtime is false, API methods are GET-only, and global write/delete/force-push/secret/publish/deploy gates remain false.
+- **Pilot targets:** TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS, TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6, and TRTT-VOYAGE/abu-taher.
+- **Decision:** Add a narrowly scoped GitHub Actions smoke workflow that runs the existing router for exactly these three contracts on pushes to the dedicated pilot feature branch. It performs only unauthenticated public GET /repos/{owner}/{repo} calls, uses contents: read, and exposes no secret or write capability. No repository is enrolled; no runtime is enabled.
+- **Branches:** Sovereign OS feature/drdk-core-metadata-pilot-20261128; memory feature/memory-core-metadata-pilot-20261128.
+- **Files planned:** Add .github/workflows/core-metadata-pilot.yml; append this entry to Diamond King/memory/trtt_memory_log.md; append a matching trace to Diamond King/trttmagic.html.
+- **Verification at entry:** Existing router and contracts read-back PASS. Live metadata calls, new workflow execution, PR/CI, merge, and post-merge read-back are pending. GitLab, Blogger and Telegram are not part of this stage.
+- **Safety:** No secrets accessed; no target contents read; no target writes, enrollment, cross-repository dispatch, publishing, Telegram, production deployment, DNS or security settings changed.
+- **Marker:** trtt-dr-dk-core-metadata-pilot-trigger-20261128
