@@ -2058,3 +2058,17 @@ Policy: append-only; preserve all earlier entries.
 - **Telegram:** No message sent; waiting for confirmed live publication and explicit approval.
 - **Next gate:** Owner reviews/merges PR #8. Before live import, export current Blogger theme and record widgets/layout/menu/page URLs/comments/pagination; live theme import and page installation require separate Owner approval.
 - **Status:** GitHub candidate + CI PASS; Blogger runtime NOT TESTED; GitLab backup NOT VERIFIED; Telegram NOT TESTED.
+
+
+## 2026-11-28T22:35:00+01:00 — STAGE 3 REBUILD THE BLOG (repeat trigger; completion update)
+
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner repeated “stage -3 start”. Continue the existing Stage 3 work; do not create duplicate theme candidates.
+- **Decision:** Complete the additive Diamond Horizon Generation 2 source PR after CI; preserve all live Blogger content and require explicit approval for live theme/page installation.
+- **GitHub:** `TRTT-VOYAGE/TRTTVOYAG-BLOG` PR #8 merged successfully. Feature head `ecddeeadb3955c261d1f5bbef4fc8a848078bde9`; merge SHA `987bb0eb733a3062154c5caa6d7302eaa3f2cf8d`. PR #8 closed/merged verified. Main read-back verified all six files: theme XML (60,003 chars), Diary page, Thinking Room page, validator, tests and Stage 3 documentation. Widget identity/order contract preserved by CI.
+- **CI:** GitHub workflow run `46191966559` SUCCESS on exact PR head; previous run `46191889196` also SUCCESS. Package validator PASS; 20 unit tests PASS.
+- **GitLab backup:** Project `trttnews24bd-group/Cocvghuj-trtt-news-bot` MR !33 remains open; source commit `259cc4a47929142a214198b420f8b683ee8f49a0` on branch `feature/stage3-blogger-gen2-mobile-search-20261128`. Exact raw content read-back PASS for all six mirrored files against GitHub main. GitLab pipeline `3127405290` failed before runner start due `ci_quota_exceeded`; no GitLab source tests ran. Do not claim GitLab CI PASS or MR merge.
+- **Blogger:** Live Blogger import/compiler, static page creation, current live theme export/backup, real search, mobile browser/device and accessibility QA remain NOT TESTED. No live Blogger changes, publication or post edits were made.
+- **Telegram:** No delivery; requires confirmed live post and approval.
+- **Owner gate:** Review the merged source package, then separately approve any live Blogger theme import or static-page creation. No live change is implied by GitHub merge.
+- **Status:** GitHub source build PASS; GitLab file parity PASS / GitLab pipeline NOT TESTED (quota failure); Blogger live runtime NOT TESTED; Telegram NOT TESTED.
