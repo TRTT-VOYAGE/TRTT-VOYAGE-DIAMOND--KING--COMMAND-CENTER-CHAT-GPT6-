@@ -1827,3 +1827,20 @@ Policy: append-only; preserve all earlier entries.
 - **GitLab:** Exact project searches for Sovereign OS and Command Center returned zero projects; mirror NOT TESTED and no new project created.
 - **Blogger/Telegram:** NOT TESTED; no draft or delivery.
 - **Marker:** trtt-dr-dk-batch01-metadata-complete-20261128
+
+
+---
+
+## Entry — 2026-11-28 — DR-DK Local Diamond Brain Setup Request
+
+- **Timestamp:** 2026-11-28 17:xx Europe/Rome (exact minute not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner requested a mobile-friendly, step-by-step setup for eight repositories: React, VS Code, Ollama, LangChain, DR-DK-SOVEREIGN-AI-OS, DR-DK-DIAMOND-BRAIN, DR-DK-CRYPTAL, and DR-DK-NEURAL-CORE; run Llama 3 locally; connect Ollama through LangChain; and create a runnable `diamond_brain.py` with Bengali explanations.
+- **Role/decision:** Proceed as DR-DK SOVEREIGN AI OS CTO / Chief AI Architect for the technical setup. Keep the eight repositories separate and connect them through explicit interfaces; do not merge unrelated upstream codebases.
+- **GitHub reconnaissance:** Repository metadata fetch succeeded for canonical `react/react`, `microsoft/vscode`, `ollama/ollama`, `langchain-ai/langchain`, and `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`. Metadata fetch returned 404 for the three named TRTT core repositories under the supplied `TRTT-VOYAGE` owner; repository-name search also returned no results. Their exact owner/repository paths and existence remain NOT VERIFIED.
+- **Main OS read-back:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/README.md` confirms it is a central control plane, with integrations disabled until individually reviewed and tested. Registry confirms global runtime disabled and discovery does not grant execution permission.
+- **Scope/safety:** No repository contents were changed in the eight target repositories. No secrets were accessed. No model was downloaded or executed. No runtime, desktop VS Code workspace, Python environment, LangChain connection, or physical Android-device test has been performed.
+- **Implementation direction:** Use a separate local workspace folder with a multi-root VS Code workspace; install Ollama and pull `llama3`; create a dedicated Python virtual environment and use current LangChain Ollama integration; keep the local brain as a standalone adapter that calls Ollama's local API and exposes a narrow interface to the OS. Avoid treating VS Code/Ollama/React upstream repositories as code dependencies that must be built from source.
+- **Files changed:** Append-only memory log and matching additive HTML trace only, on a feature branch in the memory repository.
+- **Verification:** Repository metadata and main OS README/registry read-back PASS. Core repo identity for three named TRTT repositories NOT VERIFIED. Runtime and mobile setup NOT TESTED.
+- **Next action:** Provide the owner with mobile-first setup instructions and a complete `diamond_brain.py` starter; refine integration paths once the three missing repository identities and local device environment are confirmed.
