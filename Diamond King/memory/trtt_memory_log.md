@@ -1945,3 +1945,13 @@ Policy: append-only; preserve all earlier entries.
 - **Safety:** No app/workflow/settings/secrets/DNS/backend/production/Blogger/Telegram changes; no paid services.
 - **Decision:** Deployment pipeline PASS; independent live smoke test NOT VERIFIED.
 - **Memory marker:** `trtt-dr-dk-free-live-smoke-test-recheck-20261128`.
+
+
+## DR-TRTT-OPS-001 — PUBLIC REPOSITORY CODE-PRIVACY GUIDANCE — 2026-11-28
+- **Trigger:** Owner asked what could happen if others can see code in DR-DK repositories.
+- **GitHub-first inspection:** Confirmed `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` is currently **PUBLIC**, default branch `main`; repository ID `1475803227`.
+- **Decision:** Public source can be viewed, cloned, copied, forked and adapted by others under the repository's applicable license/terms. Recommend classifying assets before publication: keep proprietary core architecture, private business logic, deployment configuration and sensitive operational documentation private; publish only intentionally open-source components. Never place secrets, tokens, private keys, personal data or production credentials in any repository, including private repositories.
+- **Important qualification:** Changing visibility to private does not revoke copies, forks, cached content or prior clones already obtained. License terms determine permitted reuse; copyright alone does not guarantee secrecy once code is public.
+- **Actions:** No repository visibility, code, permissions, secrets, workflow, deployment, DNS, Blogger or Telegram settings changed. No public/private conversion attempted. GitLab backup not checked in this stage.
+- **Verification:** Repository visibility **PASS** (GitHub metadata); licensing and full repository exposure audit **NOT TESTED**.
+- **Memory marker:** `trtt-dr-dk-public-code-privacy-guidance-20261128`.
