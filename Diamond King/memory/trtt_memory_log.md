@@ -1933,3 +1933,15 @@ Policy: append-only; preserve all earlier entries.
 - **Safety:** No repository app code, workflow, settings, DNS, secrets, backend, Blogger, Telegram or production configuration changed. No paid service used.
 - **Decision:** Deployment pipeline PASS; independent live endpoint NOT VERIFIED; physical Android/mobile rendering NOT VERIFIED.
 - **Memory marker:** `trtt-dr-dk-free-live-smoke-test-20261128`.
+
+
+## DR-TRTT-OPS-001 — RUN FREE LIVE SMOKE TEST (RECHECK) — 2026-11-28
+- **Trigger:** Owner repeated `RUN FREE LIVE SMOKE TEST`; performed a fresh GitHub-first verification and rechecked the free public endpoint.
+- **Current source:** Sovereign OS `main` remains `015f641bd9e54429d8dc264c4e45c0b34f568f49`; `index.html` blob `cafe223c311d8a0f619af2fbc465b5fe3ea27275`. Source contains the DR-DK SOVEREIGN AI OS title, mobile CSS, React/ReactDOM/Babel CDN references and `app.jsx` entrypoint.
+- **Deployment:** GitHub Actions deploy run `46184195402` and Pages build `46184195032` both SUCCESS on the exact current main SHA. This verifies deployment pipeline/artifact deployment, not public browser reachability.
+- **Live endpoint recheck:** Web page reader again returned internal access error for `https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/`. Earlier direct free runtime HTTP attempt failed DNS resolution. Independent HTTP response, page rendering, CDN loading and Android viewport remain **NOT VERIFIED**.
+- **Memory PR follow-up:** Earlier memory PR #157 CodeQL run `46184765476` completed SUCCESS. PR #157 re-fetched with exact head SHA `022594a34f3a7d86d6e73ba3baf2712aa3a56741`, mergeable true, no failing checks; squash merged as `4ff7750e9c5f6163d7d8cff72aceb65bc07f82b4`. Post-merge read-back confirms marker in both memory log and HTML mirror.
+- **GitLab:** Exact searches for Sovereign OS and memory repository returned no matching projects; backup NOT TESTED.
+- **Safety:** No app/workflow/settings/secrets/DNS/backend/production/Blogger/Telegram changes; no paid services.
+- **Decision:** Deployment pipeline PASS; independent live smoke test NOT VERIFIED.
+- **Memory marker:** `trtt-dr-dk-free-live-smoke-test-recheck-20261128`.
