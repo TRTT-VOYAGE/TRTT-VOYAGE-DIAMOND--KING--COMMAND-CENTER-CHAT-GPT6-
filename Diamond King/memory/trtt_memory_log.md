@@ -1922,3 +1922,14 @@ Policy: append-only; preserve all earlier entries.
 - **Live HTTP/browser reachability:** NOT VERIFIED. Web page reader returned an internal access error; no independent browser/HTTP response was obtained. Therefore GitHub deployment success is PASS, public endpoint reachability is NOT VERIFIED.
 - **Scope/safety:** Static Pages content only. Python local gateway/Ollama are not hosted. No workflow settings, secrets, DNS, production backend, Blogger, Telegram, or GitLab writes changed.
 - **Next:** If desired, separately run free browser/device smoke test when an accessible browser is available; no paid service used.
+
+
+## DR-TRTT-OPS-001 — RUN FREE LIVE SMOKE TEST — 2026-11-28
+- **Trigger:** Owner requested a free independent live smoke test for the DR-DK SOVEREIGN AI OS GitHub Pages site.
+- **GitHub-first inspection:** Confirmed public repository `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`, default branch `main`, and current main commit `015f641bd9e54429d8dc264c4e45c0b34f568f49`. Re-fetched `index.html` (blob `cafe223c311d8a0f619af2fbc465b5fe3ea27275`) and `.github/workflows/deploy-pages.yml` (blob `5c579ffc274ea715ba3acef5200565bd4a6233f0`). Confirmed title, React/ReactDOM/Babel CDN references, `app.jsx` entrypoint, mobile CSS and Pages workflow permissions.
+- **Deployment evidence:** Pages deploy workflow run `46184195402` and platform build `46184195032` both completed SUCCESS on the exact current main SHA. Deploy action log previously confirmed the artifact upload and reported deployment success.
+- **Live endpoint attempt:** Tried opening `https://trtt-voyage.github.io/DR-DK-SOVEREIGN-AI-OS/` with the available web page reader; it returned an internal access error / inaccessible response. A direct free HTTP request from the available runtime failed at DNS resolution (`Temporary failure in name resolution`). Therefore independent public HTTP reachability and browser rendering are **NOT VERIFIED**; this is not a live smoke-test PASS.
+- **Verified source-level checks:** GitHub main source and workflow are readable; deployment status is successful; the deployed source commit matches current main. This does not prove the public CDN page responds or React app renders.
+- **Safety:** No repository app code, workflow, settings, DNS, secrets, backend, Blogger, Telegram or production configuration changed. No paid service used.
+- **Decision:** Deployment pipeline PASS; independent live endpoint NOT VERIFIED; physical Android/mobile rendering NOT VERIFIED.
+- **Memory marker:** `trtt-dr-dk-free-live-smoke-test-20261128`.
