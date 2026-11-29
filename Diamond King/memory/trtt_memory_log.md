@@ -2667,3 +2667,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append-only memory entry and matching command-center trace on the existing feature branch for PR #204. No news-engine source, article HTML, Blogger, Telegram, production deployment, secrets, or protected settings changed.
 - **Verification:** Existing memory log and command-center HTML were fetched from the feature branch before appending. Read-back and PR comparison are pending.
 - **Publication status:** No Blogger draft or live post was created; no Telegram message was sent. The supplied article's factual claims and source date remain independently unverified in this turn.
+
+
+## Entry — 2026-11-29 — Owner Requests Blogger Draft and Brand Asset Location
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner requested the GitHub Agentic Workflows news be sent to the blog immediately and asked where to place two brand photos in GitHub.
+- **News repository inspection:** Confirmed PR #148 is CLOSED and MERGED (merge commit `3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6`). Read back `editorial-drafts/2026-11-29-github-agentic-workflows.html` from `main`. It remains explicitly noindex/nofollow and labelled unpublished; it embeds GitHub's official workflow image, not Owner-supplied photographs.
+- **Blogger capability:** No Blogger connector/action is available in this session. Therefore no Blogger draft was created and no live blog publication was attempted or claimed. The merged GitHub HTML file is not proof of a Blogger draft.
+- **Brand assets:** Inspected `assets/brand/README.md` and `assets/brand/the-ashes-fall-king-master.svg` on news-repository `main`. Both exist. Master asset is an original 1600×900 SVG and its README documents the asset folder. The two Owner photographs have not yet been received/uploaded in this turn.
+- **Next action:** Owner can upload the two images under `assets/brand/` in the news repository (or send them in chat for preparation). Keep the existing master asset unchanged; use distinct new filenames for additional assets.
+- **Safety:** No files in the news repository changed; no image files uploaded; no Blogger draft/live post, Telegram send, deployment, secret access, or settings change.
+- **Verification:** Existing memory log and command-center HTML were fetched before append. Read-back and PR #204 comparison are pending.
