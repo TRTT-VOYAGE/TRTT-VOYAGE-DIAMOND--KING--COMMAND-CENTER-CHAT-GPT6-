@@ -2704,3 +2704,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+---
+
+## Entry — 2026-11-29 17:40 Europe/Rome — Owner PNG Format Correction and Sardinia Rail News Draft
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner corrected the prior image-format assumption, stating that both supplied brand images are PNG format, and instructed the agent to prepare a news draft without further discussion.
+- **Image decision:** Accept the Owner's format correction as the project record. Existing GitHub directory listings still show the two previously uploaded asset filenames ending in `.jpg` and `.jpeg`; their binary formats have not been independently decoded in this task. No rename, conversion, overwrite, or deletion was performed. The draft uses the existing approved SVG brand illustration and labels it accurately as brand artwork, not a railway photograph.
+- **News selection:** Prepared an English editorial draft about the 28–29 November 2026 Oristano–Macomer rail suspension and replacement buses in Sardinia, using the official Trenitalia service notice as the primary source.
+- **News artifact:** `private/editorial-drafts/2026-11-29-sardinia-rail-replacement-buses.html` in `TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT`.
+- **Editorial safeguards:** Draft includes noindex/nofollow metadata, Quick Facts, affected routes, confirmed replacement-bus details, passenger restrictions, FAQ, primary-source links, TRTT Voyage link, and a disclosure that service details can change. It remains in the existing private editorial-drafts directory excluded from public build output.
+- **Verification:** Official Trenitalia notice confirms the 28–29 November closure between Oristano and Macomer, possible timetable changes/short turns/cancellations, replacement buses, Elmas Aeroporto arrivals-terminal stop, Oristano Via Ghilarza stop, Cagliari Via Roma 346 stop, and bicycle restrictions. Article is prepared for read-back and static checks.
+- **Boundaries:** GitHub feature branches only; no main merge, Blogger draft creation, live publication, Telegram delivery, GitLab mirror, deployment, DNS/security change, or secret access.
+- **Status:** GitHub news draft and Command Center memory PR are being prepared. Blogger draft and live publication are NOT TESTED.
