@@ -27,3 +27,13 @@
 - **Decision:** Record PR #148 as merged. The article remains an unpublished editorial draft; it is excluded from public build output and has noindex/nofollow metadata. Merge is not proof of production deployment or publication. Do not create a Blogger draft or Telegram post under the current GitHub-only scope.
 - **Next:** Verify relevant workflow runs and read back merged files on main; keep PR #150 as a separate companion draft awaiting Owner review/merge.
 - **Changes:** Append this entry to the memory log and matching HTML trace on feature/engine-readiness-audit-20261129 only. No merge, deployment, settings, secrets, GitLab, Blogger or Telegram operation.
+
+
+## Entry — 2026-11-29 — Owner Confirms News PR #150 Merge
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner reported “#pr 150 done king”.
+- **Verification:** GitHub PR metadata for TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT#150 confirms state=closed, merged=true, merged_at=2026-11-29T14:27:01Z. Merge commit: 3b7263c825c8b578513f91304c5ea6b4f7435f38. Two files changed (+111/0).
+- **Decision:** Record PR #150 as merged. The MCP / Agent Skills / AAIF article remains an unpublished editorial draft under private/editorial-drafts and is excluded from the public build. Merge does not prove deployment or publication. No Blogger draft or Telegram distribution is authorized/performed under current GitHub-only scope.
+- **Related status:** PR #148 is also confirmed merged at 3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6. Both prepared OS/GitHub news drafts are now merged.
+- **Changes:** Append this entry to the memory log and matching HTML trace on feature/engine-readiness-audit-20261129. No merge, deployment, settings, secrets, GitLab, Blogger or Telegram operation.
