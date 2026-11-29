@@ -2704,3 +2704,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+
+## 2026-11-29 — Correct Blogger integration context
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner corrected the agent for overlooking the existing GitHub-to-Blogger integration and objected to being told to connect a separate ChatGPT Blogger app.
+- **Decision:** Treat the established GitHub Actions + Blogger API workflow as the intended publishing route. A separate ChatGPT Apps Blogger connector is not required for this workflow.
+- **Evidence inspected:** In `TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT` on `main`, `.github/workflows/trtt-master-control.yml` exists and accepts manual title/content inputs, exchanges Blogger OAuth credentials from GitHub Actions secrets, and calls Blogger API with `isDraft=true`. `.github/workflows/trtt-html-to-blogger-draft.yml` also exists and uses Blogger OAuth secrets for draft creation from HTML files. Their current file SHAs were read during this turn.
+- **Limits:** Workflow definitions reference secret names but secret values/presence were not inspected. No workflow was dispatched; no Blogger Post ID or Draft status was returned. The current article source is under `editorial-drafts/`, so the HTML workflow's `blog/drafts/*.html` path filter does not automatically include it. The manual master-control workflow is the relevant existing route if its dispatch is used.
+- **File changes:** Append this memory entry and mirror a trace in `Diamond King/trttmagic.html` on a feature branch only.
+- **Verification:** PASS — workflow files read from GitHub main. NOT VERIFIED — secret availability and actual Blogger draft creation. No merge, live publish, Telegram delivery, GitLab sync, deployment, or settings change.
