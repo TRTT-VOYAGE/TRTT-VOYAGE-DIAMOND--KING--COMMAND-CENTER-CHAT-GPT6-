@@ -2538,3 +2538,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - File changes: Append-only project memory and matching HTML trace on the existing engine-readiness feature branch. Article is prepared as a chat draft only; not added to the product/news repository because that repository's README could not be fetched through the current GitHub connector attempt.
 - Verification: GitHub Changelog source retrieved. Command Center memory and HTML were fetched before update; post-write read-back to be checked. News repository content access NOT VERIFIED. No Blogger draft, live publication, GitLab mirror, Telegram delivery, deployment, engine activation or security-setting change.
 - Scope: GitHub only.
+
+
+## 2026-11-29 — DR-TRTT-OPS-001 — AI & GitOps news HTML PR prepared
+- Trigger: Owner approved proceeding with the TRTT Voyage editorial article aligned to DR-DK Sovereign AI OS, Automated GitOps and AI-Driven Workflow, and Headless AI-Powered Content Pipeline.
+- Decision: Create an English, source-backed HTML draft about GitHub Agentic Workflows reaching general availability on 28 October 2026. Preserve the distinction between industry capabilities and TRTT's own verified runtime status. Keep the draft unpublished and excluded from production build output.
+- Repository discovery: Current GitHub organization listing identified the active website/publishing repository as TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT. The older Cocvghuj-trtt-news-bot name from the registry was not resolvable through the connector. Read README.md and AGENTS.md before edits.
+- File changes in website repository branch feature/trtt-ai-gitops-editorial-20261129: added editorial-drafts/2026-11-29-github-agentic-workflows.html; added editorial-drafts to build.js ignored directories; appended README editorial-draft handling policy. No homepage feed, Blogger, deployment, theme, DNS or production changes.
+- Verification: All three changed files were fetched from the feature branch after writes; build exclusion, README policy, article title, noindex metadata, official source URL and embedded official image URL were confirmed. Automated build/tests NOT TESTED. Deployment and live page NOT TESTED. PR creation pending.
+- Source: GitHub Changelog, GitHub Agentic Workflows generally available, published 28 October 2026 (https://github.blog/changelog/2026-10-29-github-agentic-workflows-generally-available/); GitHub's open-source gh-aw repository (https://github.com/github/gh-aw).
+- Scope: GitHub only. GitLab, Blogger and Telegram untouched.
