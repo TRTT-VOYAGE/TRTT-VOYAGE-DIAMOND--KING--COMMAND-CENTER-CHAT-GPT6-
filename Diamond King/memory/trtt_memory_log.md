@@ -2181,3 +2181,14 @@ Policy: append-only; preserve all earlier entries.
 - **Verified steps:** source package validator PASS; every Blogger HTML draft offline validator PASS; full unit test suite PASS.
 - **PR status:** OPEN, unmerged, mergeable true at final fetch. No agent merge performed.
 - **Blogger:** No main-branch push occurred; no Blogger draft workflow ran and no Blogger Post ID was returned. Blogger DRAFT status remains NOT TESTED.
+
+
+### GitLab mirror verification — Stage 5 Blogger draft package — 2026-11-29
+
+- **GitLab project:** Private `trttnews24bd-group/Cocvghuj-trtt-news-bot`, project ID `88270725`.
+- **GitLab MR !34:** https://gitlab.com/trttnews24bd-group/Cocvghuj-trtt-news-bot/-/merge_requests/34 is OPEN/unmerged. Source branch `feature/stage5-blogger-draft-distribution-20261129`; target `feature/trtt-blog-github-gitlab-bridge-20261128`.
+- **GitLab mirror commit:** `1f9c2b4e8202dbce4a257709f5ce13a5f0a112a8`.
+- **Parity:** GitLab blob IDs exactly match all five GitHub source blobs for the validation workflow, article, BUILD-LOG at mirror commit, runbook and tests. GitLab main untouched; existing MR !33 untouched.
+- **GitLab CI:** Pipeline `3128158657`, job `18460635455`, failed before runner start with `ci_quota_exceeded`; no test actually ran. GitLab CI NOT PASS.
+- **GitHub follow-up:** Appended this mirror evidence to TRTT Blog `docs/BUILD-LOG.md` on PR #9. New latest head `6cdc441dda67a3aef70814d30862642a540e2269`; the follow-up GitHub Actions run had not appeared at the time of this memory append. Previous exact-head CI run `46229930903` passed all steps.
+- **Next:** Recheck GitHub PR #9 CI on latest head. Keep PR #9 and GitLab MR !34 open for Owner review/merge. Blogger API/DRAFT status remains NOT TESTED until the GitHub PR is merged and workflow returns a verified Post ID and DRAFT status.
