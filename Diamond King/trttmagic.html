@@ -1346,3 +1346,11 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>Inspection of <code>.github/workflows/codeql.yml</code> shows the analyze job has <code>contents: read</code>, <code>security-events: write</code>, and <code>pull-requests: read</code>, but no <code>actions: read</code>. This missing permission is the leading cause indicated by the error; the log does not show a vulnerability finding. Proposed minimal repair: add <code>actions: read</code> to the analyze job permissions, then rerun CodeQL and verify success. No workflow edit was made during this check-only turn.</p>
 <p>Decision: do not merge PR #193 until the check is repaired and passes. GitHub-only; no secrets, settings, deployment, GitLab, Blogger or Telegram operations.</p>
 </section>
+
+<section id="authorized-codeql-permission-repair-20261129">
+<h2>2026-11-29 — Authorized CodeQL Permissions Repair</h2>
+<p>Owner explicitly authorized the minimal CodeQL permission fix after run #170 failed. PR #193 was OPEN, unmerged, mergeable=true at branch head <code>4fa64b03651bad4dd55982a19998fe2263cb0e4f</code>. CodeQL run #171 (<code>46273932685</code>) was still in progress on that prior head when checked.</p>
+<p>Run #170 scanned 12/12 HTML files, then Analyze failed because the integration could not access <code>GET /actions/workflow-runs/{run_id}</code>. The analyze job did not declare <code>actions: read</code>.</p>
+<p>Authorized change: add only <code>actions: read</code> to the existing analyze job permissions in <code>.github/workflows/codeql.yml</code>. Preserve existing permissions. Read back the changed files, inspect the PR diff, and verify the new CodeQL result. Do not merge.</p>
+<p>GitHub feature branch and PR #193 only. No settings, secrets, deployment, GitLab, Blogger or Telegram operations.</p>
+</section>
