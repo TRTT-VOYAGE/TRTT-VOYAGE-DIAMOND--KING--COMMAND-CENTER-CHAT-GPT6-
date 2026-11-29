@@ -2717,3 +2717,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Do not use paid browser automation, wallet top-up, or a paid fallback. Do not claim Blogger draft creation without a verified Actions run, Blogger Post ID and read-back status. No live publish.
 - **File changes:** Append this entry to the memory log and mirror it as a new section in Diamond King/trttmagic.html on this feature branch; preserve all prior content.
 - **Verification:** Source files fetched from main before append. Feature-branch read-back and PR creation are the next verification steps. Blogger Draft: NOT VERIFIED; GitLab and Telegram: NOT TESTED.
+
+
+## Entry — 2026-11-29 — News PR #158 Merge and Blogger Workflow Verification Pending
+
+- **Timestamp:** 2026-11-29 17:52 Europe/Rome (UTC+01:00)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner continued the request to send the GitHub Agentic Workflows news article to the TRTT Voyage Blogger pipeline.
+- **GitHub PR:** News repository PR #158, “Create uniquely titled Blogger draft without overwriting existing post,” was inspected before merge. Its two Netlify deploy-preview statuses were SUCCESS; no submitted reviews or review threads were returned; PR was mergeable.
+- **Merge:** PR #158 merged successfully using expected head SHA `a5f09ac9a28def74d8dd668bbaf92dd8865d5966`. Merge commit: `b8b9a3fde416009c889ca2f68ce72a6663cf0ee9`.
+- **Post-merge verification:** PR metadata confirms CLOSED and merged=true. The new article file was fetched from `main`; the unique title, embedded official GitHub image, TRTT branding and labels are present.
+- **Blogger workflow:** The available commit-workflow lookup returned no runs because that connector lookup is limited to pull-request-triggered runs. A push-triggered Blogger workflow execution, Blogger Post ID and DRAFT status are therefore NOT VERIFIED. The earlier same-title conflict remains preserved; no existing Blogger post was overwritten.
+- **Decisions:** Do not claim a Blogger draft until the workflow result and Blogger read-back confirm its Post ID and DRAFT status. No LIVE publish or Telegram send.
+- **Other systems:** GitLab mirror NOT TESTED. No paid browser automation, wallet top-up, secret access, deployment, DNS/security change, or destructive operation.
+- **Verification:** This entry and the matching command-center trace are being appended additively on a feature branch; read-back and PR creation are the next verification steps.
