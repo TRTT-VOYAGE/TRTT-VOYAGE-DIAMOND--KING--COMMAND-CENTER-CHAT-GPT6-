@@ -2444,3 +2444,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - Follow-up verification: Workflow run 46257220505 job 141328488851 completed with configuration error. The Analyze step ran and CodeQL scanned 12/12 HTML files; post-processing then failed with “Resource not accessible by integration” while requesting workflow-run metadata. The log states CodeQL job status was configuration error.
 - Interpretation: This run does not establish a source-code vulnerability finding, nor does it establish a clean security scan. Treat CodeQL as FAIL / configuration-blocked until repository Actions permissions/integration access is reviewed by an authorized maintainer and a fresh run succeeds. Do not change permissions automatically.
 - Evidence: GitHub Actions job log for run 46257220505, job 141328488851.
+
+
+## 2026-11-29 — DR-DK Project Spawner MVP build
+- Timestamp: 2026-11-29T12:38:00+01:00
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner asked Diamond King to build a spawned project under DR-DK SOVEREIGN AI OS.
+- Decision: Build the first child product as DR-DK Project Spawner: a local-first, deterministic project starter generator that creates a Markdown project brief, machine-readable capability contract and acceptance checklist from one idea. Keep the product bounded and do not claim model-powered generation or autonomous repository creation.
+- GitHub source: TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS, feature branch `feature/dr-dk-project-spawner-mvp-v1-20261129`.
+- Files added: `apps/project-spawner/index.html`, `docs/PROJECT-SPAWNER-MVP.md`, `schemas/project-capability-contract.schema.json`; README project link/description appended.
+- Safety: Static local browser app; no network calls, telemetry, secrets, third-party packages, repo enrollment, cross-repository writes, deployment or publishing. Contract defaults to inspect/dry_run and runtime disabled.
+- Verification: GitHub file writes returned commit SHAs. Full read-back and PR creation are pending. Browser execution, mobile QA, accessibility, schema validation and automated tests are NOT TESTED.
+- Scope: GitHub only. No merge, GitLab, Blogger, Telegram, production deployment, settings changes or secrets accessed.
