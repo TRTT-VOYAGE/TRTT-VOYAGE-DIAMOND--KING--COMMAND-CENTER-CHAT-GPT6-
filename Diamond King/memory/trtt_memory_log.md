@@ -2775,3 +2775,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - Editorial pillars: (1) News — verified reporting and human stories; (2) Travel — practical guides and first-hand travel experiences; (3) Founder's Diary — personal experiences and the documented TRTT Voyage building journey.
 - File changes: Append this entry to memory log and mirror in trttmagic.html on the existing feature branch.
 - Verification: Read-back to be checked after append. No merge, live-site modification, Blogger action, GitLab sync, Telegram delivery, or deployment performed.
+
+
+## 2026-11-29 19:42 CET — Batch PR Review and Merge Policy
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner asked to remember that accumulated work/PRs can be reviewed and merged together later.
+- Decision: Keep each work item on its own feature branch and PR; maintain an inventory of open PRs; defer merging until the Owner requests a batch review. At batch time, inspect each PR's exact head, diff, reviews, checks, mergeability, conflicts, and security impact, then merge sequentially only when safe. Never bypass required, failing, or pending checks or branch protections. Re-check each PR after preceding merges because base changes may introduce conflicts. Preserve append-only history.
+- Constraints: Do not claim a PR is merged unless GitHub confirms it. No bulk one-click merge assumption. GitLab, Blogger, and Telegram remain separate stages and are not implied by merging.
+- File changes: Append this entry to the memory log and mirror it in trttmagic.html on the existing feature branch.
+- Verification: Read-back to be checked after append. No merge or external publishing performed.
