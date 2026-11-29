@@ -2654,3 +2654,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Known audit gaps from PR #137:** `post_news_draft_v2.py` contained fixed Nov 9–10 articles and was not a current-news feed; route queue lacked source URLs, source timestamps, and fare verification metadata; structural HTML validation was not claim-to-source fact-checking; reviewed editorial evidence manifest/gate and runtime Blogger draft read-back remained NOT VERIFIED / NOT TESTED.
 - **Decision:** Do not create a duplicate news engine. Next work must inspect and continue the existing news pipeline, starting from its real current state and unresolved audit gaps. Do not equate merged editorial PRs with a live published article or verified Blogger draft.
 - **Safety:** No news engine files modified, no Blogger post created, no Telegram message sent, no deployment, no secret access, and no destructive change.
+
+
+## Entry — 2026-11-29 — TRTT Voyage News Artwork Direction
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner supplied a GitHub Agentic Workflows article draft and a permanent TRTT Voyage news-graphic art direction for “THE ASHES FALL KING”.
+- **Decisions:** Do not create a duplicate news engine; continue using the existing news pipeline. The supplied article is treated as editorial copy, not as independently fact-checked or published content. The brand-art request specifies a reusable eagle-led identity with exact TRTT Voyage wording, dark cinematic styling, and 16:9 master plus 1:1 social adaptation.
+- **Image work:** Three original cinematic eagle-led artwork generations were produced in-chat. The generated outputs are visual drafts only; they have not been committed to the news repository or embedded in a news HTML file. The generated outputs are landscape; a verified square 1:1 export is NOT VERIFIED.
+- **Article image workflow:** Owner's stated preference is one corrected/selected image per news article, embedded in the article HTML. No separate article-specific photo upload was present in this turn, so no article-specific image was edited or embedded.
+- **File changes:** Append-only memory entry and matching command-center trace on the existing feature branch for PR #204. No news-engine source, article HTML, Blogger, Telegram, production deployment, secrets, or protected settings changed.
+- **Verification:** Existing memory log and command-center HTML were fetched from the feature branch before appending. Read-back and PR comparison are pending.
+- **Publication status:** No Blogger draft or live post was created; no Telegram message was sent. The supplied article's factual claims and source date remain independently unverified in this turn.
