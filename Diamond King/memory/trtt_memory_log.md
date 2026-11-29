@@ -2604,3 +2604,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decisions:** Preserve append-only history; continue on a feature branch and submit a PR. No merge by the agent. CodeQL artifact-only storage does not create native GitHub Security-tab Code Scanning alerts.
 - **Scope/safety:** GitHub only. No GitLab, Blogger, Telegram, production deployment, repository visibility/security settings, secrets, or destructive operations.
 - **Verification:** PR merge metadata, CodeQL run conclusion, analyze job and listed steps verified. Main-branch prior memory/HTML markers and current blob SHAs checked before this additive update. New branch read-back and PR comparison pending.
+
+
+## Entry — 2026-11-29 — PR #200 Merge and CodeQL Run #194 Verification
+
+- **Timestamp:** 2026-11-29 15:54:10 UTC (PR merge timestamp); verification continued immediately afterward.
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner sent “Next vai”; continue the GitHub-only Command Center workflow and record the latest merged PR verification.
+- **PR #200:** GitHub confirms CLOSED and merged at 2026-11-29T15:54:10Z. Merge commit: `1499ab383dad9982013e0f4a429ccc9845cc61b6`. Feature branch: `feature/next-pr200-codeql-run194-verification-20261129` is the new memory-record branch, not the merged PR branch.
+- **CodeQL:** Run #194 (`46280867712`) on PR #200 head `8d90900ba7eeb904c5c05ee30caf330deb75f490` completed SUCCESS. Analyze job `141402493273` completed SUCCESS; all listed steps (setup, checkout, initialization, analysis, SARIF archive, post-analysis cleanup, and completion) succeeded.
+- **SARIF artifact:** `codeql-sarif-46280867712`, artifact ID `15317976766`, 83,698 bytes, not expired at verification; expiry `2026-12-13T15:53:57Z`; SHA-256 `16002efd607652e3424d7882bafba13cb4835f6e7a1af18d6c43a6fe4960e829`.
+- **Decisions:** Preserve append-only history; create a fresh feature branch and PR for this prompt. Do not merge. Artifact-only SARIF storage is not equivalent to native GitHub Security-tab Code Scanning alerts.
+- **Scope/safety:** GitHub only. No GitLab, Blogger, Telegram, production deployment, repository visibility/security settings, secrets, or destructive operations.
+- **Verification:** PR #200 state, merge commit, CodeQL run conclusion, analyze job/steps, and SARIF artifact metadata verified. Main-branch prior PR #199 memory and HTML markers verified before editing. New branch read-back and PR comparison are verified separately below.
