@@ -1051,3 +1051,13 @@ GitHub TRTT Blog PR #9 latest head 6cdc441dda67a3aef70814d30862642a540e2269; Act
 
 
 <!-- trtt-dr-trtt-ops-001-github-only-command-scope-20261129: GitHub-only operating scope. Do not perform GitLab, Blogger/blog publishing, or Telegram operations. Follow Owner chat commands within capability, safety, and approval gates. Append project memory on GitHub; use feature branches and PRs; Owner alone merges. -->
+
+
+<!-- trtt-dr-trtt-ops-001-agent-led-github-pr-merge-authorization-20261129
+Timestamp: 2026-11-29 07:26 Europe/Rome (UTC+01:00). Project: DR-TRTT-OPS-001.
+Owner explicitly authorizes Diamond King to merge GitHub PRs going forward, starting with PR #175. This supersedes earlier Owner-only merge instructions. Scope remains GitHub only; no GitLab, Blogger/blog, or Telegram operations.
+Merge policy: inspect exact head, diff, review feedback, mergeability, required checks and security impact before each merge. Never bypass failing/pending required checks or branch protections; report blockers instead. This is not blanket authorization to merge unrelated PRs without an applicable command.
+PR #175 initial state: OPEN, unmerged, mergeable true, base main, head feature/memory-stage5-blogger-distribution-20261129 at 86893b872a55956274d070a3ed0feb224a4a53ff; two memory files changed; no submitted reviews or inline review threads returned. CodeQL run 46232966423 SUCCESS. Combined status endpoint returned no status entries; no other PR-triggered workflow runs returned.
+Correction: an earlier memory line incorrectly stated Blogger secrets were absent. The evidence only showed variables unavailable in one workflow run; it does not prove stored-secret absence. Preserve historical entry and explicitly supersede its unsupported conclusion.
+Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond King/trttmagic.html on the PR feature branch. Post-write read-back and merge verification required. No non-GitHub systems touched.
+-->
