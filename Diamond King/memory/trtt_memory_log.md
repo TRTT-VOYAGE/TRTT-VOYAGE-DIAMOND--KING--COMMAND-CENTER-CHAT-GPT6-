@@ -2337,3 +2337,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - Files in blog repo: new theme candidate, new validator, new regression test, new theme specification, and append-only docs/BUILD-LOG.md.
 - Files in this repo: append this record to memory log and add matching HTML trace only; no prior memory is overwritten.
 - Marker: trtt-customer-first-sovereign-public-window-20261129
+
+
+## 2026-11-29 — Sovereign OS theme source merged; GitHub-first policy enforced
+- Project: DR-TRTT-OPS-001.
+- Blog theme source PR #10 merged: https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/10; merge commit `dc27b512247d69da5d5ac927f9024e498fd4dfb5`.
+- PR #10 exact-head validation run `46245863630` / job `141292741957` SUCCESS. Main push validation run `46245966161` SUCCESS. The first PR test attempt failed due to a validator expectation mismatch; corrected endpoint-path assertion and cache-state handling passed on the next run.
+- Theme candidate is now stored on blog repository main at `blogger/theme/TRTT-Voyage-Diamond-Horizon-Sovereign-OS.xml`. It is source-only; it has NOT been imported into Blogger. Real Blogger compiler/import and Android Chrome visual behavior remain NOT TESTED.
+- PR #10 merge triggered existing GitLab mirror workflow run `46245966208`; credential check completed and actual mirror preparation step was SKIPPED. No GitLab write/backup occurred.
+- GitHub-first policy PR #11 merged: https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/11; merge commit `cd92f03e47d6341e86a824a783a8cf4fd887299a`. PR validation run `46246146078` SUCCESS; main push validation run `46246171343` SUCCESS.
+- Mirror workflow is now `workflow_dispatch` only, with no push or schedule trigger. AGENTS.md and README record the optional 3–7 day backup policy requiring explicit Owner trigger. Regression test prevents automatic push/schedule triggers. No GitLab backup performed.
+- GitHub remains the only active workspace; the blog is the intended public showcase window. No Blogger import/publication, Telegram, DNS, production deployment, or secret access.
+- Marker: `trtt-github-first-sovereign-theme-merged-20261129`
