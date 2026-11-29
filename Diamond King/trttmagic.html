@@ -1369,3 +1369,11 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>Decision:</strong> Do not suppress SARIF upload or bypass the security check. Repository security settings are not changed without explicit Owner approval. Owner must confirm Code Scanning eligibility for this private repository and authorize enabling it if available. Then rerun CodeQL and verify the final result. PR #193 was verified merged, but its CodeQL run failed.</p>
 <p><strong>Verification:</strong> Job logs inspected; exact failure identified. Memory and command-center entries appended on a new feature branch; read-back verification pending. GitHub only; GitLab, Blogger, Telegram, production deployment and secrets untouched.</p>
 </section>
+
+
+<section id="private-repo-codeql-sarif-artifact-20261129">
+<h2>2026-11-29 — Private Repository CodeQL Artifact Mode</h2>
+<p>The Command Center repository is verified PRIVATE. GitHub Code Scanning upload/alerts require a public repository or GitHub Code Security for an eligible paid organization plan. Repository visibility is not changed without Owner action.</p>
+<p>The CodeQL workflow is adapted to run analysis locally, set <code>upload: never</code>, save SARIF under <code>sarif-results</code>, and archive the report as a 14-day Actions artifact. The unused <code>security-events: write</code> permission is removed; <code>actions: read</code>, <code>contents: read</code>, and <code>pull-requests: read</code> remain.</p>
+<p>This provides scan output for inspection but does not publish alerts to the GitHub Security tab. Execution and artifact availability remain pending until the PR workflow completes.</p>
+</section>
