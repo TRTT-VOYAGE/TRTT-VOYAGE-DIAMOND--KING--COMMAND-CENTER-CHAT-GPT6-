@@ -2642,3 +2642,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Preserve GitHub-only operational scope. Next useful build direction is a separate TRTT Automated News Engine, prioritizing Sardinia News, source verification, and English editorial output. Do not claim news automation exists until a dedicated implementation is built and tested.
 - **Safety:** No merge by agent, no GitLab mirror, Blogger draft, Telegram send, deployment, settings/security change, or secret access.
 - **Next action:** Finish post-merge CodeQL job/artifact verification, then open a separate feature PR for the next scoped news-engine stage only if the existing repository is inspected and duplication is ruled out.
+
+
+## Entry — 2026-11-29 17:01 Europe/Rome — Owner Corrects News Engine Context
+
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger summary:** Owner challenged the proposal to create a new TRTT Automated News Engine, noting news work already exists and instructing the agent to check memory.
+- **Correction:** Prior memory and GitHub PR inspection confirm existing news automation and draft infrastructure. The agent's proposal to create a duplicate engine was incorrect and is withdrawn.
+- **Existing components recalled from prior work:** `engine/trtt_auto_builder.py`, `engine/location_news.py`, `engine/main.py`, `scripts/daily_news_generator.py`, `scripts/next_gen_engine.py`, and Sardinia/winter-flight/Sanluri draft generators in the TRTT news-bot repository.
+- **GitHub PR evidence:** PR #131 (OpenRouter free daily TRTT blog draft agent) merged 2026-11-28; PR #132 (central Blogger DRAFT intake) merged 2026-11-26; PR #137 (workflow/editorial safety stabilization) merged 2026-11-26; PR #148 (GitHub Agentic Workflows editorial draft) merged 2026-11-29; PR #150 (MCP/Agent Skills/AAIF editorial draft) merged 2026-11-29.
+- **Known audit gaps from PR #137:** `post_news_draft_v2.py` contained fixed Nov 9–10 articles and was not a current-news feed; route queue lacked source URLs, source timestamps, and fare verification metadata; structural HTML validation was not claim-to-source fact-checking; reviewed editorial evidence manifest/gate and runtime Blogger draft read-back remained NOT VERIFIED / NOT TESTED.
+- **Decision:** Do not create a duplicate news engine. Next work must inspect and continue the existing news pipeline, starting from its real current state and unresolved audit gaps. Do not equate merged editorial PRs with a live published article or verified Blogger draft.
+- **Safety:** No news engine files modified, no Blogger post created, no Telegram message sent, no deployment, no secret access, and no destructive change.
