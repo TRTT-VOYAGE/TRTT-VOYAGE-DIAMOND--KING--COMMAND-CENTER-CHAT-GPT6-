@@ -1360,3 +1360,12 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>Added only <code>actions: read</code> to the <code>analyze</code> job permissions in <code>.github/workflows/codeql.yml</code>. Workflow commit: <code>4e5cefd1b655898309004d0e58ea019c857e1a8f</code>. The workflow was fetched back from the feature branch; the new permission and all existing permissions were confirmed. PR #193 workflow diff is exactly +1 line / -0 lines.</p>
 <p>PR #193 remains OPEN, unmerged, and mergeable=true. New CodeQL run <code>46274074151</code> started on the updated workflow commit and was still IN_PROGRESS at last check. Final success is NOT VERIFIED. Keep PR unmerged until the check finishes successfully.</p>
 </section>
+
+
+<section id="codeql-retry-security-feature-blocker-20261129">
+<h2>2026-11-29 — CodeQL Retry Failure: Code Scanning Feature Disabled</h2>
+<p>CodeQL workflow run <code>46274132763</code> (attempt 2), job <code>141382561262</code>, on head <code>8f658b36f950d69fce14a2a209cae6a91aceefca</code> completed with failure. Checkout and Initialize CodeQL succeeded; Analyze scanned 12/12 HTML files and exported SARIF, but upload failed.</p>
+<p><strong>Exact API error:</strong> “Code scanning is not enabled for this repository. Please enable code scanning in the repository settings.” The action also emitted a secondary warning about CodeQL API access and <code>security-events: read</code>. Adding <code>actions: read</code> alone did not resolve the failure.</p>
+<p><strong>Decision:</strong> Do not suppress SARIF upload or bypass the security check. Repository security settings are not changed without explicit Owner approval. Owner must confirm Code Scanning eligibility for this private repository and authorize enabling it if available. Then rerun CodeQL and verify the final result. PR #193 was verified merged, but its CodeQL run failed.</p>
+<p><strong>Verification:</strong> Job logs inspected; exact failure identified. Memory and command-center entries appended on a new feature branch; read-back verification pending. GitHub only; GitLab, Blogger, Telegram, production deployment and secrets untouched.</p>
+</section>
