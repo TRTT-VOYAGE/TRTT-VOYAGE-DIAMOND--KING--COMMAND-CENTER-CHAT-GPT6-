@@ -2536,3 +2536,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Authorized change:** Add only actions: read to the existing analyze job permissions in .github/workflows/codeql.yml. Preserve existing contents:read, security-events:write, and pull-requests:read. Do not broaden other permissions.
 - **Verification plan:** Read back all three changed files; inspect the new commit and PR diff; wait for CodeQL on the updated head and inspect its final result. Do not merge.
 - **Scope:** GitHub feature branch and PR #193 only. No settings, secrets, deployment, GitLab, Blogger or Telegram operations.
+
+## 2026-11-29 — CodeQL permission repair applied and verified
+- **Result:** Added only `actions: read` to the `analyze` job permissions in `.github/workflows/codeql.yml`.
+- **Workflow commit:** `4e5cefd1b655898309004d0e58ea019c857e1a8f`.
+- **Read-back:** Workflow fetched from the feature branch; the `actions: read` line and all existing permissions were confirmed.
+- **PR diff:** Workflow change is exactly +1 line / -0 lines. PR #193 remains OPEN, unmerged, and mergeable=true; current head at verification was `4e5cefd1b655898309004d0e58ea019c857e1a8f`.
+- **CodeQL verification:** New run `46274074151` started on the updated workflow commit; it was still IN_PROGRESS at last check. Final success is NOT VERIFIED.
+- **Decision:** Keep PR #193 unmerged until CodeQL finishes successfully and the final check is inspected.
