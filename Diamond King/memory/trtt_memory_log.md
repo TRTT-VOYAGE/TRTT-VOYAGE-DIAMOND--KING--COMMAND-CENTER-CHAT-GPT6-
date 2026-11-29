@@ -2544,3 +2544,10 @@ Verification: Source files were fetched from the feature branch before update. P
 - **PR diff:** Workflow change is exactly +1 line / -0 lines. PR #193 remains OPEN, unmerged, and mergeable=true; current head at verification was `4e5cefd1b655898309004d0e58ea019c857e1a8f`.
 - **CodeQL verification:** New run `46274074151` started on the updated workflow commit; it was still IN_PROGRESS at last check. Final success is NOT VERIFIED.
 - **Decision:** Keep PR #193 unmerged until CodeQL finishes successfully and the final check is inspected.
+
+## 2026-11-29 16:07 CET — Repository visibility guidance
+- **Trigger:** Owner asked which TRTT repository should be made public in relation to the private-repository CodeQL limitation.
+- **Decision:** Do not make the Command Center repository public. Keep it private; continue the CodeQL SARIF artifact workflow. Native GitHub Code Scanning alerts on a private repository require an eligible Code Security plan. If native alerts become essential, first identify a separate code-only repository and complete a full secrets, personal-data, workflow, and configuration audit before the Owner considers changing its visibility.
+- **File changes:** Append-only memory entry and matching HTML trace on `feature/repo-visibility-guidance-memory-20261129`; no repository visibility or security settings changed.
+- **Verification:** GitHub branch created; existing memory files fetched before append. Read-back and PR verification pending.
+- **Scope:** GitHub only. No GitLab, Blogger, Telegram, deployment, merge, or secrets operations.
