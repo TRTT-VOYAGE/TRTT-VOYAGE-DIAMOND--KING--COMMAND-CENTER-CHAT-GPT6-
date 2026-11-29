@@ -2692,3 +2692,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in the command-center HTML on the new feature branch.
 - **Safety:** No news repository changes, Blogger draft/live publication, Telegram delivery, deployment, secret access, or settings change.
 - **Verification:** Source files fetched from main before branch creation; post-append readback and PR comparison to follow.
+
+
+## Entry — 2026-11-29 — Recheck Brand Asset Upload
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner said “এবার দেখুন” and requested another inspection of the GitHub brand assets.
+- **Repository inspection:** Re-fetched `assets/brand/` from `TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT` on `main`. Directory now contains README.md, the existing SVG master, the existing JPG master (282,875 bytes), and an additional JPEG file `TRTT-VOYAGE-THE-ASHES-FALL-KING-MASTER-16x9png.jpeg` (176,832 bytes; blob SHA `19da68cf7b6ee655a9003398becfb41e54b6b07a`).
+- **Decision:** Confirm the additional JPEG is present in the repository. Do not assume it is a separate owner photograph or visually identical/different from the JPG: binary image inspection was not completed. Preserve all existing assets.
+- **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
+- **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
+- **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
