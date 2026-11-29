@@ -2880,3 +2880,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - Verification: PR #127 closed with merged=true at 2026-11-29T19:14:47Z; merge commit 828783b762186e337ff1cdd8539808aba3e83ab9. PR #128 rechecked and mergeable=false. No GitLab, Blogger, Telegram or production deployment action performed.
 - File changes: Append this entry to memory log and mirror in trttmagic.html on feature/memory-pr127-merge-and-pr-inventory-20261129.
 - GitLab/Blogger/Telegram: Not executed.
+
+
+## 2026-11-29 — Continuation: PR #229 Merge and Safety Recheck
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner sent continuation signal (👉).
+- Decisions: Reviewed PR #229; it contained only append-only updates to the memory log and HTML mirror, with no review submissions, review threads, or status contexts. Mergeability was true, so merged by squash using exact head SHA. Rechecked command-center PR #128: actions/checkout v7 affects only CodeQL (push/pull_request/schedule/workflow_dispatch) and the central dispatcher (workflow_dispatch); neither changed workflow uses pull_request_target or workflow_run. However GitHub reports PR #128 mergeable=false after base updates, so it remains held without force. News PR #91's Netlify deploy-preview check remains pending, so it is not merged. No deployment approval inferred.
+- Verification: PR #229 closed with merged=true at 2026-11-29T19:26:25Z; merge commit 2ed2a4fbbb460a13dd74c386680763e4081c9302. Both memory files read back from main and the PR #127 inventory marker was found. PR #128 mergeable=false; News PR #91 deploy-preview=pending.
+- File changes: Append this entry to memory log and mirror in trttmagic.html on feature/memory-continuation-20261129-1927.
+- GitLab/Blogger/Telegram/production deployment: Not executed.
