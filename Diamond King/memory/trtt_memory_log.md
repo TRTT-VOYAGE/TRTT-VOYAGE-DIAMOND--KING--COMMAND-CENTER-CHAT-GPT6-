@@ -2704,3 +2704,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+
+## Entry — 2026-11-29 17:12 Europe/Rome — Image-Embedded Blogger Draft Submission
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner objected that the quick Blogger HTML omitted the news image and instructed the agent to submit the article with its image, without requiring manual copy/paste.
+- **Decision:** Use the existing GitHub Agentic Workflows article and preserve its embedded official GitHub image. Correct the primary Changelog URL to the 2026-10-28 announcement. Prepare Blogger-safe HTML with the required TRTT marker and source links.
+- **Execution:** Created issue #155 in `TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT` with the `trtt-task` label, which triggered the existing `TRTT Master Control` workflow. The issue body included the full image-embedded HTML.
+- **Blogger evidence:** GitHub Actions bot commented on issue #155: “Blogger draft created successfully. Post ID: 2016905476948078478”. Workflow uses `isDraft=true`. No live publish was requested or performed. Blogger-side read-back verification was not available in this execution.
+- **File changes:** Append this entry to the Command Center memory log and mirror it in `Diamond King/trttmagic.html` on this feature branch. News repository changes were limited to issue #155; no source file was modified.
+- **Safety:** No secrets accessed or exposed; no Telegram delivery, GitLab sync, live publish, deployment, settings change, or merge performed.
+- **Verification:** Issue #155 and the bot confirmation were read back. Blogger draft creation is evidenced by the workflow success comment and returned Post ID; independent Blogger status read-back remains NOT VERIFIED.
