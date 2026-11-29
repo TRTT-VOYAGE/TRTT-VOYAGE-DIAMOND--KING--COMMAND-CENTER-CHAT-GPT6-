@@ -2472,3 +2472,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - Changes: Append this memory entry and a matching HTML trace in this Command Center feature branch; no existing history is removed.
 - Verification: OS README, engine-map.json, ENGINE-CONNECTION-MATRIX.md, repositories.json, Command Center README, and existing memory/HTML tail were fetched from GitHub. Repository metadata confirmed OS private visibility and connected integration permissions. Runtime execution, all-repository health, security scan, bug checks, link checks and live deployment remain NOT TESTED.
 - Scope: GitHub only. No secret values accessed, no runtime enabled, no settings changed, no production deployment, no GitLab, Blogger or Telegram operations.
+
+
+## 2026-11-29 — PR #193 CodeQL failure diagnosis
+- Timestamp: 2026-11-29T17:25:00+01:00
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner reported PR #193 failed; inspect the exact current PR and workflow evidence.
+- PR state at recheck: PR #193 remains OPEN and unmerged; latest metadata reports mergeable=true. Head SHA 14f72fef70daea3bdf12c90266387c9b35d3822b. This does not mean checks passed.
+- Workflow evidence: CodeQL Security Analysis run 46259696585, job 141336304298, completed FAILURE. Checkout and CodeQL initialization succeeded. Analyze ran and scanned 12/12 HTML files, then failed during SARIF post-processing/telemetry when the integration received “Resource not accessible by integration” from GET /repos/{owner}/{repo}/actions/runs/{run_id}. The log states “CodeQL job status was configuration error.”
+- Interpretation: This run does not establish a source-code vulnerability, but it is not a successful security scan. Keep CodeQL status FAIL / configuration-blocked until repository Actions integration permissions are reviewed by an authorized maintainer and a fresh run completes successfully.
+- Decision: Do not bypass required checks, change Actions permissions, alter workflow security, or merge PR #193. No rerun was triggered because the underlying integration access issue has not been corrected.
+- Changes: Append this diagnosis to the existing PR #193 feature branch memory log and HTML trace. No history removed.
+- Verification: PR metadata, diff, commit workflow runs, job steps and decoded job log were inspected. Both memory files are to be read back after this append.
+- Scope: GitHub only. No secrets, settings changes, GitLab, Blogger, Telegram or production operations.
