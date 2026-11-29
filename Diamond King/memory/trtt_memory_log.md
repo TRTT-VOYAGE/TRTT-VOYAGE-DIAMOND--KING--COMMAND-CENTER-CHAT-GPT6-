@@ -2231,3 +2231,13 @@ Decisions: Confirm the canonical repository as TRTT-VOYAGE/trttvoyage-diamond-ki
 File changes: Appended this entry to Diamond King/memory/trtt_memory_log.md and a matching trace marker to Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129. Existing history preserved.
 Verification: Both target files fetched from the feature branch before writing. PR #175 was OPEN, unmerged, and mergeable at head a939582c1519d223d29a9dc1210d63863d2a612a before this append. Post-write read-back required.
 -->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-github-only-command-scope-20261129
+Timestamp: 2026-11-29 (time not supplied by repository connector)
+Project: DR-TRTT-OPS-001
+Trigger summary: Owner narrowed the agent's operational scope to GitHub only and asked the agent to follow commands given in chat while updating GitHub and project memory.
+Decisions: From this instruction onward, perform project work only on GitHub. Do not perform GitLab, Blogger/blog publishing, or Telegram operations. Follow applicable Owner commands in chat within platform capabilities, safety requirements, and approval gates. Keep repository changes append-only where memory/history is concerned; work on feature/* branches, create PRs, and never merge PRs because Owner alone merges. For every new project prompt, append a structured memory record and matching trace marker to the canonical GitHub command-memory repository. Be transparent when a request cannot be executed or verified; never claim an action succeeded without evidence.
+File changes: Appended this scope decision to Diamond King/memory/trtt_memory_log.md and mirrored the trace marker in Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129.
+Verification: Source files were fetched from the feature branch before update. Post-write read-back required. No GitLab, Blogger, blog, or Telegram tool was used.
+-->
