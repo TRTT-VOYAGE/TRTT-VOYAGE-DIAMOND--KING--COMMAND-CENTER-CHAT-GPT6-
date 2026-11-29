@@ -2594,3 +2594,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Read-back:** Both new files fetched from the feature branch. SVG blob SHA `dd44e68f153dc7131d8a05fa8ba651877bde7f8a`; README blob SHA `0b331edf2581d11d77a3a4a828fd5e47e9d634fb`. SVG title/brand markers and README usage boundaries confirmed.
 - **Important format note:** This is original vector artwork (SVG), not a raster PNG/JPEG. It can be opened in a browser and converted to raster later if a publishing workflow needs PNG/WebP.
 - **Verification boundary:** GitHub branch/file creation and read-back PASS. Automated SVG rendering/browser QA, CI, merge, production deployment, Blogger publishing and Telegram distribution NOT TESTED/not performed. Owner review/merge required. GitHub-only; no GitLab, secrets, settings or production systems touched.
+
+
+## Entry — 2026-11-29 — Owner Confirmed Merge of Eagle Master Artwork PR #149
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner replied “done vai” after reviewing the Diamond King original eagle master artwork PR.
+- **GitHub verification:** PR #149 is CLOSED and `merged=true`; merged at `2026-11-29T13:35:02Z`; merge commit `6b251748a4836ad71abe6769b92e7b135de931b3`.
+- **Main-branch read-back:** `assets/brand/the-ashes-fall-king-master.svg` exists on main with blob SHA `dd44e68f153dc7131d8a05fa8ba651877bde7f8a`; `assets/brand/README.md` exists on main with blob SHA `0b331edf2581d11d77a3a4a828fd5e47e9d634fb`.
+- **Checks:** Build PASS, validate PASS, CodeQL PASS, Python/JS/Actions analysis PASS, auto-validation PASS, safe-check PASS. Deploy and protected-assets validation were SKIPPED; neutral policy checks completed. No deployment is claimed.
+- **Decision:** Master artwork is now merged into the repository's main branch and can be treated as the approved source identity for future TRTT Voyage editorial artwork. Per-story derivative images remain separate reviewable assets; no automatic publication.
+- **Verification:** Merge state, merge commit, checks and both main-branch file read-backs verified. No GitLab, Blogger, Telegram, production deployment, or other scope expansion.
