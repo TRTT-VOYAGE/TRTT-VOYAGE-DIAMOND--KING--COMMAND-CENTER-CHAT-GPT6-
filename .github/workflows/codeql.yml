@@ -18,7 +18,6 @@ jobs:
     permissions:
       actions: read
       contents: read
-      security-events: write
       pull-requests: read
     steps:
       - name: Checkout
@@ -28,5 +27,16 @@ jobs:
         with:
           languages: javascript-typescript
           queries: security-extended
-      - name: Analyze
+      - name: Analyze and save SARIF locally
         uses: github/codeql-action/analyze@v3
+        with:
+          output: sarif-results
+          upload: never
+      - name: Archive CodeQL SARIF report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: codeql-sarif-${{ github.run_id }}
+          path: sarif-results
+          if-no-files-found: warn
+          retention-days: 14
