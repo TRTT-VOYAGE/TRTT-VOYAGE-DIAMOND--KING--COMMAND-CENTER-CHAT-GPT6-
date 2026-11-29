@@ -2146,3 +2146,20 @@ Policy: append-only; preserve all earlier entries.
 - **Post-merge verification:** All six changed files fetched from Sovereign OS `main` and matched the reviewed branch blob SHAs. Files: workflow, verification workflow docs, empty evidence example, JSON schema, Python validator and unit tests.
 - **Memory status:** This outcome addendum is appended to the same feature branch; PR and final read-back pending.
 - **No external side effects:** GitLab mirror, live partner-account checks, Blogger draft creation, Blogger live publishing, payments, analytics collection and Telegram delivery remain NOT TESTED/not performed.
+
+
+## 2026-11-29 — STAGE 5 BLOGGER DRAFT-FIRST DISTRIBUTION
+
+- **Timestamp:** 2026-11-29, Europe/Rome (UTC+01:00)
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner approved continuation with “Ok করো” after the Stage 5 partner-offer verification intake.
+- **GitHub-first inspection:** Inspected TRTT Blog `AGENTS.md`, open PRs, Blogger DRAFT-only workflow, Blogger HTML draft creator/validator, package validation workflow, tests, current draft, affiliate disclosure, Travelpayout register and Amazon Picks catalogue. No open PR existed at inspection.
+- **Source research:** Rechecked official Barumini Foundation tickets/opening-hours page and official Su Nuraxi page on 29 November 2026. The operator currently says guided tours are required; tours depart every 30 minutes and last approximately one hour; bad weather may restrict access; comfortable clothing and non-slip shoes are recommended; a combined ticket covers Su Nuraxi, Casa Zapata and Giovanni Lilliu Centre. No price or availability claim is included.
+- **Image rights:** Reused the same Su Nuraxi Wikimedia Commons image already present in the repository’s earlier guide, retaining attribution to Domimf and CC BY-SA 3.0 statement.
+- **TRTT Blog PR #9:** https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/9 — branch `feature/stage5-blogger-draft-distribution-20261129`; latest head `b0504706432cb2caeed9a875235ac9da676b4c98`; open, unmerged, mergeable true at last fetch.
+- **Files in PR:** New `blog/drafts/2026-11-29-sunuraxi-booking-planning-guide.html`; new `docs/STAGE-5-BLOGGER-DRAFT-FIRST-DISTRIBUTION.md`; append-only `docs/BUILD-LOG.md`; update `.github/workflows/validate.yml` to validate all HTML drafts offline; update `tests/test_blog_package.py` with a subprocess validation test for each HTML draft.
+- **Blogger draft behavior:** Existing workflow runs on push to main for changed `blog/drafts/*.html`; it checks presence of `BLOGGER_BLOG_ID`, `BLOGGER_CLIENT_ID`, `BLOGGER_CLIENT_SECRET`, `BLOGGER_REFRESH_TOKEN` without printing values. Missing secrets skip creation. If configured, it inserts only with `isDraft=True` and verifies Post ID, title, content and DRAFT status. No Blogger API call occurred in this turn.
+- **CI status:** GitHub Actions validation run `46229887426`, job `141243118778`, was QUEUED at last inspection. CI result pending; do not report PASS until completed successfully.
+- **Safety:** New article has no affiliate links, prices, commissions, transport fares or live availability claims. Existing affiliate data files unchanged. No live Blogger publish/theme import/page mutation, payment, analytics collection, Telegram send, GitLab write, secret access or production deployment.
+- **Next:** Verify CI and read back all five changed files. Owner review/merge of PR #9 is required before Blogger workflow can run. After merge, require a verified Blogger Post ID and DRAFT read-back before claiming a Blogger draft exists.
+- **Memory change:** This entry and matching HTML trace are appended on this feature branch; memory PR and post-merge read-back pending.
