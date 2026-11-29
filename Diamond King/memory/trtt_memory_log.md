@@ -2553,3 +2553,18 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Do not merge either PR; Owner retains merge approval. Native GitHub Security-tab alerts remain unavailable on the private repository under the current plan; SARIF artifact is the verified alternative.
 - **File changes:** Append-only memory entry and HTML trace on `feature/next-codeql-artifact-verification-memory-20261129`; read-back verification pending.
 - **Scope:** GitHub only; no visibility, security settings, deployment, GitLab, Blogger, Telegram, or secrets operations.
+
+
+## 2026-11-29 — PRs #194–#196 merge and append-only integrity audit
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger:** Owner asked Diamond King to inspect PRs #194, #195, and #196.
+- **Verified PR state:** PR #194 merged at 15:38:41 CET (merge commit 630dee69e573d0fc4b134f218d64a62040e07370); PR #195 merged at 15:40:20 CET (merge commit a6c0121c71c584c7f6f5257a2a62ecd91dddad5a); PR #196 merged at 15:42:01 CET (merge commit 8b78de601f2c79e81a9fa80f7f76356ba7e1a8df). All three are CLOSED and merged=true.
+- **Append-only audit finding:** PR #195's merged diff removed the CodeQL retry-failure diagnosis and private-repository SARIF-mode records that PR #194 had added to the memory log and HTML trace. PR #196's merged diff then removed the repository-visibility guidance entry and its HTML section that PR #195 had added. This is inconsistent with the project's append-only history rule.
+- **Recovery:** This entry and the corresponding HTML trace restore the missing historical information additively at the end of both files. Existing current content is preserved; no existing line is edited or deleted by this recovery commit.
+- **PR #194 historical record:** CodeQL upload previously failed because native Code Scanning was not enabled for this private repository. The chosen safe workaround is local SARIF generation with upload disabled and a 14-day Actions artifact. This artifact mode does not create Security-tab alerts. No repository visibility or security settings were changed.
+- **PR #195 historical record:** Decision was to keep the Command Center private; do not make it public merely to enable native Code Scanning. Any separate public code-only repository would require a secrets, personal-data, workflow, and configuration audit first.
+- **PR #196 historical record:** CodeQL run 46276329489 (run #179) succeeded; job 141388292509 succeeded; SARIF artifact codeql-sarif-46276329489 existed (83,696 bytes; expiry 2026-12-13).
+- **Current CodeQL verification:** Run 46279866557 (run #186) completed SUCCESS on head 1780ae3100bc52d2ac673f4bcae3e9a64f4e674d. Job 141399360764 and all listed steps succeeded. Artifact 15317501650, codeql-sarif-46279866557, exists (83,700 bytes), expires 2026-12-13; digest sha256:f4e97f6b1a070a8881bea6eae05a0590656062302f34340115fbff413a8c1a21.
+- **Current workflow:** Main branch .github/workflows/codeql.yml generates SARIF locally, uses upload: never, and archives the report as a 14-day artifact. Workflow file read-back completed.
+- **Decision:** Preserve repository privacy and restore the missing history. No merges, visibility/security setting changes, deployments, secrets, GitLab, Blogger, or Telegram operations are performed by this audit.
+- **Verification:** Current main files fetched before append. This corrective branch is additive only; read-back and PR comparison are pending.

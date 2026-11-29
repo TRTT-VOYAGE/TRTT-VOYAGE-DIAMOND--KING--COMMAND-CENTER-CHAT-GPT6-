@@ -1367,3 +1367,14 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>PR #194 and PR #195 are both OPEN, unmerged, and mergeable=true. Owner retains merge approval. The Command Center remains private; SARIF artifact mode is the verified alternative, not native Security-tab alerting.</p>
 <p>Append-only project memory trace. GitHub only; no visibility/security settings, deployment, GitLab, Blogger, Telegram, or secrets operations.</p>
 </section>
+
+
+<section id="pr-194-196-append-only-recovery-audit-20261129">
+<h2>2026-11-29 — PRs #194–#196 Merge and Append-Only Integrity Audit</h2>
+<p>PR #194 merged at 15:38:41 CET (merge commit <code>630dee69e573d0fc4b134f218d64a62040e07370</code>); PR #195 merged at 15:40:20 CET (merge commit <code>a6c0121c71c584c7f6f5257a2a62ecd91dddad5a</code>); PR #196 merged at 15:42:01 CET (merge commit <code>8b78de601f2c79e81a9fa80f7f76356ba7e1a8df</code>). All three are CLOSED and merged=true.</p>
+<p><strong>Append-only integrity finding:</strong> PR #195 removed the CodeQL retry-failure diagnosis and private-repository SARIF-mode entries added by PR #194. PR #196 removed the repository-visibility guidance entry added by PR #195. This violated the append-only history rule. This section restores the missing historical information additively; it does not edit or delete existing content.</p>
+<p><strong>Restored history:</strong> Code Scanning upload was blocked because native Code Scanning was not enabled for the private repository. The safe alternative is local SARIF generation with <code>upload: never</code> and a 14-day Actions artifact; this does not create Security-tab alerts. Keep the Command Center private. Any separate public code-only repository requires a secrets, personal-data, workflow, and configuration audit first.</p>
+<p>Run <code>46276329489</code> (CodeQL run #179) succeeded; artifact <code>codeql-sarif-46276329489</code> existed at 83,696 bytes. Current run <code>46279866557</code> (run #186) also completed successfully; job <code>141399360764</code> and all listed steps succeeded. Artifact <code>codeql-sarif-46279866557</code> exists (83,700 bytes), expires 2026-12-13, SHA-256 <code>f4e97f6b1a070a8881bea6eae05a0590656062302f34340115fbff413a8c1a21</code>.</p>
+<p>Main-branch CodeQL workflow was fetched and verified: SARIF is generated locally, upload is disabled, and the report is archived as a 14-day Actions artifact. No merge, visibility/security-setting change, deployment, secrets, GitLab, Blogger, or Telegram operation was performed.</p>
+<p>Corrective history restoration is additive on feature branch <code>feature/pr-194-196-merge-audit-memory-20261129</code>; read-back and PR comparison pending.</p>
+</section>
