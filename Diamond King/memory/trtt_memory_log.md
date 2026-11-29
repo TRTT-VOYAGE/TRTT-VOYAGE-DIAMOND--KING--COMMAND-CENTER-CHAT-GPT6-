@@ -2516,3 +2516,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Do not merge PR #193. Wait for the run to finalize and inspect the CodeQL failure reason/check details. Do not bypass checks or alter permissions.
 - **Changes:** Append this recheck record and matching HTML trace to feature/engine-readiness-audit-20261129; read back both files.
 - **Scope:** GitHub-only. No merge, settings, secrets, deployment, GitLab, Blogger or Telegram operation.
+
+
+## 2026-11-29 — PR #193 CodeQL run #170 failure diagnosis
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner supplied the completed CodeQL run #170 failure output for PR #193 and requested a check.
+- **Verified evidence:** PR #193 remains OPEN and unmerged at head 1a8c399cdda06208b9254ae3e5409de49337fc0c. Workflow run 46273429020 / job 141379218606 completed with conclusion=failure. The job successfully checked out, initialized CodeQL, and scanned 12/12 HTML files; the Analyze step failed with `Resource not accessible by integration` on REST endpoint `GET /actions/workflow-runs/{run_id}`. Post Analyze and cleanup steps succeeded.
+- **Workflow inspection:** .github/workflows/codeql.yml grants contents:read at workflow level and contents:read, security-events:write, pull-requests:read at job level, but does not grant actions:read. This permission gap is the leading cause indicated by the endpoint error; it is not evidence of a detected code vulnerability. A fix is NOT applied in this check-only turn.
+- **Decision:** Do not merge PR #193. Proposed minimal correction for a separately authorized repair: add `actions: read` to the analyze job permissions, then rerun CodeQL and verify the check reaches success. Do not broaden permissions beyond that without evidence.
+- **Changes:** Append this entry and matching HTML trace only; no workflow changes, merge, or settings changes.
+- **Verification:** Read back both modified files after writing.
+- **Scope:** GitHub-only. No secrets, deployment, GitLab, Blogger or Telegram operations.
