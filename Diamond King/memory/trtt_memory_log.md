@@ -2349,3 +2349,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - Mirror workflow is now `workflow_dispatch` only, with no push or schedule trigger. AGENTS.md and README record the optional 3–7 day backup policy requiring explicit Owner trigger. Regression test prevents automatic push/schedule triggers. No GitLab backup performed.
 - GitHub remains the only active workspace; the blog is the intended public showcase window. No Blogger import/publication, Telegram, DNS, production deployment, or secret access.
 - Marker: `trtt-github-first-sovereign-theme-merged-20261129`
+
+
+## Entry — 2026-11-29 — Daily Incremental Blog Theme + Verified News Loop
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner proposed a daily cadence: one small blog-theme improvement plus one news item, with the Owner observing the public-facing result from a phone and providing ideas while Diamond King inspects GitHub context and adds related improvements autonomously.
+- **GitHub inspection:** Confirmed `TRTT-VOYAGE/TRTTVOYAG-BLOG` exists, is active, and uses `main` as default branch. The latest 10 open PR query returned no open PRs. Existing Diamond Horizon Sovereign OS theme candidate and GitHub-first/manual-only backup policy were already merged in prior work; do not restart or duplicate that work.
+- **Decision:** Adopt a daily incremental delivery model as the recommended operating approach: (1) one bounded theme/UI improvement, (2) one independently source-verified English news article, (3) offline validation and regression checks, (4) separate GitHub PR/release evidence, and (5) live blog publication only after the appropriate explicit Owner trigger and successful confirmation. Prefer additive, reversible theme changes and preserve existing posts, routes, widgets, affiliate data and previous theme versions.
+- **Quality gates:** News must have primary/credible sources, publication/update date, factual cross-check, clear distinction between confirmed facts and uncertainty, and no fabricated images/claims. Theme change must include mobile-first review criteria, accessibility/readability checks, link/widget preservation and a rollback-ready prior version. If a change damages layout, stop that day's theme release and repair from the last known-good source rather than knowingly publishing a broken theme.
+- **Scope:** Current operating scope remains GitHub-only. This discussion does not authorize Blogger import/live update, live news publication, GitLab backup, Telegram distribution, production deployment, DNS or account/security changes.
+- **Files changed:** Append-only update to this memory log and additive memory trace in `Diamond King/trttmagic.html` on a feature branch.
+- **Verification:** Repository metadata and open-PR state inspected; existing work is referenced rather than rebuilt. Memory changes are pending read-back and PR validation at entry creation.
+- **Status:** Proposal accepted as the recommended daily workflow; awaiting the Owner's first daily idea/topic or explicit build trigger. No live blog change or news publication claimed.
