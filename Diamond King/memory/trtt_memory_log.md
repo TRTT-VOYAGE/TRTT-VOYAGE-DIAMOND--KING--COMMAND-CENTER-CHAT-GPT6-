@@ -2221,3 +2221,13 @@ Decisions: Treat this prompt as the active operating instruction for this projec
 File changes: Appended this structured entry to Diamond King/memory/trtt_memory_log.md and a matching marker to Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129. No prior history modified.
 Verification: Source repository search found canonical repository TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6; legacy URL/owner spelling Cocvghuj was not returned as the active repository identity. Both append-only files were read before modification. PR #175 remains open, unmerged, mergeable; latest recorded head before this append was ab4ed48a802cacb130f1921556c73bdd82188d77. Post-write read-back pending.
 -->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-master-prompt-confirmation-20261129-02
+Timestamp: 2026-11-29 (time not supplied by repository connector)
+Project: DR-TRTT-OPS-001
+Trigger summary: Owner re-sent the complete TRTT AI Agent Master Operating Prompt, this time explicitly naming TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6 as the command-memory repository while retaining the legacy Cocvghuj URL in the memory rule.
+Decisions: Confirm the canonical repository as TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6, already verified by GitHub repository search and redirect metadata. Continue GitHub-first, feature-branch/PR-only work; Owner alone merges PRs. Keep every-prompt append-only memory, GitLab mirroring after PR creation, free-only services, strict secret confidentiality, Blogger draft-first, and approval-gated live publishing/Telegram. No separate build, Blogger draft creation, publication, Telegram delivery, deployment, DNS, security, or secret-setting action was requested by this repeated operating prompt.
+File changes: Appended this entry to Diamond King/memory/trtt_memory_log.md and a matching trace marker to Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129. Existing history preserved.
+Verification: Both target files fetched from the feature branch before writing. PR #175 was OPEN, unmerged, and mergeable at head a939582c1519d223d29a9dc1210d63863d2a612a before this append. Post-write read-back required.
+-->
