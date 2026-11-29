@@ -2958,4 +2958,19 @@ Verification: Source files were fetched from the feature branch before update. P
 - Trigger: User asks to provide only PRs that can be merged.
 - Decision: Do not label any currently open PR as safe-to-merge based solely on GitHub mergeable=true. Command Center #237 is technically mergeable but its content contains stale inventory and no checks/reviews were returned; News #91 has a pending Netlify deploy preview; News #144 is draft; News #128 is mergeable=false. Rechecked Command Center #219/#218 (mergeable=false), #216/#215/#214/#213/#212/#211 (mergeable=false; several drafts). Therefore no open PR is currently cleared for recommendation to merge in this inspected set. Do not merge on owner's behalf.
 - Verification: Latest metadata retrieved for the listed PRs. Append-only memory update and HTML mirror on feature/merge-ready-pr-response-20261129; read-back and PR creation follow.
+## 2026-11-29 CET — Owner requested complete open PR list
+- Project: DR-TRTT-OPS-001.
+- Trigger: User said “Give all” after asking about merging; interpreted as requesting the complete known open PR inventory and links, not authorizing the agent to merge.
+- Decision: Provide all 49 PRs from the latest available 2026-11-29 inventory, grouped by repository. Preserve prior owner-merge rule; do not merge. Warn that earlier mergeability metadata is not a substitute for fresh checks, review, branch-protection and deployment-risk verification.
+- File changes: Append this entry to Diamond King/memory/trtt_memory_log.md and mirror it in Diamond King/trttmagic.html on feature/memory-all-open-pr-links-20261129.
+- Verification: Main files fetched before append; post-write read-back required. Current inventory is historical snapshot, not a live refresh.
+- GitLab/Blogger/Telegram/production deployment: Not executed.
+
+
+## 2026-11-29 CET — Live recheck of open PR merge candidates
+- Project: DR-TRTT-OPS-001.
+- Trigger: User asked which open PRs can be merged.
+- Decision: Refresh organization PR inventory and distinguish GitHub mergeability from actual readiness. Among the 42 open PRs returned by the latest organization search, only News PR #91 and News PR #144 reported mergeable=true. PR #91 is not ready: Netlify deploy-preview status is pending; reviews and review threads are empty; PR validation workflow succeeded and protected workflow was skipped. PR #144 remains draft despite mergeable=true. All other checked open PRs returned mergeable=false. Prior candidates #234, #235, #236, Command Center #128, News #25, News #26, and Private Vault #6 are now confirmed merged, not open candidates.
+- File changes: Append this entry to Diamond King/memory/trtt_memory_log.md and mirror it in Diamond King/trttmagic.html on feature/memory-all-open-pr-links-20261129.
+- Verification: PR metadata refreshed for all 42 open PR search results; focused patch, status, reviews, review threads and workflow runs checked for News #91. PR #237 remains open and mergeable=true; no PR merged by this agent.
 - GitLab/Blogger/Telegram/production deployment: Not executed.
