@@ -1572,3 +1572,12 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>File changes:</strong> Append-only update on feature/memory-open-pr-merge-attempt-20261129.</p>
 <p><strong>GitLab/Blogger/Telegram:</strong> Not in scope; not executed.</p>
 </section>
+
+<section data-trtt-memory="2026-11-29-safe-pr-review-continuation">
+<h3>2026-11-29 — Safe PR Review Continuation</h3>
+<p><strong>Project:</strong> DR-TRTT-OPS-001</p>
+<p><strong>Trigger:</strong> Owner sent continuation signal (👉) to proceed with authorized GitHub PR review and merge work.</p>
+<p><strong>Decision:</strong> PR #222 was reviewed and safely squash-merged using its exact head SHA. PR #91 in TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT was reviewed; its affiliate-link validation patch is narrowly scoped, but Netlify deploy-preview check remains pending, so it was not merged. PR #26 was not merged because merging may trigger production deployment and separate authorization is required. PR #128 and stale memory PRs remain blocked by mergeability conflicts; PR #8 remains draft and requires qualified medical review and licensed imagery.</p>
+<p><strong>Verification:</strong> PR #222 closed with merged=true; merge commit 9b28e4bf57bb786a0ce59b7c9fb1a1dad9c6c869. Both memory files were read back from main and the new entry confirmed. PR #91 Netlify deploy-preview status is pending.</p>
+<p><strong>GitLab/Blogger/Telegram:</strong> Not in scope; not executed.</p>
+</section>
