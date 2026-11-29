@@ -2704,3 +2704,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+
+## Entry — 2026-11-29 — Use GitHub to Complete Blogger Draft Path
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner said “Dont make me fire. Use github” and directed the agent to use GitHub rather than browser automation.
+- **GitHub inspection:** Re-checked TRTT Voyage News repository. PR #157, “Prepare Agentic Workflows article for safe Blogger draft creation,” is **merged** into main (merged at 2026-11-29 17:35:42Z). Merge commit: f2b013558b5a8a0dfc5226ac05911ad7e27e11b7.
+- **Main-branch readback:** Article blog/drafts/2026-11-29-github-agentic-workflows.html exists on main; it contains the official GitHub image with alt/title text, one H1, nine H2 headings, TRTT marker, TRTT Voyage link and five Blogger labels. The Blogger draft bridge and tests are also present on main.
+- **Workflow:** .github/workflows/trtt-html-to-blogger-draft.yml is configured for pushes to main affecting blog/drafts/*.html; it creates a Blogger DRAFT only and does not publish or send Telegram. The GitHub connector can inspect PR-triggered workflow runs but does not expose a general Actions run-list or workflow-dispatch action in this session. The available commit status showed Vercel success only; no Blogger workflow result or Post ID was returned.
+- **Decision:** Do not use paid browser automation, wallet top-up, or a paid fallback. Do not claim Blogger draft creation without a verified Actions run, Blogger Post ID and read-back status. No live publish.
+- **File changes:** Append this entry to the memory log and mirror it as a new section in Diamond King/trttmagic.html on this feature branch; preserve all prior content.
+- **Verification:** Source files fetched from main before append. Feature-branch read-back and PR creation are the next verification steps. Blogger Draft: NOT VERIFIED; GitLab and Telegram: NOT TESTED.
