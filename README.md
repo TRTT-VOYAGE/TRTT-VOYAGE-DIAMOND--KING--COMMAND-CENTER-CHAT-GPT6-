@@ -247,3 +247,8 @@ Repository automation includes a least-privilege CodeQL workflow for JavaScript/
 - [Pilot repository registry](automation/repository-registry.json) — explicit two-repository pilot allowlist; runtime automation is disabled by default.
 
 The architecture is a blueprint until dispatcher/workers, permissions, dry-run tests and recovery checks are implemented and verified.
+
+
+## Merge Queue Reset — 2026-11-29
+
+All pull requests that were open at the 2026-11-29 22:37 CET cutoff are classified as legacy and excluded from future merge queues with the `legacy-excluded` label. Legacy PRs remain open; they are not merged, closed, deleted, rebased or retargeted by this policy. New queue discovery must filter out this label and audit new PRs independently. See [Legacy Pull Request Exclusion Policy](docs/LEGACY-PR-EXCLUSION-POLICY.md).
