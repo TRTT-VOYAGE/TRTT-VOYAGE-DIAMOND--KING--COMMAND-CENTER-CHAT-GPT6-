@@ -2718,3 +2718,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Verification:** Official Trenitalia notice confirms the 28–29 November closure between Oristano and Macomer, possible timetable changes/short turns/cancellations, replacement buses, Elmas Aeroporto arrivals-terminal stop, Oristano Via Ghilarza stop, Cagliari Via Roma 346 stop, and bicycle restrictions. Article is prepared for read-back and static checks.
 - **Boundaries:** GitHub feature branches only; no main merge, Blogger draft creation, live publication, Telegram delivery, GitLab mirror, deployment, DNS/security change, or secret access.
 - **Status:** GitHub news draft and Command Center memory PR are being prepared. Blogger draft and live publication are NOT TESTED.
+
+### Verification addendum — Owner PNG format correction — 2026-11-29
+
+- The Owner stated that both brand image files are PNG format.
+- Binary signature check was performed on the first bytes of both GitHub files fetched in base64 mode.
+- `TRTT-VOYAGE-THE-ASHES-FALL-KING-Master-16x9png.jpg` begins with base64 signature `/9j/4AAQSkZJRg`, which identifies JPEG.
+- `TRTT-VOYAGE-THE-ASHES-FALL-KING-MASTER-16x9png.jpeg` begins with the same JPEG signature `/9j/4AAQSkZJRg`.
+- **Verified format:** both repository files are JPEG, not PNG. The “png” text in their basenames does not change the binary format. No conversion, rename, overwrite, or deletion was performed.
+- The news article therefore uses the existing SVG master artwork as the brand illustration and does not mislabel either JPEG as PNG.
