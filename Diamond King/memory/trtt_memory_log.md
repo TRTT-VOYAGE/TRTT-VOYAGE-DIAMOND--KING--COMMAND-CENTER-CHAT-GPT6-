@@ -2282,3 +2282,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - Assessment: broad repository-level administrative access is visible for the audited repository and installation covers all repositories on the TRTT-VOYAGE account. Effective safe authority is narrower by explicit user policy: GitHub operational work and conditional PR merges only; no destructive or high-impact security/credential/visibility changes without specific approval.
 - Files: append this audit to the memory log and add matching marker to trttmagic.html on this feature branch; create a PR and leave it unmerged.
 - Verification: GitHub identity, installation record, repo permission metadata, PR #176 merged state/actor/SHA and exact-head checks fetched. Branch protection check returned 403. No non-GitHub systems accessed.
+
+
+## 2026-11-29 — Batch Execution & 99/1 Delegation Rule
+- Project: DR-TRTT-OPS-001. Trigger: Owner instructs Diamond King to stop doing work as isolated one-step interactions and complete all related safe tasks together; show progress only when Owner asks to see it.
+- New operating rule: 99% execution responsibility is delegated to Diamond King; Owner retains 1% review/oversight. For a clear task, plan and execute the complete related workflow in one consolidated run, including inspection, implementation, verification, read-back, documentation/memory update, and PR preparation/creation where appropriate. Do not pause after every minor subtask or send intermediate status reports unless Owner explicitly asks to see progress.
+- Communication rule: Keep intermediate work quiet. Present the consolidated result and evidence when the task is complete, or promptly disclose a material blocker that requires Owner action. If Owner says "I want to see", provide the requested progress/evidence.
+- Safety boundaries remain active: GitHub-only scope; preserve history and immutable files; use feature branches and PRs; autonomous PR merge only after inspecting exact head/diff/reviews/mergeability/required checks and security implications. Never bypass failing or pending required checks or branch protections. No destructive changes, secret/credential/account-security changes, visibility changes, billing, or production-risk actions without specific authorization. Never claim access or completion without evidence.
+- The 99/1 ratio is a delegation and oversight preference, not a literal GitHub permission grant, guarantee of unattended execution, or authority to bypass platform controls.
+- Decisions: adopt batch execution as default for all future clear project tasks; keep GitHub as the only operational platform.
+- Files: append this entry to Diamond King/memory/trtt_memory_log.md and add a matching trace section to Diamond King/trttmagic.html on feature/memory-batch-execution-99-1-20261129; create a PR and verify both files by read-back.
+- Verification: pending post-write read-back, PR/check verification, and merge result.
