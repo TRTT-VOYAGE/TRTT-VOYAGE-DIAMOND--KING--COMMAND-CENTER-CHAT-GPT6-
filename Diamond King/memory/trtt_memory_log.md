@@ -2349,3 +2349,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - Mirror workflow is now `workflow_dispatch` only, with no push or schedule trigger. AGENTS.md and README record the optional 3–7 day backup policy requiring explicit Owner trigger. Regression test prevents automatic push/schedule triggers. No GitLab backup performed.
 - GitHub remains the only active workspace; the blog is the intended public showcase window. No Blogger import/publication, Telegram, DNS, production deployment, or secret access.
 - Marker: `trtt-github-first-sovereign-theme-merged-20261129`
+
+
+## 2026-11-29 — Connected Six-Repository Command Registry
+
+- **Timestamp:** 2026-11-29 10:30 Europe/Rome (UTC+01:00).
+- **Project:** DR-TRTT-OPS-001.
+- **Trigger:** Owner asked whether the six core/pinned TRTT Voyage repositories can be connected so Diamond King can navigate them easily and retain useful project data for future updates.
+- **Decision:** Use the canonical Command Center as a central registry and navigation/control map, not as a monorepo. Keep each repository's own source files, history, tests and secrets in its existing repository. Re-fetch current source files from GitHub for each task; the registry and append-only memory store durable routing/decision evidence, not complete duplicate copies of all repository data.
+- **Six repositories inspected:** `trttvoyage-diamond-king-chatgpt-6`, `Cocvghuj-trtt-news-bot`, `Diamond-King-trttmagic.html`, `trtt-muse-gift`, `trttvoyage--muse-diary`, and `trtt-rise-from-ashes-studio`.
+- **Metadata verification:** All six were returned by the connected TRTT-VOYAGE GitHub account; all reported public visibility, default branch `main`, not archived, and connector repository permissions admin/maintain/push/pull/triage true. Profile pin placement itself is NOT VERIFIED by the connector.
+- **Role classification:** Central Command Center; TRTT Voyage website/publishing source; legacy Command Center archive; separate AI learning/creative project; separate Muse Diary; separate mobile writing studio with documented draft-only workflow.
+- **Implementation:** Added `docs/CONNECTED-REPOSITORY-REGISTRY.md` with repository links, roles, verified metadata, safe routing instructions, data freshness/retention explanation and current GitHub-only scope. Added a pointer in `docs/REPOSITORY-MAP.md`. This memory log and `Diamond King/trttmagic.html` are updated append-only on feature branch `feature/connected-six-repository-registry-20261129`.
+- **Safety:** No source files in the six portfolio repositories were modified. No repository histories were combined. No secrets, private data, GitLab, Blogger, Telegram, production deployment or account settings were accessed/changed.
+- **Verification:** Repository listing and all six README files were fetched. New registry and both append-only memory artifacts require post-write read-back and PR/check verification.
