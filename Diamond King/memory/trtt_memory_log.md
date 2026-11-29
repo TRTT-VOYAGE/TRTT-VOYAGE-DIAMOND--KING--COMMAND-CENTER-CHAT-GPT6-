@@ -2704,3 +2704,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+
+## 2026-11-29 18:15 CET — DR-TRTT-OPS-001
+- **Trigger:** Owner requested the GitHub Agentic Workflows news article be completed with labels, search description, links, photo title, full text, SEO metadata and standard image, then merged and sent to the news blog.
+- **Decision:** Update the existing article rather than create a duplicate. Preserve the official GitHub feature image, add descriptive alt/title/dimensions and social metadata, add labels/keywords/author/article metadata, and correct the primary Changelog link from the incorrect 29 October path to the 28 October path. Keep the article noindex/nofollow while it remains an unpublished editorial draft.
+- **File changes:** Updated `editorial-drafts/2026-11-29-github-agentic-workflows.html` on feature branch `feature/agentic-workflows-seo-image-metadata-20261129`; opened news PR #156. One file, 19 additions, 4 deletions.
+- **Verification:** Feature-branch readback confirms corrected source URL, keywords, Twitter card and featured-image title. Combined commit status returned no statuses. PR #156 is open, `mergeable=false`; merge blocked pending further review/check evidence. Browser render/build NOT TESTED.
+- **Blogger:** No workflow dispatch tool used; no Blogger Post ID or draft confirmation. Not sent to Blogger.
+- **GitLab/Telegram:** Not tested; no sync or delivery claimed.
