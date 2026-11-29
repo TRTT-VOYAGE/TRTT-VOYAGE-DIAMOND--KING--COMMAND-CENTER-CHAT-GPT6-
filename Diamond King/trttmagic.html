@@ -42,6 +42,10 @@ label.field{display:block;font-size:.88rem;font-weight:700;color:var(--midnight)
 <p class="muted"><strong>Current gate:</strong> Blogger DRAFT creation, OAuth access, and post ID remain NOT VERIFIED until an actual scheduled workflow run is inspected. No live publication or Telegram send is authorized by this status panel.</p>
 <p><a href="../docs/AI-AGENT-GITOPS-ARCHITECTURE-001.md">Read the AI Agent GitOps architecture</a></p>
 <p class="muted">Memory trace: <code>Diamond King/memory/trtt_memory_log.md</code> · TRTT MAGIC · 787950</p>\n<p><a href="https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6/pull/11">Review AI Agent GitOps PR #11</a></p>
+<section>
+<h2>2026-11-29 — Blogger integration context correction</h2>
+<p>Owner corrected the agent for overlooking the existing GitHub-to-Blogger integration. GitHub main was inspected: <code>TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT/.github/workflows/trtt-master-control.yml</code> uses Blogger OAuth secrets and Blogger API <code>isDraft=true</code>; <code>trtt-html-to-blogger-draft.yml</code> also exists for HTML draft creation. Workflow definitions verified; secret presence and actual Blogger draft creation remain NOT VERIFIED because no workflow was dispatched and no Post ID was returned. No live publish, merge, Telegram delivery, GitLab sync, or deployment performed.</p>
+</section>
 </section>
 
 <section id="global-travel-discovery" style="margin:24px 0;padding:20px;border:1px solid #E98BAF;border-radius:16px;background:#fff;color:#11152D">
