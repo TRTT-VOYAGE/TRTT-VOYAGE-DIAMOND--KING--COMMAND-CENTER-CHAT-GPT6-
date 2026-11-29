@@ -2704,3 +2704,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+
+## 2026-11-29 — Owner requests Blogger draft without reviewing news or merging
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner said they do not want to read the news in chat; requested that the existing news be sent to a Blogger draft now, said they will not merge anything today, and asked Diamond King to handle the work.
+- **Decision:** Treat this as a request for a Blogger draft of the already-existing GitHub Agentic Workflows article (NEWS repo PR #148; `editorial-drafts/2026-11-29-github-agentic-workflows.html`). Do not create a duplicate article. Do not merge any PR or bypass the project approval gate.
+- **Integration check:** Available connected tool catalog was searched for Blogger/Blogspot actions; none were found. Therefore creating a Blogger draft and obtaining a Blogger Post ID/status is NOT TESTED / NOT VERIFIED in this session. The GitHub editorial HTML is not proof of a Blogger draft.
+- **File changes:** Append this memory entry to this log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news article content changed.
+- **Safety:** No GitHub PR merged; no Blogger publication, Telegram delivery, GitLab sync, deployment, secret access, or settings change.
+- **Verification:** Source memory files were fetched from `main`; branch creation and append-only updates are being performed. Readback and PR verification required before PASS.
