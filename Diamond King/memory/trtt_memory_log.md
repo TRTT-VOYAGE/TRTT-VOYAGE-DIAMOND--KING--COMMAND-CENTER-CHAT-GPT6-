@@ -2172,3 +2172,12 @@ Policy: append-only; preserve all earlier entries.
 - **Read-back:** Five changed files were read from the PR branch after writes; all had valid content and recorded blob SHAs. A build-log addendum was then appended to capture the successful CI result; final head CI after that additive log update is pending recheck.
 - **No Blogger action:** PR is not merged, so no main-branch Blogger draft workflow ran. No Blogger Post ID was created or verified. Blogger draft remains NOT TESTED.
 - **Next:** Recheck the latest head CI and mergeability. Keep PR open for Owner review/merge. After Owner merge, verify the Blogger workflow and require a returned Post ID plus DRAFT status.
+
+
+### Final PR CI verification — 2026-11-29
+
+- **Latest TRTT Blog PR #9 head:** `75b11d907496b6054c5e1447918a9f4f740ce89f`.
+- **GitHub Actions run:** `46229930903`, job `141243239904`, completed SUCCESS on the exact latest head.
+- **Verified steps:** source package validator PASS; every Blogger HTML draft offline validator PASS; full unit test suite PASS.
+- **PR status:** OPEN, unmerged, mergeable true at final fetch. No agent merge performed.
+- **Blogger:** No main-branch push occurred; no Blogger draft workflow ran and no Blogger Post ID was returned. Blogger DRAFT status remains NOT TESTED.
