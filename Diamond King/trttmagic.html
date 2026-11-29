@@ -1124,3 +1124,11 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <h3>Connected Repository Registry — PR #185 Verification</h3>
 <p>Registry PR #185 is open: <a href="https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/pull/185">review the Command Center registry PR</a>. Four files changed (73 additions, 0 deletions) and all four were read back from the feature branch. No source files in the six mapped repositories were changed. CodeQL run 46248431539 was still in progress at the time of inspection; combined status returned no entries. Merge was not performed while checks were pending.</p>
 </section>
+
+<section id="trtt-dr-dk-command-center-security-hardening-20261129">
+<h3>DR-DK Command Center Security Hardening</h3>
+<p>Owner delegated the security approach for the DR-DK SOVEREIGN AI OS Command Center. The recommended target is a Private Command Center with least-privilege access, protected <code>main</code>, secret scanning and push protection where available, and hardened GitHub Actions. Customer-facing public products remain in separate repositories. Public source already cloned or cached cannot be recalled by changing visibility.</p>
+<p>Read-only inspection reported repository visibility <code>public</code>, <code>allow_forking=true</code>, default branch <code>main</code>, <code>has_pages=false</code>, and <code>main.protected=false</code>. CodeQL workflow and weekly Dependabot configuration exist. Secret scanning/push protection and complete collaborator inventory are NOT VERIFIED.</p>
+<p>The connected GitHub toolset did not expose a repository-settings mutation action. Visibility, forking, collaborator access, branch protection and secret-scanning settings were NOT changed. No security configuration is claimed as enabled.</p>
+<p>Added <a href="https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/blob/feature/command-center-security-baseline-20261129/docs/COMMAND-CENTER-SECURITY-BASELINE.md">Command Center Security Baseline</a> on feature branch <code>feature/command-center-security-baseline-20261129</code>. It records the verified baseline, target controls and Owner-side settings checklist. No secrets or credentials were accessed or recorded.</p>
+</section>
