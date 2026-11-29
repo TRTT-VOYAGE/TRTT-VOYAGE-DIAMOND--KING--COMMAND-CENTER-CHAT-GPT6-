@@ -2937,3 +2937,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - Remaining PRs with mergeable=false are blocked pending conflict/base reconciliation; draft PRs remain draft. Full diff, branch-protection and required-check audit for every PR has not been completed.
 - Agent did not merge any PR. Owner requested a consolidated list and will merge personally.
 - Status: PARTIAL AUDIT — all 49 are inventoried and metadata reviewed; not all are merge-ready.
+## 2026-11-29 20:25 CET — Open PR count inquiry
+- Project: DR-TRTT-OPS-001.
+- Trigger summary: Owner asked how many GitHub PRs remain to be merged.
+- Decision: Fresh organization-scoped GitHub search returned 47 open PRs. This is an open-inventory count, not a merge quota. Recent rechecks show no currently confirmed safe-to-merge PR among the explicitly reviewed candidates: command-center #128 and #234 are non-mergeable; News #91 has pending Netlify preview; News #26 is held due to production-deployment risk; News #25 has V106 compatibility/branding risk. All remaining PRs require individual inspection before any merge decision.
+- File changes: Append this entry and mirror it in trttmagic.html on feature/memory-open-pr-count-20261129-2025.
+- Verification: Fresh GitHub open-PR search returned 47 results; both main memory files fetched before append; branch read-back and PR creation verification pending.
+- GitLab/Blogger/Telegram: Not executed.
+## 2026-11-29 20:18 CET — DR-TRTT-OPS-001 continuation trigger (👉)
+- Project: DR-TRTT-OPS-001.
+- Trigger summary: Continue GitHub-first review of open TRTT Voyage pull requests and preserve this prompt in append-only memory.
+- Decisions: Refreshed organization-wide open PR inventory. Command-center PR #128 (actions/checkout v4→v7) remains mergeable=false; no force merge. News PR #91 remains mergeable=true but its Netlify deploy-preview status is still pending; no merge until preview passes. News PR #26 remains mergeable=true but merging can trigger production deployment; held because production deployment approval is not present. News PR #25 remains high-risk due to broad V106 behavior replacement and conflict with approved TRTT palette/locked behavior. News PR #70 remains mergeable=false. No open PR was merged in this pass.
+- File changes: Append this entry to Diamond King/memory/trtt_memory_log.md and mirror it in Diamond King/trttmagic.html on feature/memory-continuation-20261129-2018.
+- Verification: Latest PR metadata refreshed. PR #91 commit status, reviews, review threads and patch inspected; preview status remains pending and no reviews/threads were returned. Main memory files fetched before append; post-write read-back required.
+- GitLab/Blogger/Telegram/production deployment: Not executed.
