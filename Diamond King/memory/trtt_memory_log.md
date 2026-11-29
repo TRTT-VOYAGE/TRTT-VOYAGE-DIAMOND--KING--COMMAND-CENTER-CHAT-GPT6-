@@ -2983,3 +2983,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - File changes: Append this entry to Diamond King/memory/trtt_memory_log.md and mirror the audit in Diamond King/trttmagic.html on feature/next-merge-audit-20261129.
 - Verification: GitHub PR metadata and commit statuses checked for #239, #237, News #91 and News #144; open state/mergeability refreshed for Command Center #238 and #220–#210. No current open PR in this inspected set is cleared for merge. Search results may be stale; complete organization-wide diff/review/check audit remains NOT TESTED.
 - GitLab backup: NOT TESTED. Blogger draft: NOT TESTED. Telegram publish: NOT TESTED.
+
+
+## 2026-11-29 22:37 CET — Legacy PR exclusion reset
+- Project: DR-TRTT-OPS-001.
+- Trigger: Owner instructed to remove all historical PRs from future merge queues and update GitHub.
+- Decision: Classify every PR open at the 2026-11-29 22:37 CET cutoff as legacy; future merge queues must exclude the `legacy-excluded` label. Legacy PRs remain open and unchanged apart from this additive label; no merge, close, delete, rebase or retarget action is authorized by this instruction.
+- GitHub actions: Fresh org search returned 31 open PRs across Command Center, Blogger Backup and News repositories. The `legacy-excluded` label was successfully applied to all 31/31 PRs.
+- File changes: Add docs/LEGACY-PR-EXCLUSION-POLICY.md; update README.md, CONTRIBUTING.md, docs/AUTOMATED-GITOPS-AI-CONTENT-PIPELINE.md; append this memory and mirror it in Diamond King/trttmagic.html on feature/legacy-pr-exclusion-policy-20261129.
+- Verification: Label API returned success for all 31 PRs. File read-back and PR creation pending. No PR was merged or closed.
+- GitLab backup: NOT TESTED. Blogger draft: NOT TESTED. Telegram publish: NOT TESTED.
