@@ -2567,3 +2567,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - File changes: none in the news repository in this turn. This entry is append-only.
 - Verification: Existing Command Center PR #193 branch files fetched successfully before append. This memory entry and HTML trace are to be read back after commit. No image asset, news article, deploy, merge, GitLab, Blogger or Telegram operation is claimed.
 - Scope: GitHub only; no external publishing.
+
+
+## Entry — 2026-11-29 — THE ASHES FALL KING Master Artwork Received
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner supplied two eagle-led TRTT Voyage brand artwork files for the reusable news-image identity, with the explicit requirement that artwork be stored in GitHub and not rendered back into chat.
+- **Files received and inspected:**
+  - Master candidate: 2048×1152 JPEG (16:9), 282,875 bytes; SHA-256 `a8ec1ef5d32ca581c9db2c084d0f102aecef35c6691189316a56d18953d8573f`.
+  - Alternate wide: 2048×1024 JPEG (2:1), 365,972 bytes; SHA-256 `41710283321bedf3ee81ea081473c77f6d08b181bd10f37e070c221af3018ce9`.
+- **Decision:** Designate the 16:9 file as the master candidate and the 2:1 file as the alternate wide candidate. Keep both original files unchanged; do not display them in chat.
+- **GitHub upload limitation:** The available GitHub connector exposes text writes and base64 blob writes but no local-file/file-reference upload action. A direct binary upload could not be completed safely through the current tool path; no GitHub image asset, commit or image PR is claimed.
+- **Next action:** Use a supported binary handoff/transfer route, then add both originals under `assets/brand/` on a feature branch, verify file hashes/read-back, and open a review PR. Do not deploy or publish the images automatically.
+- **Verification:** Both uploaded files were opened and inspected locally; dimensions, formats, byte sizes and SHA-256 hashes were measured. GitHub binary upload remains NOT VERIFIED. No GitLab, Blogger, Telegram, production deployment, merge or settings change.
