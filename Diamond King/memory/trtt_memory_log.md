@@ -17,3 +17,13 @@
 - **Decision:** Do not pursue the “Smoke in the Valley” phrase as a news event or headline. Resume work on the existing OS/GitHub editorial drafts. The most direct GitHub topic is PR #148, “Add unpublished AI & GitOps news draft” (GitHub Agentic Workflows GA); PR #150 is a companion open-standards article about MCP, Agent Skills and AAIF. Both PRs are OPEN, unmerged and mergeable=true at the latest metadata read. No new article is needed until these existing drafts are reviewed.
 - **Verification:** PR metadata refreshed for #148 and #150; both OPEN/unmerged. Command Center PR #193 remains OPEN/unmerged. This memory entry is append-only; matching HTML trace and read-back required.
 - **Scope:** GitHub only. No merge, production deployment, Blogger draft, live publication, GitLab backup or Telegram distribution.
+
+
+## Entry — 2026-11-29 — Owner Confirms News PR #148 Merge
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner reported “pr 148 marge done”.
+- **Verification:** GitHub PR metadata for TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT#148 confirms state=closed, merged=true, merged_at=2026-11-29T14:24:12Z. Merge commit: 3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6. Three files changed; 116 additions and 1 deletion.
+- **Decision:** Record PR #148 as merged. The article remains an unpublished editorial draft; it is excluded from public build output and has noindex/nofollow metadata. Merge is not proof of production deployment or publication. Do not create a Blogger draft or Telegram post under the current GitHub-only scope.
+- **Next:** Verify relevant workflow runs and read back merged files on main; keep PR #150 as a separate companion draft awaiting Owner review/merge.
+- **Changes:** Append this entry to the memory log and matching HTML trace on feature/engine-readiness-audit-20261129 only. No merge, deployment, settings, secrets, GitLab, Blogger or Telegram operation.
