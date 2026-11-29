@@ -2766,3 +2766,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - Decisions: Explain the statement in clear Bangladesh Bangla; distinguish vision from verified implementation; do not claim operational completion.
 - File changes: Append this entry to the memory log and mirror it in trttmagic.html on the existing feature branch.
 - Verification: File read-back to be checked after append. No merge, Blogger action, GitLab sync, Telegram delivery, deployment, or live change performed.
+
+
+## 2026-11-29 19:42 CET — Permanent TRTT Editorial Identity Requested
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner requested that every news item carry the TRTT Voyage founder identity statement and that the same editorial identity cover news, travel, and the founder's diary.
+- Decisions: Adopt the supplied founder identity as a standard brand signature for future TRTT news, travel articles, and founder-diary entries. Keep public content in English. Use a concise, consistent signature block; do not imply false authorship, ownership of third-party reporting, or verified deployment of the planned DR-DK Sovereign AI OS. Attribute sources and distinguish reported facts from personal diary/opinion. Place the full statement in an appropriate author/about footer or branded panel, with a shorter byline where repetition would overwhelm the article.
+- Editorial pillars: (1) News — verified reporting and human stories; (2) Travel — practical guides and first-hand travel experiences; (3) Founder's Diary — personal experiences and the documented TRTT Voyage building journey.
+- File changes: Append this entry to memory log and mirror in trttmagic.html on the existing feature branch.
+- Verification: Read-back to be checked after append. No merge, live-site modification, Blogger action, GitLab sync, Telegram delivery, or deployment performed.
