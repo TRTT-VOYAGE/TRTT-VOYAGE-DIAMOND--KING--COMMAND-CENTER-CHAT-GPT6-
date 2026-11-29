@@ -1702,3 +1702,19 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>File changes:</strong> Append-only update to memory log and this HTML trace on feature/memory-continuation-20261129-2018.</p>
 <p><strong>GitLab/Blogger/Telegram/production deployment:</strong> Not executed.</p>
 </section>
+
+<section id="memory-all-open-pr-links-20261129">
+<h2>2026-11-29 CET — Complete open PR inventory request</h2>
+<p><strong>Project:</strong> DR-TRTT-OPS-001. <strong>Trigger:</strong> “Give all” after merge discussion.</p>
+<p><strong>Decision:</strong> Provide the complete known 49-open-PR inventory and links. This is not authorization for the agent to merge; preserve the owner-merge rule. Treat prior mergeability metadata as historical and recheck all checks, reviews, protections and deployment risks before merging.</p>
+<p><strong>Verification:</strong> Memory entry appended on feature/memory-all-open-pr-links-20261129; read-back required. Inventory snapshot dated 2026-11-29, not live-refreshed in this action.</p>
+<p><strong>GitLab/Blogger/Telegram/production deployment:</strong> Not executed.</p>
+</section>
+
+<section id="memory-live-pr-merge-readiness-20261129">
+<h2>2026-11-29 CET — Live open PR merge-readiness recheck</h2>
+<p><strong>Project:</strong> DR-TRTT-OPS-001. <strong>Trigger:</strong> Owner asked which PRs can be merged.</p>
+<p><strong>Decision:</strong> Latest organization search returned 42 open PRs. Only News #91 and News #144 report mergeable=true. #91 is held because Netlify deploy-preview remains pending; reviews and review threads are empty, PR validation succeeded, and protected workflow was skipped. #144 remains draft. All other checked open PRs report mergeable=false. Earlier candidates #234/#235/#236, Command Center #128, News #25/#26, and Private Vault #6 are confirmed merged.</p>
+<p><strong>Verification:</strong> Live metadata checked across 42 PRs; #91 patch/status/reviews/threads/workflow runs checked. No PR merged by this agent. This memory entry is append-only.</p>
+<p><strong>GitLab/Blogger/Telegram/production deployment:</strong> Not executed.</p>
+</section>
