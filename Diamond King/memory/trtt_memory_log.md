@@ -2241,3 +2241,17 @@ Decisions: From this instruction onward, perform project work only on GitHub. Do
 File changes: Appended this scope decision to Diamond King/memory/trtt_memory_log.md and mirrored the trace marker in Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129.
 Verification: Source files were fetched from the feature branch before update. Post-write read-back required. No GitLab, Blogger, blog, or Telegram tool was used.
 -->
+
+
+## 2026-11-29 — OWNER AUTHORIZES AGENT-LED GITHUB PR MERGES
+
+- **Timestamp:** 2026-11-29 07:26 Europe/Rome (UTC+01:00)
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner explicitly changed the merge policy: “এখন থেকে সব কিছু তুমিই মার্জ করবা” and directed the agent to start with PR #175.
+- **Scope:** GitHub only. Do not perform GitLab, Blogger/blog, or Telegram operations under the current scope instruction.
+- **Decision:** This explicit newer instruction supersedes prior Owner-only merge rules. The agent is authorized to merge GitHub PRs after inspecting the exact PR head, changed files, review feedback, mergeability, required checks and security implications. Never bypass failing/pending required checks or branch protections; if merge is unsafe or blocked, report the exact blocker. Do not merge unrelated PRs without an applicable command/trigger.
+- **PR #175 initial inspection:** Canonical repository `TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6`; PR #175 title “Record Stage 5 Blogger draft distribution work”; base `main`; head branch `feature/memory-stage5-blogger-distribution-20261129`; head SHA `86893b872a55956274d070a3ed0feb224a4a53ff`; OPEN, not merged, mergeable true, not draft. Two changed files: `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html`. No submitted reviews or inline review threads were returned.
+- **CI/security evidence:** CodeQL workflow run `46232966423` completed SUCCESS on the inspected head. Combined commit status endpoint returned no status entries; no other PR-triggered workflow runs were returned. No claim is made that repository branch protection has no additional requirements.
+- **Historical accuracy correction required before merge:** An earlier appended trace incorrectly said the Blogger secret-presence check proved the four secrets were absent. This is superseded by the later correction already in the same PR: workflow evidence proves only that variables were unavailable/blank in that particular execution; it does not prove stored-secret absence. Append a clear correction and merge-policy update without deleting or rewriting history.
+- **Files:** Append this entry and a matching marker to the two memory files on this feature branch; preserve all earlier content.
+- **Verification:** Pre-write file reads completed. Post-write read-back, latest-head CI check and merge result verification are required. No GitLab, Blogger, blog, or Telegram operations performed.
