@@ -2579,3 +2579,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** PR #197 recovery is verified merged and its CodeQL artifact exists. Keep Command Center private; native Security-tab alerts are not provided by artifact-only SARIF mode.
 - **File changes:** Append this verification entry and matching HTML trace on a new feature branch. Read-back and PR diff verification pending.
 - **Scope:** GitHub only. No further merge, visibility/security setting change, deployment, secrets, GitLab, Blogger, or Telegram operation.
+
+
+## Entry — 2026-11-29 — PR #198 Merge and CodeQL Run #190 Verification
+
+- **Timestamp:** 2026-11-29 15:49:30 UTC
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner sent “Next vai” to continue the GitHub-only Command Center workflow after PR #198.
+- **PR #198:** GitHub reports CLOSED and merged at 2026-11-29T15:49:30Z. Merge commit: `be453b2e26f9370abe8f81002d0bbd4b5cfe5da0`. It recorded the PR #197 post-merge verification in the two append-only project files.
+- **CodeQL:** Run #190 (`46280442787`) on PR #198 head `56c865bd2f88ba92f7ddd9338b7382aa35646d52` completed SUCCESS. Analyze job `141401167532` and every listed step succeeded. SARIF artifact `codeql-sarif-46280442787` (83,698 bytes) exists, is not expired, and expires 2026-12-13T15:49:19Z. SHA-256: `2178eea51938f7842a8368fa1c7e7c30a20709ee5dd873b1043022c365f6f0c8`.
+- **Decision:** Continue with a new feature branch and PR for this prompt's memory record. Preserve append-only history; do not merge. CodeQL artifact storage is not equivalent to native GitHub Security-tab Code Scanning alerts.
+- **Scope/safety:** GitHub only. No GitLab, Blogger, Telegram, production deployment, repository visibility/security settings, secrets, or destructive operations.
+- **Verification:** PR #198 metadata and merge commit verified; CodeQL run, analyze job, all steps, and SARIF artifact metadata verified. New memory and HTML append read-back and PR comparison pending.
