@@ -2568,3 +2568,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Current workflow:** Main branch .github/workflows/codeql.yml generates SARIF locally, uses upload: never, and archives the report as a 14-day artifact. Workflow file read-back completed.
 - **Decision:** Preserve repository privacy and restore the missing history. No merges, visibility/security setting changes, deployments, secrets, GitLab, Blogger, or Telegram operations are performed by this audit.
 - **Verification:** Current main files fetched before append. This corrective branch is additive only; read-back and PR comparison are pending.
+
+
+## 2026-11-29 — Next: PR #197 post-merge verification
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger:** Owner sent “next vai” after PR #197 history-recovery PR was created.
+- **PR state:** PR #197 is CLOSED and merged=true at 15:47:10 CET; merge commit 3622a08950afc16e0a45d336b75eee3fd16b3a42.
+- **History verification:** Main-branch Memory Log SHA 1fb3ea8050b5c50b733dee6dedf0296f1b5a6bac contains the PR #194–#196 append-only integrity audit entry. Main-branch HTML SHA dad78dc3adf52b2586de91080e7af77f8f1ac646 contains section pr-194-196-append-only-recovery-audit-20261129. Both restored-history markers verified.
+- **CI verification:** PR #197 CodeQL run 46280103246 (run #188) completed SUCCESS. Analyze job 141400108833 and all listed steps succeeded. SARIF artifact 15317239275, codeql-sarif-46280103246, exists (83,701 bytes), expires 2026-12-13; digest sha256:e37ac538d546e07ab2dc8e37bf78d036c5c5142317ec1620ff7722e31d8ad24b.
+- **Decision:** PR #197 recovery is verified merged and its CodeQL artifact exists. Keep Command Center private; native Security-tab alerts are not provided by artifact-only SARIF mode.
+- **File changes:** Append this verification entry and matching HTML trace on a new feature branch. Read-back and PR diff verification pending.
+- **Scope:** GitHub only. No further merge, visibility/security setting change, deployment, secrets, GitLab, Blogger, or Telegram operation.
