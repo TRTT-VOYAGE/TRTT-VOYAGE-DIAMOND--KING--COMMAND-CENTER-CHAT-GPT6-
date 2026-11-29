@@ -1187,3 +1187,11 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>Next sequence:</strong> inventory/provenance and workflow review → security → bugs/tests → links → consistent READMEs and unified Command Center project display → governed agent hierarchy. Blog work follows as a separate stage.</p>
 <p><strong>Verification boundary:</strong> GitHub files and repository metadata were inspected. Runtime, all-project health, security, bug checks, link checks and deployment remain NOT TESTED. GitHub-only; no settings, secrets, GitLab, Blogger, Telegram or production operations.</p>
 </section>
+
+<section id="pr-193-codeql-failure-diagnosis-20261129">
+<h3>PR #193 CodeQL Failure Diagnosis — 2026-11-29</h3>
+<p>Owner reported PR #193 failed. Recheck confirms PR #193 is still OPEN and unmerged, with current metadata reporting <code>mergeable=true</code>; this does not imply checks passed.</p>
+<p>CodeQL Security Analysis run <code>46259696585</code>, job <code>141336304298</code>, completed FAILURE. Checkout and initialization succeeded; CodeQL scanned 12/12 HTML files. Analyze then failed during SARIF post-processing/telemetry with <code>Resource not accessible by integration</code> while calling the GitHub Actions workflow-runs endpoint. The job log explicitly reports <code>CodeQL job status was configuration error</code>.</p>
+<p>This is not proof of a source-code vulnerability, but it is not a successful security scan. Keep CodeQL FAIL / configuration-blocked pending authorized maintainer review of Actions integration permissions and a successful fresh run. Do not bypass checks, change permissions, or merge. No rerun was triggered because the access issue remains unresolved.</p>
+<p>Evidence inspected: PR metadata and diff, commit workflow runs, job step summaries and decoded job logs. GitHub-only; no secrets, settings, GitLab, Blogger, Telegram or production operations.</p>
+</section>
