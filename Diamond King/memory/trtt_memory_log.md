@@ -2192,3 +2192,12 @@ Policy: append-only; preserve all earlier entries.
 - **GitLab CI:** Pipeline `3128158657`, job `18460635455`, failed before runner start with `ci_quota_exceeded`; no test actually ran. GitLab CI NOT PASS.
 - **GitHub follow-up:** Appended this mirror evidence to TRTT Blog `docs/BUILD-LOG.md` on PR #9. New latest head `6cdc441dda67a3aef70814d30862642a540e2269`; the follow-up GitHub Actions run had not appeared at the time of this memory append. Previous exact-head CI run `46229930903` passed all steps.
 - **Next:** Recheck GitHub PR #9 CI on latest head. Keep PR #9 and GitLab MR !34 open for Owner review/merge. Blogger API/DRAFT status remains NOT TESTED until the GitHub PR is merged and workflow returns a verified Post ID and DRAFT status.
+
+
+### Final GitLab mirror and GitHub CI verification — 2026-11-29
+
+- **GitHub TRTT Blog PR #9:** latest head `6cdc441dda67a3aef70814d30862642a540e2269`; GitHub Actions run `46230038785` completed SUCCESS on this exact head. Package validator, every Blogger HTML draft validator and full unit test suite passed. PR remains open/unmerged, mergeable true.
+- **GitLab MR !34:** latest source commit `35bd5a046b9d1401f081d3f4e6bfa295fcd9cfd7`; five mirrored files were rechecked after syncing the GitHub BUILD-LOG addendum. All five GitLab blob IDs exactly match the latest GitHub feature-branch source blob IDs.
+- **GitLab CI:** latest pipeline `3128159656` failed before runner start with `ci_quota_exceeded`; no tests ran. Earlier pipeline `3128158657` also failed for the same quota reason. GitLab CI NOT PASS.
+- **GitLab safety:** MR !34 remains open/unmerged; target is the non-default mirror bridge branch. GitLab `main` unchanged; existing MR !33 untouched.
+- **Blogger:** No Owner merge of GitHub PR #9 has occurred. No main push, Blogger API workflow, Post ID or DRAFT read-back exists. Blogger draft status NOT TESTED.
