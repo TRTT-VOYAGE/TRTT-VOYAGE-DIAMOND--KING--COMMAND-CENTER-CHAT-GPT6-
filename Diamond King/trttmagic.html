@@ -1354,3 +1354,9 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>Authorized change: add only <code>actions: read</code> to the existing analyze job permissions in <code>.github/workflows/codeql.yml</code>. Preserve existing permissions. Read back the changed files, inspect the PR diff, and verify the new CodeQL result. Do not merge.</p>
 <p>GitHub feature branch and PR #193 only. No settings, secrets, deployment, GitLab, Blogger or Telegram operations.</p>
 </section>
+
+<section id="codeql-permission-repair-applied-20261129">
+<h2>2026-11-29 — CodeQL Permission Repair Applied and Verified</h2>
+<p>Added only <code>actions: read</code> to the <code>analyze</code> job permissions in <code>.github/workflows/codeql.yml</code>. Workflow commit: <code>4e5cefd1b655898309004d0e58ea019c857e1a8f</code>. The workflow was fetched back from the feature branch; the new permission and all existing permissions were confirmed. PR #193 workflow diff is exactly +1 line / -0 lines.</p>
+<p>PR #193 remains OPEN, unmerged, and mergeable=true. New CodeQL run <code>46274074151</code> started on the updated workflow commit and was still IN_PROGRESS at last check. Final success is NOT VERIFIED. Keep PR unmerged until the check finishes successfully.</p>
+</section>
