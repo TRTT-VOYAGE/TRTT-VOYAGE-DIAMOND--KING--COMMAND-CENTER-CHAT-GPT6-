@@ -2548,3 +2548,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - Verification: All three changed files were fetched from the feature branch after writes; build exclusion, README policy, article title, noindex metadata, official source URL and embedded official image URL were confirmed. Automated build/tests NOT TESTED. Deployment and live page NOT TESTED. PR creation pending.
 - Source: GitHub Changelog, GitHub Agentic Workflows generally available, published 28 October 2026 (https://github.blog/changelog/2026-10-29-github-agentic-workflows-generally-available/); GitHub's open-source gh-aw repository (https://github.com/github/gh-aw).
 - Scope: GitHub only. GitLab, Blogger and Telegram untouched.
+
+
+## 2026-11-29 — DR-TRTT-OPS-001 — Editorial PR opened
+- Trigger: Owner said “করো কিং” to proceed with the approved AI & GitOps news HTML draft.
+- Result: Opened TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT PR #148: https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT/pull/148.
+- PR state at creation: OPEN, unmerged, not draft; head branch feature/trtt-ai-gitops-editorial-20261129; head SHA a81dc25479f686f50565a2b4e512f5d955cc796f. Compare with main: ahead 3, behind 0; three changed files (README.md, build.js, editorial-drafts/2026-11-29-github-agentic-workflows.html).
+- Checks: no PR workflow runs, combined statuses, reviews or review threads were returned at inspection. Mergeable=false at PR creation and no merge was attempted. Automated build/tests NOT TESTED.
+- Safety: Article is noindex/nofollow and located under editorial-drafts; build.js excludes that directory. No production deploy, homepage listing, Blogger post, GitLab sync, Telegram send, engine activation or security change.
+- Verification: PR creation response and compare metadata received; changed files had been read back before PR creation. PR metadata should be refreshed before review/merge.
+- Scope: GitHub only. Owner review/merge required.
