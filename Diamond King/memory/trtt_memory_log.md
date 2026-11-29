@@ -2717,3 +2717,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Do not use paid browser automation, wallet top-up, or a paid fallback. Do not claim Blogger draft creation without a verified Actions run, Blogger Post ID and read-back status. No live publish.
 - **File changes:** Append this entry to the memory log and mirror it as a new section in Diamond King/trttmagic.html on this feature branch; preserve all prior content.
 - **Verification:** Source files fetched from main before append. Feature-branch read-back and PR creation are the next verification steps. Blogger Draft: NOT VERIFIED; GitLab and Telegram: NOT TESTED.
+
+
+## 2026-11-29 — Manual Blogger Workflow Run Link
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner asked for the GitHub Actions link so they can manually run the TRTT Blogger draft workflow.
+- **Decision:** Provided the direct Actions workflow page: https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT/actions/workflows/trtt-html-to-blogger-draft.yml. Owner will initiate the run; no workflow dispatch was performed by the agent.
+- **File changes:** Append this entry to this memory log and mirror it additively in Diamond King/trttmagic.html on feature/manual-blogger-run-link-memory-20261129.
+- **Verification:** Branch created from main commit 232f836c0acb8b809b7f9055ca1dcd11337a0b7e. The user-facing link was supplied. Blogger workflow execution, Blogger Post ID and DRAFT status remain NOT VERIFIED until the owner runs it and provides the result. No live publish, Telegram send, GitLab mirror, secret access, or production change.
