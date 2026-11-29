@@ -2725,3 +2725,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Provided the direct Actions workflow page: https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT/actions/workflows/trtt-html-to-blogger-draft.yml. Owner will initiate the run; no workflow dispatch was performed by the agent.
 - **File changes:** Append this entry to this memory log and mirror it additively in Diamond King/trttmagic.html on feature/manual-blogger-run-link-memory-20261129.
 - **Verification:** Branch created from main commit 232f836c0acb8b809b7f9055ca1dcd11337a0b7e. The user-facing link was supplied. Blogger workflow execution, Blogger Post ID and DRAFT status remain NOT VERIFIED until the owner runs it and provides the result. No live publish, Telegram send, GitLab mirror, secret access, or production change.
+
+
+## 2026-11-29 — Public TRTT Article URL Verification
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner supplied the public TRTT Voyage article URL: https://www.trttvoyage.com/2026/11/github-agentic-workflows-practical.html.
+- **Decision:** Opened the URL and confirmed the page is publicly accessible with the expected title, publication date (29 November 2026), article content, image reference, and TRTT branding. Flagged visible editorial defects: the body still labels the article a “Blogger draft candidate” despite public accessibility, and contains an unpolished paragraph plus the misspelling “operaction”. These require a separate corrective change; no live-site edit was made.
+- **File changes:** Append this verification record to the memory log and mirror it additively in Diamond King/trttmagic.html on the existing feature branch.
+- **Verification:** Public page fetch succeeded. Public accessibility: PASS. Content/editorial consistency: FAIL (corrections needed). This observation alone does not verify Blogger workflow run metadata, Blogger Post ID, or draft status. No live publish action, Telegram send, GitLab mirror, secret access, or production modification was performed by the agent.
