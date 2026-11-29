@@ -2953,6 +2953,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - GitLab/Blogger/Telegram/production deployment: Not executed.
 
 
+## 2026-11-29 CET — Owner asks for PRs that can be merged
+- Project: DR-TRTT-OPS-001.
+- Trigger: User asks to provide only PRs that can be merged.
+- Decision: Do not label any currently open PR as safe-to-merge based solely on GitHub mergeable=true. Command Center #237 is technically mergeable but its content contains stale inventory and no checks/reviews were returned; News #91 has a pending Netlify deploy preview; News #144 is draft; News #128 is mergeable=false. Rechecked Command Center #219/#218 (mergeable=false), #216/#215/#214/#213/#212/#211 (mergeable=false; several drafts). Therefore no open PR is currently cleared for recommendation to merge in this inspected set. Do not merge on owner's behalf.
+- Verification: Latest metadata retrieved for the listed PRs. Append-only memory update and HTML mirror on feature/merge-ready-pr-response-20261129; read-back and PR creation follow.
 ## 2026-11-29 CET — Owner requested complete open PR list
 - Project: DR-TRTT-OPS-001.
 - Trigger: User said “Give all” after asking about merging; interpreted as requesting the complete known open PR inventory and links, not authorizing the agent to merge.
