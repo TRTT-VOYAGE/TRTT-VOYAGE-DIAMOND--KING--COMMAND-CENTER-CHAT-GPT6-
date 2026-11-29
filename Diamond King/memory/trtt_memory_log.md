@@ -2520,3 +2520,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - Decisions: no engine activated, no repository enrolled, no source copied, no permission/secret/settings changed. Next safe step is reconcile inventory evidence and inspect engine contracts/workflow boundaries before any security or integration changes.
 - Verification: GitHub file reads completed on OS main; registry values parsed. No runtime, CI, security scan, bug suite or link test executed in this audit.
 - Scope: GitHub only. GitLab, Blogger and Telegram untouched.
+
+
+## 2026-11-29 — DR-TRTT-OPS-001 — Editorial direction aligned to DR-DK strategy
+- Trigger: Owner asked whether TRTT Voyage news should reflect the new direction: The Ashes Fall King, Automated GitOps & AI-Driven Workflow, Headless AI-Powered Content Pipeline, and DR-DK Sovereign AI OS.
+- Decision: Recommend repositioning TRTT Voyage news from generic destination/news coverage toward evidence-led AI, GitOps, workflow automation, headless content infrastructure, developer tooling, and practical business applications. Keep Sardinia/Italy coverage as a regional vertical when it has a clear connection to technology, innovation, policy, travel operations, or local impact.
+- Editorial rule: Separate verified facts, analysis, and opinion; cite primary sources; do not imply TRTT systems or engines are live unless independently tested. Avoid publishing speculative product claims as news.
+- File changes: Append-only update to this memory log and matching trace in trttmagic.html on the existing engine-readiness PR branch.
+- Verification: Existing PR #193 was read and confirmed OPEN, unmerged, mergeable=true at inspection. File contents were read before append. Post-write read-back pending.
+- Scope: GitHub only. No Blogger draft/publication, GitLab mirror, Telegram delivery, engine activation, or security-setting changes.
