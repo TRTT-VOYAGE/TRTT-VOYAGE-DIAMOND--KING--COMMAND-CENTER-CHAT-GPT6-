@@ -2717,3 +2717,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Do not use paid browser automation, wallet top-up, or a paid fallback. Do not claim Blogger draft creation without a verified Actions run, Blogger Post ID and read-back status. No live publish.
 - **File changes:** Append this entry to the memory log and mirror it as a new section in Diamond King/trttmagic.html on this feature branch; preserve all prior content.
 - **Verification:** Source files fetched from main before append. Feature-branch read-back and PR creation are the next verification steps. Blogger Draft: NOT VERIFIED; GitLab and Telegram: NOT TESTED.
+
+
+## Entry — 2026-11-29 — Blogger Send Attempt and Safe Stop
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner requested “Send blog”.
+- **GitHub evidence:** Existing main-branch push-triggered workflow run 46290477141 completed with failure. Job 141432708282 log explicitly reports: “A matching Blogger DRAFT has different content; refusing to overwrite it.” This confirms an existing same-title Blogger draft but does not expose a verified Post ID or its content.
+- **Decision:** Preserve the existing Blogger draft. Do not overwrite or create a duplicate under the same title. A new source file with a distinct title, embedded official image, TRTT branding and labels was created on branch feature/blogger-draft-unique-title-20261129. PR #158 was opened.
+- **PR status:** PR #158 is open and mergeable. Its head commit has a pending Netlify deploy-preview status. Main branch protection cannot be read by the connected GitHub integration (403). Do not merge while the check is pending or bypass branch protection.
+- **Blogger status:** No new Blogger draft created yet; no new Post ID/read-back available. Existing draft preserved. No live publish.
+- **File changes:** Additive memory log entry and mirror in Diamond King/trttmagic.html on this command-center feature branch.
+- **Verification:** GitHub Actions run and job logs inspected; PR #158 file read-back confirms unique title and embedded image. Memory read-back and PR creation are next steps. GitLab and Telegram not tested.
