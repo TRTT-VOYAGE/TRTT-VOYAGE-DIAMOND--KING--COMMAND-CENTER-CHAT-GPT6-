@@ -2692,3 +2692,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in the command-center HTML on the new feature branch.
 - **Safety:** No news repository changes, Blogger draft/live publication, Telegram delivery, deployment, secret access, or settings change.
 - **Verification:** Source files fetched from main before branch creation; post-append readback and PR comparison to follow.
+
+
+## Entry — 2026-11-29 — Owner Reports Brand Asset Upload
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner stated that the brand image(s) had been uploaded to GitHub and asked the agent to inspect.
+- **Repository inspection:** Inspected `assets/brand/` in `TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT` on `main`. Directory listing contains `TRTT-VOYAGE-THE-ASHES-FALL-KING-Master-16x9png.jpg` (282,875 bytes; blob SHA `20254bbc6364246c1786bc33c028de82623d545c`), existing `the-ashes-fall-king-master.svg` (8,851 bytes; SHA `dd44e68f153dc7131d8a05fa8ba651877bde7f8a`), and README. The JPEG file was fetched successfully in base64 mode, confirming its repository presence and readable payload. No second newly uploaded photo appears in this directory listing.
+- **Decision:** Confirm one new JPG asset is present alongside the existing SVG master. Do not claim two photos were uploaded or visually inspected. Keep all existing assets unchanged until Owner confirms intended image usage or provides the second file/location.
+- **File changes:** Append this entry only to the Command Center memory log and mirror it in `Diamond King/trttmagic.html` on this feature branch.
+- **Safety:** No news asset was edited, renamed, deleted, moved, or newly committed. No Blogger, Telegram, deployment, secret access, or settings change.
+- **Verification:** Source memory and HTML fetched from `main` before append; post-write readback and PR comparison to follow.
