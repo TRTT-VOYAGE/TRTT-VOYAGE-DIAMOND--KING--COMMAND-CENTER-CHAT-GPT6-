@@ -2704,3 +2704,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+
+## Entry — 2026-11-29 — Owner Clarifies Two JPEG Images
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner clarified that both uploaded images are JPG/JPEG format and represent two different kinds/versions.
+- **Decision:** Treat the two repository files with .jpg and .jpeg extensions as two separate image assets, not as different image formats. JPG and JPEG are filename-extension variants of the same JPEG image format. Both files were fetched successfully as base64 payloads; visual comparison and identification of their different content remain NOT VERIFIED.
+- **File changes:** Append this entry only to the Command Center memory log and mirror it in the command-center HTML on this feature branch. No news repository assets changed.
+- **Safety:** No image altered, no asset replaced/deleted, no Blogger, Telegram, deployment, secret access, settings change, or merge performed.
+- **Verification:** GitHub fetch returned base64 payloads for both repository files; visual inspection is still pending. Command Center readback and PR comparison pending.
