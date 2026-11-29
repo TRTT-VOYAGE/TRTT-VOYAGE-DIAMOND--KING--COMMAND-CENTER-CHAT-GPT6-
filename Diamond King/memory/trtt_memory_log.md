@@ -2375,3 +2375,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Checks:** CodeQL run `46248431539` was IN_PROGRESS at inspection. Combined commit status returned zero status entries. Do not treat checks as passed while CodeQL is pending.
 - **Merge:** Not performed. PR remained OPEN and mergeable=false at initial API response; wait for checks and inspect the exact latest head before any authorized merge.
 - **Scope:** GitHub only. No GitLab, Blogger, Telegram, production deployment, secrets, or account/security settings touched.
+
+
+## 2026-11-29 — DR-DK Command Center Security Hardening
+
+- **Timestamp:** 2026-11-29 Europe/Rome.
+- **Project:** DR-TRTT-OPS-001.
+- **Trigger:** Owner delegated the security approach for the DR-DK SOVEREIGN AI OS Command Center.
+- **Decision:** Prioritize a Private Command Center, least-privilege access, protected `main`, secret scanning/push protection, and hardened GitHub Actions. Keep customer-facing public products in separate repositories. Do not promise that source code can be made impossible to copy; public clones/caches may persist.
+- **Repository inspected:** `TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6`.
+- **Verified findings:** Repository metadata reported public visibility, `allow_forking=true`, default branch `main`, and `has_pages=false`. The branch endpoint reported `main.protected=false`. CodeQL workflow and weekly Dependabot configuration exist. Secret scanning/push protection and full collaborator inventory were NOT VERIFIED.
+- **Tool boundary:** The connected GitHub toolset in this session exposes read-only repository settings inspection and content/PR operations, but no repository-settings mutation action. Therefore visibility, forking, branch protection, collaborator grants and secret-scanning toggles were NOT changed. No claim of Private status or active protection is made.
+- **Implementation:** Added `docs/COMMAND-CENTER-SECURITY-BASELINE.md` on feature branch `feature/command-center-security-baseline-20261129`, documenting verified baseline, recommended target controls, Owner-side settings checklist and verification vocabulary.
+- **Safety:** No secrets accessed or logged; no credentials, collaborator grants, account settings, repository visibility or production settings changed. No GitLab, Blogger or Telegram operations.
+- **Next:** Open and review the security-baseline PR. Owner must apply repository settings in GitHub Settings if the connector still lacks a settings-write capability; re-read settings afterwards.
