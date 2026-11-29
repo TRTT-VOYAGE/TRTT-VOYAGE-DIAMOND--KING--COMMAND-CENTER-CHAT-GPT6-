@@ -2527,3 +2527,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Changes:** Append this entry and matching HTML trace only; no workflow changes, merge, or settings changes.
 - **Verification:** Read back both modified files after writing.
 - **Scope:** GitHub-only. No secrets, deployment, GitLab, Blogger or Telegram operations.
+
+## 2026-11-29 — Authorized CodeQL permissions repair
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner explicitly authorized the minimal CodeQL permission fix after run #170 failed.
+- **Pre-change state:** PR #193 OPEN, unmerged, mergeable=true; branch head 4fa64b03651bad4dd55982a19998fe2263cb0e4f. CodeQL run #171 (46273932685) was still in progress on that prior head when checked.
+- **Failure evidence:** Run #170 scanned 12/12 HTML files, then Analyze failed because the integration could not access GET /actions/workflow-runs/{run_id}. The workflow's analyze job did not declare actions: read.
+- **Authorized change:** Add only actions: read to the existing analyze job permissions in .github/workflows/codeql.yml. Preserve existing contents:read, security-events:write, and pull-requests:read. Do not broaden other permissions.
+- **Verification plan:** Read back all three changed files; inspect the new commit and PR diff; wait for CodeQL on the updated head and inspect its final result. Do not merge.
+- **Scope:** GitHub feature branch and PR #193 only. No settings, secrets, deployment, GitLab, Blogger or Telegram operations.
