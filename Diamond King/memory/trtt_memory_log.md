@@ -2617,3 +2617,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decisions:** Preserve append-only history; create a fresh feature branch and PR for this prompt. Do not merge. Artifact-only SARIF storage is not equivalent to native GitHub Security-tab Code Scanning alerts.
 - **Scope/safety:** GitHub only. No GitLab, Blogger, Telegram, production deployment, repository visibility/security settings, secrets, or destructive operations.
 - **Verification:** PR #200 state, merge commit, CodeQL run conclusion, analyze job/steps, and SARIF artifact metadata verified. Main-branch prior PR #199 memory and HTML markers verified before editing. New branch read-back and PR comparison are verified separately below.
+
+
+## Entry — 2026-11-29 — PR #201 Merge and CodeQL Run #196 Verification
+
+- **Timestamp:** 2026-11-29 15:58:16 UTC (PR merge timestamp).
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner sent “Next vai”; inspect the prior memory PR, verify its post-merge security workflow, and preserve the result append-only.
+- **PR #201:** GitHub confirms CLOSED and merged at 2026-11-29T15:58:16Z. Merge commit: `9ae474f6ffdc63ef7a36c76366e4ac9cb88580b9`. Feature branch head: `1603e1bf74c1921d7df898ff2ca9533afe597420`.
+- **Review:** No submitted reviews, review threads, or PR comments were returned by GitHub at inspection.
+- **CodeQL:** Run #196 (`46281099364`) completed SUCCESS on PR #201 head. Analyze job `141403219776` completed SUCCESS; all listed steps succeeded.
+- **SARIF artifact:** `codeql-sarif-46281099364`, artifact ID `15317967198`, 83,701 bytes, not expired at verification; expiry `2026-12-13T15:56:30Z`; SHA-256 `5921e9ab9329f2df26e17ec7e6b27d7963d497fe43060ab0b9f6251fbbb296d8`.
+- **Decisions:** Continue append-only memory and Command Center trace on a new feature branch; create a PR and leave merge to Owner. Artifact-only SARIF does not create native GitHub Security-tab Code Scanning alerts.
+- **Scope/safety:** GitHub only. No GitLab, Blogger, Telegram, production deployment, repository visibility/security settings, secrets, or destructive operations.
+- **Verification:** PR #201 merge metadata, review/comment state, CodeQL run, analyze job/steps, SARIF artifact, and prior PR #200 memory/HTML markers on main verified. New branch read-back and PR comparison recorded separately.
