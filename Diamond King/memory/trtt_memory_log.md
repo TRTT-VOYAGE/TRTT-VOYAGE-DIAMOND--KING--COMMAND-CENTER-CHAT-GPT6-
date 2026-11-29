@@ -2642,3 +2642,41 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Preserve GitHub-only operational scope. Next useful build direction is a separate TRTT Automated News Engine, prioritizing Sardinia News, source verification, and English editorial output. Do not claim news automation exists until a dedicated implementation is built and tested.
 - **Safety:** No merge by agent, no GitLab mirror, Blogger draft, Telegram send, deployment, settings/security change, or secret access.
 - **Next action:** Finish post-merge CodeQL job/artifact verification, then open a separate feature PR for the next scoped news-engine stage only if the existing repository is inspected and duplication is ruled out.
+
+
+## Entry — 2026-11-29 17:01 Europe/Rome — Owner Corrects News Engine Context
+
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger summary:** Owner challenged the proposal to create a new TRTT Automated News Engine, noting news work already exists and instructing the agent to check memory.
+- **Correction:** Prior memory and GitHub PR inspection confirm existing news automation and draft infrastructure. The agent's proposal to create a duplicate engine was incorrect and is withdrawn.
+- **Existing components recalled from prior work:** `engine/trtt_auto_builder.py`, `engine/location_news.py`, `engine/main.py`, `scripts/daily_news_generator.py`, `scripts/next_gen_engine.py`, and Sardinia/winter-flight/Sanluri draft generators in the TRTT news-bot repository.
+- **GitHub PR evidence:** PR #131 (OpenRouter free daily TRTT blog draft agent) merged 2026-11-28; PR #132 (central Blogger DRAFT intake) merged 2026-11-26; PR #137 (workflow/editorial safety stabilization) merged 2026-11-26; PR #148 (GitHub Agentic Workflows editorial draft) merged 2026-11-29; PR #150 (MCP/Agent Skills/AAIF editorial draft) merged 2026-11-29.
+- **Known audit gaps from PR #137:** `post_news_draft_v2.py` contained fixed Nov 9–10 articles and was not a current-news feed; route queue lacked source URLs, source timestamps, and fare verification metadata; structural HTML validation was not claim-to-source fact-checking; reviewed editorial evidence manifest/gate and runtime Blogger draft read-back remained NOT VERIFIED / NOT TESTED.
+- **Decision:** Do not create a duplicate news engine. Next work must inspect and continue the existing news pipeline, starting from its real current state and unresolved audit gaps. Do not equate merged editorial PRs with a live published article or verified Blogger draft.
+- **Safety:** No news engine files modified, no Blogger post created, no Telegram message sent, no deployment, no secret access, and no destructive change.
+
+
+## Entry — 2026-11-29 — TRTT Voyage News Artwork Direction
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner supplied a GitHub Agentic Workflows article draft and a permanent TRTT Voyage news-graphic art direction for “THE ASHES FALL KING”.
+- **Decisions:** Do not create a duplicate news engine; continue using the existing news pipeline. The supplied article is treated as editorial copy, not as independently fact-checked or published content. The brand-art request specifies a reusable eagle-led identity with exact TRTT Voyage wording, dark cinematic styling, and 16:9 master plus 1:1 social adaptation.
+- **Image work:** Three original cinematic eagle-led artwork generations were produced in-chat. The generated outputs are visual drafts only; they have not been committed to the news repository or embedded in a news HTML file. The generated outputs are landscape; a verified square 1:1 export is NOT VERIFIED.
+- **Article image workflow:** Owner's stated preference is one corrected/selected image per news article, embedded in the article HTML. No separate article-specific photo upload was present in this turn, so no article-specific image was edited or embedded.
+- **File changes:** Append-only memory entry and matching command-center trace on the existing feature branch for PR #204. No news-engine source, article HTML, Blogger, Telegram, production deployment, secrets, or protected settings changed.
+- **Verification:** Existing memory log and command-center HTML were fetched from the feature branch before appending. Read-back and PR comparison are pending.
+- **Publication status:** No Blogger draft or live post was created; no Telegram message was sent. The supplied article's factual claims and source date remain independently unverified in this turn.
+
+
+## Entry — 2026-11-29 — Owner Requests Blogger Draft and Brand Asset Location
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner requested the GitHub Agentic Workflows news be sent to the blog immediately and asked where to place two brand photos in GitHub.
+- **News repository inspection:** Confirmed PR #148 is CLOSED and MERGED (merge commit `3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6`). Read back `editorial-drafts/2026-11-29-github-agentic-workflows.html` from `main`. It remains explicitly noindex/nofollow and labelled unpublished; it embeds GitHub's official workflow image, not Owner-supplied photographs.
+- **Blogger capability:** No Blogger connector/action is available in this session. Therefore no Blogger draft was created and no live blog publication was attempted or claimed. The merged GitHub HTML file is not proof of a Blogger draft.
+- **Brand assets:** Inspected `assets/brand/README.md` and `assets/brand/the-ashes-fall-king-master.svg` on news-repository `main`. Both exist. Master asset is an original 1600×900 SVG and its README documents the asset folder. The two Owner photographs have not yet been received/uploaded in this turn.
+- **Next action:** Owner can upload the two images under `assets/brand/` in the news repository (or send them in chat for preparation). Keep the existing master asset unchanged; use distinct new filenames for additional assets.
+- **Safety:** No files in the news repository changed; no image files uploaded; no Blogger draft/live post, Telegram send, deployment, secret access, or settings change.
+- **Verification:** Existing memory log and command-center HTML were fetched before append. Read-back and PR #204 comparison are pending.
