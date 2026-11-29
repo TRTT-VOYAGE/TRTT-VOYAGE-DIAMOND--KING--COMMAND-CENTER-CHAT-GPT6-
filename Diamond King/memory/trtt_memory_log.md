@@ -2325,3 +2325,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - Treat the 10–20 upcoming prompts as the practical proof period for execution quality, continuity, GitHub automation, and headless workflow capability. The stated slogan is the Owner's project identity/aspiration, not a claim that capabilities have already been proven.
 - Continue from existing repository state; do not restart completed work or create duplicate systems. Verify each result with GitHub evidence and clearly separate implemented, tested, and not-yet-built capabilities.
 - Scope remains GitHub only; preserve history and safety gates.
+
+
+## 2026-11-29 — Customer-first Sovereign OS public-window theme work
+- Project: DR-TRTT-OPS-001.
+- Trigger: Owner delegated 99% of execution responsibility to Diamond King while retaining 1% customer/oversight perspective, emphasizing that the mobile phone storefront must look attractive and understandable to a real visitor.
+- Decisions: GitHub remains the sole engineering workspace and source of truth. The TRTT Voyage blog is the single public-facing window for verified work, but this stage performs GitHub source work only; no Blogger import, layout change, publishing, GitLab sync or Telegram delivery. Reject a rebuild-from-zero approach: reuse the existing Diamond Horizon Gen2 Mobile Search theme and preserve all previous themes, posts, static-page sources, affiliate data, routes and widget IDs.
+- Implementation: created a separate candidate in TRTT-VOYAGE/TRTTVOYAG-BLOG, PR #10, with a customer-first Sovereign OS homepage, public GitHub activity cards (latest OS commit, latest public workflow run, Command Center open PR count), mobile layout, safe unauthenticated public API calls, ten-minute browser caching and direct fallback links. Added XML/static-contract validation, a regression test, theme specification and append-only build log.
+- Verification: candidate contains the 20 observed Blogger widget IDs in original order; first CI run failed due to a validator endpoint-string expectation, then the validator and cache-status behavior were corrected. The corrected PR check was queued at the time of this memory update; do not claim PASS until completed. Real Blogger import and Android Chrome visual testing remain NOT TESTED.
+- PR: https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/10; feature branch feature/diamond-horizon-sovereign-os-mobile-20261129.
+- Files in blog repo: new theme candidate, new validator, new regression test, new theme specification, and append-only docs/BUILD-LOG.md.
+- Files in this repo: append this record to memory log and add matching HTML trace only; no prior memory is overwritten.
+- Marker: trtt-customer-first-sovereign-public-window-20261129
