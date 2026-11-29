@@ -2918,6 +2918,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - GitLab/Blogger/Telegram/production deployment: Not executed.
 
 
+## 2026-11-29 20:25 CET — Open PR count inquiry
+- Project: DR-TRTT-OPS-001.
+- Trigger summary: Owner asked how many GitHub PRs remain to be merged.
+- Decision: Fresh organization-scoped GitHub search returned 47 open PRs. This is an open-inventory count, not a merge quota. Recent rechecks show no currently confirmed safe-to-merge PR among the explicitly reviewed candidates: command-center #128 and #234 are non-mergeable; News #91 has pending Netlify preview; News #26 is held due to production-deployment risk; News #25 has V106 compatibility/branding risk. All remaining PRs require individual inspection before any merge decision.
+- File changes: Append this entry and mirror it in trttmagic.html on feature/memory-open-pr-count-20261129-2025.
+- Verification: Fresh GitHub open-PR search returned 47 results; both main memory files fetched before append; branch read-back and PR creation verification pending.
+- GitLab/Blogger/Telegram: Not executed.
 ## 2026-11-29 20:18 CET — DR-TRTT-OPS-001 continuation trigger (👉)
 - Project: DR-TRTT-OPS-001.
 - Trigger summary: Continue GitHub-first review of open TRTT Voyage pull requests and preserve this prompt in append-only memory.
