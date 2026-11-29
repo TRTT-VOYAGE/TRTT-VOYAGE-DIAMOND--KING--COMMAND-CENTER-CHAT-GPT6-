@@ -2544,3 +2544,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - **PR diff:** Workflow change is exactly +1 line / -0 lines. PR #193 remains OPEN, unmerged, and mergeable=true; current head at verification was `4e5cefd1b655898309004d0e58ea019c857e1a8f`.
 - **CodeQL verification:** New run `46274074151` started on the updated workflow commit; it was still IN_PROGRESS at last check. Final success is NOT VERIFIED.
 - **Decision:** Keep PR #193 unmerged until CodeQL finishes successfully and the final check is inspected.
+
+## 2026-11-29 — Next: CodeQL artifact verification
+- **Trigger:** Owner sent “Next” after repository visibility guidance.
+- **Action:** Rechecked PR #194, PR #195, CodeQL workflow run #179, job steps, and generated artifacts.
+- **Verified result:** Run `46276329489` completed with conclusion `success`; job `141388292509` completed successfully; all CodeQL analysis and SARIF archive steps succeeded. Artifact `codeql-sarif-46276329489` exists (83,696 bytes), expires 2026-12-13.
+- **PR state:** PR #194 OPEN, unmerged, mergeable=true. PR #195 OPEN, unmerged, mergeable=true.
+- **Decision:** Do not merge either PR; Owner retains merge approval. Native GitHub Security-tab alerts remain unavailable on the private repository under the current plan; SARIF artifact is the verified alternative.
+- **File changes:** Append-only memory entry and HTML trace on `feature/next-codeql-artifact-verification-memory-20261129`; read-back verification pending.
+- **Scope:** GitHub only; no visibility, security settings, deployment, GitLab, Blogger, Telegram, or secrets operations.
