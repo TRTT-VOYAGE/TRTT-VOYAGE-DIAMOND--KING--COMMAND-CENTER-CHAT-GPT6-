@@ -2817,3 +2817,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - Verification: Refreshed inventory found 26 open PRs in this command-center repository; 25 are currently reported mergeable=false and PR #8 is draft=true. These are not safe to merge based on inventory metadata alone; detailed review is in progress. Prior PR #221 is already merged.
 - File changes: Append-only update to this memory log and mirror in trttmagic.html on feature/memory-open-pr-merge-attempt-20261129.
 - GitLab/Blogger/Telegram: Not in scope; not executed.
+
+
+## 2026-11-29 — Safe PR Review Continuation
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner sent continuation signal (👉) to proceed with the authorized GitHub PR review and merge work.
+- Decision: PR #222 was reviewed (append-only memory changes, no reviews or review threads, no status contexts reported, mergeable=true, draft=false) and safely squash-merged using its exact head SHA. PR #91 in TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT was reviewed; its affiliate-link validation patch is narrowly scoped, but Netlify deploy-preview check remains pending, so it was not merged. PR #26 was not merged because merging may trigger production deployment and separate authorization is required. PR #128 and stale memory PRs remain blocked by mergeability conflicts; PR #8 remains draft and requires qualified medical review and licensed imagery.
+- Verification: PR #222 closed with merged=true; merge commit 9b28e4bf57bb786a0ce59b7c9fb1a1dad9c6c869. Both memory files read back from main and the new entry was confirmed. PR #91 status context netlify/wondrous-phoenix-371f7c/deploy-preview = pending.
+- File changes: Append this entry to memory log and mirror in trttmagic.html on feature/memory-safe-merge-review-20261129-2002.
+- GitLab/Blogger/Telegram: Not in scope; not executed.
