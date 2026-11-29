@@ -2951,3 +2951,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - File changes: Append this entry to Diamond King/memory/trtt_memory_log.md and mirror it in Diamond King/trttmagic.html on feature/memory-continuation-20261129-2018.
 - Verification: Latest PR metadata refreshed. PR #91 commit status, reviews, review threads and patch inspected; preview status remains pending and no reviews/threads were returned. Main memory files fetched before append; post-write read-back required.
 - GitLab/Blogger/Telegram/production deployment: Not executed.
+
+
+## 2026-11-29 CET — Owner requested complete open PR list
+- Project: DR-TRTT-OPS-001.
+- Trigger: User said “Give all” after asking about merging; interpreted as requesting the complete known open PR inventory and links, not authorizing the agent to merge.
+- Decision: Provide all 49 PRs from the latest available 2026-11-29 inventory, grouped by repository. Preserve prior owner-merge rule; do not merge. Warn that earlier mergeability metadata is not a substitute for fresh checks, review, branch-protection and deployment-risk verification.
+- File changes: Append this entry to Diamond King/memory/trtt_memory_log.md and mirror it in Diamond King/trttmagic.html on feature/memory-all-open-pr-links-20261129.
+- Verification: Main files fetched before append; post-write read-back required. Current inventory is historical snapshot, not a live refresh.
+- GitLab/Blogger/Telegram/production deployment: Not executed.
