@@ -2704,3 +2704,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **File changes:** Append this entry only to the Command Center memory log and mirror the entry in `Diamond King/trttmagic.html` on this feature branch. No news repository files changed.
 - **Safety:** No Blogger draft/live publication, Telegram delivery, deployment, secret access, settings change, or merge performed.
 - **Verification:** Repository directory listing confirms the JPEG path, size, and blob SHA. Command Center file readback and PR comparison are pending.
+
+---
+
+## Entry — 2026-11-29 17:45 Europe/Rome — Owner correction: existing GitHub Agentic Workflows article
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner pointed out that the GitHub Agentic Workflows news article had already been prepared and supplied its editorial text for identification.
+- **Verified existing work:** News repository `TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT`, merged PR #148, merge commit `3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6`, contains `editorial-drafts/2026-11-29-github-agentic-workflows.html` on main.
+- **Content match:** Existing HTML covers the same headline/topic, 28 October 2026 announcement, GitHub Agentic Workflows / GitHub Next, GitHub Actions, use cases, safeguards, availability and Copilot licence limitation, GitOps implications, TRTT Voyage perspective, Quick Facts, FAQ and source links. It is the existing article the Owner meant.
+- **Correction:** Previous response mistakenly created a separate Sardinia rail article and PR #154 instead of recognizing the existing Agentic Workflows article. PR #154 is unrelated to the requested article and must not be treated as its replacement or merged as the requested news. It remains open pending Owner decision; no close/merge action taken.
+- **Decision:** Do not create another Agentic Workflows article. Use merged PR #148 as the existing editorial source of truth. If the Owner requests edits, revise the existing article additively in a separate reviewed PR.
+- **Files changed:** Append-only update to this memory log and an additive Command Center HTML trace panel on this feature branch.
+- **Verification:** PR #148 metadata confirms merged status; main-branch article fetched and read. No Blogger draft, live publication, Telegram delivery, GitLab mirror, deployment, secret access, or merge performed in this task.
+- **Status:** Existing article confirmed. Memory PR readback and compare pending.
