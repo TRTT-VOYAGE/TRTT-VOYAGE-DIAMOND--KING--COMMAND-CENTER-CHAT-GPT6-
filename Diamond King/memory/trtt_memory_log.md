@@ -2809,3 +2809,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - Decision: Review all discoverable open PRs in the known TRTT Voyage GitHub repositories. Merge each PR sequentially only after inspecting exact head, full diff, reviews, review threads, checks, mergeability, conflicts, repository merge settings, and security impact. Preserve standing authorization; never bypass required checks, branch protections, unresolved conflicts, or security safeguards. Repair blockers safely on feature branches and update PRs; do not force merge.
 - Verification: This entry is being appended to the existing memory feature branch. PR inventory and merge outcomes are to be verified in this trigger. GitLab, Blogger, and Telegram remain out of scope.
 - File changes: Append this entry to the memory log and mirror in trttmagic.html.
+
+## 2026-11-29 — Owner Repeats Immediate Merge Instruction
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner explicitly repeated: “না মার্জ করো” (merge them now), referring to the remaining open pull requests.
+- Decision: Refresh the open PR inventory; review each candidate's current head, full diff, reviews, review threads, CI status, mergeability, draft state, and repository safeguards. Merge only candidates proven safe, sequentially with expected head SHA. Do not bypass conflicts, required checks, branch protections, or draft status.
+- Verification: Refreshed inventory found 26 open PRs in this command-center repository; 25 are currently reported mergeable=false and PR #8 is draft=true. These are not safe to merge based on inventory metadata alone; detailed review is in progress. Prior PR #221 is already merged.
+- File changes: Append-only update to this memory log and mirror in trttmagic.html on feature/memory-open-pr-merge-attempt-20261129.
+- GitLab/Blogger/Telegram: Not in scope; not executed.
