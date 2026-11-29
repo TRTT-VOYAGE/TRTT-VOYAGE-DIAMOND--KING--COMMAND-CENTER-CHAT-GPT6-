@@ -1526,3 +1526,13 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>File changes:</strong> Appended to memory log and mirrored in this HTML file on the existing feature branch.</p>
 <p><strong>Verification:</strong> Read-back pending. No merge, live-site modification, Blogger action, GitLab sync, Telegram delivery, or deployment performed.</p>
 </section>
+
+<section data-trtt-memory="2026-11-29-batch-pr-policy">
+<h3>2026-11-29 19:42 CET — Batch PR Review and Merge Policy</h3>
+<p><strong>Project:</strong> DR-TRTT-OPS-001</p>
+<p><strong>Trigger:</strong> Owner asked to remember that accumulated work/PRs can be reviewed and merged together later.</p>
+<p><strong>Decision:</strong> Keep each work item on its own feature branch and PR; maintain an inventory of open PRs; defer merging until the Owner requests a batch review. Inspect each PR's exact head, diff, reviews, checks, mergeability, conflicts, and security impact; merge sequentially only when safe. Never bypass required, failing, or pending checks or branch protections. Re-check each PR after earlier merges because base changes may introduce conflicts.</p>
+<p><strong>Constraints:</strong> Never claim a PR is merged without GitHub confirmation. Do not assume one-click bulk merge. GitLab, Blogger, and Telegram are separate stages.</p>
+<p><strong>File changes:</strong> Appended to memory log and mirrored in this HTML file on the existing feature branch.</p>
+<p><strong>Verification:</strong> Read-back pending. No merge or external publishing performed.</p>
+</section>
