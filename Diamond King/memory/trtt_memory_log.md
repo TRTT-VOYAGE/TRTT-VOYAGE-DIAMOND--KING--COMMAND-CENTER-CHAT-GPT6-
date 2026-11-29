@@ -2456,3 +2456,91 @@ Verification: Source files were fetched from the feature branch before update. P
 - Safety: Static local browser app; no network calls, telemetry, secrets, third-party packages, repo enrollment, cross-repository writes, deployment or publishing. Contract defaults to inspect/dry_run and runtime disabled.
 - Verification: GitHub file writes returned commit SHAs. Full read-back and PR creation are pending. Browser execution, mobile QA, accessibility, schema validation and automated tests are NOT TESTED.
 - Scope: GitHub only. No merge, GitLab, Blogger, Telegram, production deployment, settings changes or secrets accessed.
+
+
+## Entry — 2026-11-29 15:17 CET — First Mission Blog News Trigger
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner wrote: “Smome in the vally. Now our king wll show the world our mission first blog news”.
+- **Decision:** Treat this as a request to prepare TRTT Voyage's first mission-led blog news item. The phrase “Smoke in the Valley” is ambiguous: it may describe a real smoke/fire incident or be the proposed headline/theme. Do not publish or state an unverified incident as fact. Ask one focused clarification before drafting factual reporting. Public content remains English; chat remains Bangladesh Bangla.
+- **Existing editorial context:** News repository is TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT. PR #150 is an unpublished AI-agent open-standards draft, not yet the mission-introduction article. PR #150 remains OPEN, unmerged, mergeable=true; refreshed workflow runs show PR Asset & Syntax Validation SUCCESS and Safe Build & Deploy workflow SUCCESS; protected validation SKIPPED. These run conclusions alone do not prove a live production deployment.
+- **Changes:** Append-only memory entry and matching HTML trace on feature/engine-readiness-audit-20261129. No news article created from the ambiguous phrase; no merge, publication, deployment, Blogger, GitLab or Telegram action.
+- **Verification:** Memory and HTML must be read back from this branch after the updates. GitHub-only scope preserved.
+
+
+## Entry — 2026-11-29 — Clarification: Lyric Reference and OS/GitHub News Focus
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner clarified “Smoke in the Valley” was a lyric reference from a singer/artist described as “Ashes Echoes Norway Singer”, not a report of smoke, fire or a real-world incident. Owner redirected focus to the already prepared TRTT Voyage news about the OS/GitHub mission.
+- **Decision:** Do not pursue the “Smoke in the Valley” phrase as a news event or headline. Resume work on the existing OS/GitHub editorial drafts. The most direct GitHub topic is PR #148, “Add unpublished AI & GitOps news draft” (GitHub Agentic Workflows GA); PR #150 is a companion open-standards article about MCP, Agent Skills and AAIF. Both PRs are OPEN, unmerged and mergeable=true at the latest metadata read. No new article is needed until these existing drafts are reviewed.
+- **Verification:** PR metadata refreshed for #148 and #150; both OPEN/unmerged. Command Center PR #193 remains OPEN/unmerged. This memory entry is append-only; matching HTML trace and read-back required.
+- **Scope:** GitHub only. No merge, production deployment, Blogger draft, live publication, GitLab backup or Telegram distribution.
+
+
+## Entry — 2026-11-29 — Owner Confirms News PR #148 Merge
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner reported “pr 148 marge done”.
+- **Verification:** GitHub PR metadata for TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT#148 confirms state=closed, merged=true, merged_at=2026-11-29T14:24:12Z. Merge commit: 3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6. Three files changed; 116 additions and 1 deletion.
+- **Decision:** Record PR #148 as merged. The article remains an unpublished editorial draft; it is excluded from public build output and has noindex/nofollow metadata. Merge is not proof of production deployment or publication. Do not create a Blogger draft or Telegram post under the current GitHub-only scope.
+- **Next:** Verify relevant workflow runs and read back merged files on main; keep PR #150 as a separate companion draft awaiting Owner review/merge.
+- **Changes:** Append this entry to the memory log and matching HTML trace on feature/engine-readiness-audit-20261129 only. No merge, deployment, settings, secrets, GitLab, Blogger or Telegram operation.
+
+
+## Entry — 2026-11-29 — Owner Confirms News PR #150 Merge
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner reported “#pr 150 done king”.
+- **Verification:** GitHub PR metadata for TRTT-VOYAGE/TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT#150 confirms state=closed, merged=true, merged_at=2026-11-29T14:27:01Z. Merge commit: 3b7263c825c8b578513f91304c5ea6b4f7435f38. Two files changed (+111/0).
+- **Decision:** Record PR #150 as merged. The MCP / Agent Skills / AAIF article remains an unpublished editorial draft under private/editorial-drafts and is excluded from the public build. Merge does not prove deployment or publication. No Blogger draft or Telegram distribution is authorized/performed under current GitHub-only scope.
+- **Related status:** PR #148 is also confirmed merged at 3dd6a83fdb6e3e555a2a32bcb86fe3772eef22e6. Both prepared OS/GitHub news drafts are now merged.
+- **Changes:** Append this entry to the memory log and matching HTML trace on feature/engine-readiness-audit-20261129. No merge, deployment, settings, secrets, GitLab, Blogger or Telegram operation.
+
+
+## Entry — 2026-11-29 — Owner Says Go: PR #193 Append-Only Integrity Audit
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner said “Go king” after confirming news PRs #148 and #150 merged.
+- **Decision:** Audit the existing Command Center PR #193 before proceeding. Compare against main showed the feature-branch memory log had only 40 lines / 4,851 characters while main had 2,459 lines / 362,013 characters, producing 2,442 deletions. This is an append-only integrity risk; PR #193 must not be merged in that state.
+- **Recovery approach:** Preserve the complete main-branch memory log, then append all existing feature-branch-only memory entries and this audit entry. This retains historical main content and the branch's newer entries. Do not discard either history.
+- **Verification target:** Re-read the restored feature-branch log and compare main...branch. Expected: zero memory-log deletions, additive HTML only. If this cannot be verified, leave PR #193 unmergeable by recommendation and report NOT VERIFIED.
+- **Scope:** GitHub-only. No merge, branch protection/settings changes, secrets, deployment, GitLab, Blogger or Telegram operation.
+
+
+## Entry — 2026-11-29 — Owner Requests PR #193 Status Recheck
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner asked “এখন চেক করুন কিং” to recheck Command Center PR #193 after the append-only memory restoration.
+- **GitHub verification:** PR #193 remains OPEN and unmerged, mergeable=true, head ff34f28982d1e6b3afd54a3fecccab6245b91e71. Compare against main reports 44 commits ahead, 0 behind. The memory log has 49 additions / 0 deletions and HTML trace has 156 additions / 0 deletions.
+- **CI finding:** CodeQL workflow run 46273079991 remains in_progress at run level, but its analyze step reports conclusion=failure; post-job cleanup steps were still running/pending when inspected. Workflow log retrieval returned 404, so the precise failure reason is NOT VERIFIED. Combined commit status returned no status entries.
+- **Decision:** Do not merge PR #193. Wait for the run to finalize and inspect the CodeQL failure reason/check details. Do not bypass checks or alter permissions.
+- **Changes:** Append this recheck record and matching HTML trace to feature/engine-readiness-audit-20261129; read back both files.
+- **Scope:** GitHub-only. No merge, settings, secrets, deployment, GitLab, Blogger or Telegram operation.
+
+
+## 2026-11-29 — PR #193 CodeQL run #170 failure diagnosis
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner supplied the completed CodeQL run #170 failure output for PR #193 and requested a check.
+- **Verified evidence:** PR #193 remains OPEN and unmerged at head 1a8c399cdda06208b9254ae3e5409de49337fc0c. Workflow run 46273429020 / job 141379218606 completed with conclusion=failure. The job successfully checked out, initialized CodeQL, and scanned 12/12 HTML files; the Analyze step failed with `Resource not accessible by integration` on REST endpoint `GET /actions/workflow-runs/{run_id}`. Post Analyze and cleanup steps succeeded.
+- **Workflow inspection:** .github/workflows/codeql.yml grants contents:read at workflow level and contents:read, security-events:write, pull-requests:read at job level, but does not grant actions:read. This permission gap is the leading cause indicated by the endpoint error; it is not evidence of a detected code vulnerability. A fix is NOT applied in this check-only turn.
+- **Decision:** Do not merge PR #193. Proposed minimal correction for a separately authorized repair: add `actions: read` to the analyze job permissions, then rerun CodeQL and verify the check reaches success. Do not broaden permissions beyond that without evidence.
+- **Changes:** Append this entry and matching HTML trace only; no workflow changes, merge, or settings changes.
+- **Verification:** Read back both modified files after writing.
+- **Scope:** GitHub-only. No secrets, deployment, GitLab, Blogger or Telegram operations.
+
+## 2026-11-29 — Authorized CodeQL permissions repair
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner explicitly authorized the minimal CodeQL permission fix after run #170 failed.
+- **Pre-change state:** PR #193 OPEN, unmerged, mergeable=true; branch head 4fa64b03651bad4dd55982a19998fe2263cb0e4f. CodeQL run #171 (46273932685) was still in progress on that prior head when checked.
+- **Failure evidence:** Run #170 scanned 12/12 HTML files, then Analyze failed because the integration could not access GET /actions/workflow-runs/{run_id}. The workflow's analyze job did not declare actions: read.
+- **Authorized change:** Add only actions: read to the existing analyze job permissions in .github/workflows/codeql.yml. Preserve existing contents:read, security-events:write, and pull-requests:read. Do not broaden other permissions.
+- **Verification plan:** Read back all three changed files; inspect the new commit and PR diff; wait for CodeQL on the updated head and inspect its final result. Do not merge.
+- **Scope:** GitHub feature branch and PR #193 only. No settings, secrets, deployment, GitLab, Blogger or Telegram operations.
+
+## 2026-11-29 — CodeQL permission repair applied and verified
+- **Result:** Added only `actions: read` to the `analyze` job permissions in `.github/workflows/codeql.yml`.
+- **Workflow commit:** `4e5cefd1b655898309004d0e58ea019c857e1a8f`.
+- **Read-back:** Workflow fetched from the feature branch; the `actions: read` line and all existing permissions were confirmed.
+- **PR diff:** Workflow change is exactly +1 line / -0 lines. PR #193 remains OPEN, unmerged, and mergeable=true; current head at verification was `4e5cefd1b655898309004d0e58ea019c857e1a8f`.
+- **CodeQL verification:** New run `46274074151` started on the updated workflow commit; it was still IN_PROGRESS at last check. Final success is NOT VERIFIED.
+- **Decision:** Keep PR #193 unmerged until CodeQL finishes successfully and the final check is inspected.
