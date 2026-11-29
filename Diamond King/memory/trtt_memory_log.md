@@ -2680,3 +2680,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Next action:** Owner can upload the two images under `assets/brand/` in the news repository (or send them in chat for preparation). Keep the existing master asset unchanged; use distinct new filenames for additional assets.
 - **Safety:** No files in the news repository changed; no image files uploaded; no Blogger draft/live post, Telegram send, deployment, secret access, or settings change.
 - **Verification:** Existing memory log and command-center HTML were fetched before append. Read-back and PR #204 comparison are pending.
+
+
+## Entry — 2026-11-29 — Owner Asks Agent to Inspect
+
+- **Timestamp:** 2026-11-29 (Europe/Rome; exact clock time not asserted)
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner said “দেখুন” after being asked to send two brand photographs for inspection.
+- **Inspection:** Searched current-conversation uploads for images/photos; no image or file result was available in this turn. Therefore no photograph could be visually inspected or selected.
+- **Decision:** Ask Owner to attach the two photographs again. Do not infer their contents or claim receipt. No image edit or repository asset upload is authorized by the absent attachment.
+- **File changes:** Append this entry only to the Command Center memory log and mirror the entry in the command-center HTML on the existing feature branch.
+- **Safety:** No news repository changes, Blogger draft/live publication, Telegram delivery, deployment, secret access, or settings change.
+- **Verification:** Pre-append files fetched from branch feature/correct-news-engine-memory-20261129; post-append readback and comparison recorded separately after writes.
