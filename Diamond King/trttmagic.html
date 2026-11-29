@@ -1210,3 +1210,16 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>PR #193 CodeQL remains configuration-blocked by <code>Resource not accessible by integration</code>. This delegation does not authorize permission changes or an unapproved rerun. Next work: safe repository/engine inventory and evidence reconciliation; no claim of engine activation.</p>
 <p>GitHub only. GitLab, Blogger and Telegram untouched.</p>
 </section>
+
+<section id="safe-engine-registry-audit-20261129">
+<h3>Safe Engine Registry Audit Snapshot — 2026-11-29</h3>
+<p>Inspected OS main: engine map, repository registry, provenance registry, connection matrix, integration architecture, validator source, Project Spawner documentation/schema, README and identity principles.</p>
+<ul>
+<li>13 engine records: 3 metadata_only, 3 candidate, 7 isolated; zero runtime_enabled=true.</li>
+<li>Repository registry declares 192 records (191 public, 1 private). The connected repository-list endpoint returned 100 records on page 1 and zero on page 2; this endpoint result cannot independently validate the 192-record snapshot. Portfolio completeness remains NOT VERIFIED pending reconciliation against a current complete listing.</li>
+<li>Provenance registry contains 17 records. The connection matrix acknowledges that provenance, licences, source, dependencies, workflows and security reviews remain incomplete for many projects.</li>
+<li>Validator source hard-codes the 192-record count and safe runtime rules; it was inspected but not executed (NOT TESTED).</li>
+</ul>
+<p><strong>Decision:</strong> No engine activation, repository enrollment, source copying, permission/secret/settings change or live operation. Next safe step is inventory reconciliation and inspection of engine contracts/workflow boundaries. Runtime, CI, security, bug and link tests remain NOT TESTED.</p>
+<p>GitHub only. GitLab, Blogger and Telegram untouched.</p>
+</section>
