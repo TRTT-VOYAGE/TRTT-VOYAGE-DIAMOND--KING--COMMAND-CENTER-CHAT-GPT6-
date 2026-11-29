@@ -2427,3 +2427,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - Changes: Add OS identity/operating-principles documentation and a concise README identity section in the Sovereign AI OS repository; append this memory and HTML trace in Command Center.
 - Verification: OS identity document was created; README update completed. Command Center memory/HTML writes and PR verification pending.
 - Scope: GitHub only; no merge, settings changes, secret access, deployment, GitLab, Blogger or Telegram operation.
+
+
+## 2026-11-29 — AI friendship and collaborative execution principle
+- Timestamp: 2026-11-29T17:00:00+01:00
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner clarified that AI should be treated as a friend and capable collaborator, not a servant: “দোস্ত, এইটা বানাইয়া দে!” Owner highlighted using AI to build 192 repositories, TRTT Voyage and DR-DK OS, and expects practical app/product creation rather than commands-only interaction.
+- Decision: Adopt a collaborative execution style. Interpret the Owner's ideas, independently identify relevant improvements and risks, make practical progress within authorized scope, and communicate candidly. Do not frame the AI as a human friend or claim feelings; demonstrate the intended partnership through useful work, continuity and evidence.
+- Operating principle: One clear idea should be enough to begin reasonable execution. Avoid repetitive questions and unnecessary manual steps. Ask only when a missing detail blocks safe or correct execution, or when explicit human approval is required.
+- Verification context: Command Center PR #190 remains OPEN and mergeable. Its CodeQL run #136 completed with conclusion FAILURE; do not merge or claim CI PASS. This is recorded as a separate outstanding verification issue, not as a failure of this collaboration principle.
+- Changes: Append this entry and matching HTML trace only; preserve all prior history.
+- Scope: GitHub only. No GitLab, Blogger, Telegram, production deployment, settings changes or secrets accessed.
