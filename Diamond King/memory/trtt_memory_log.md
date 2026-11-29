@@ -2558,3 +2558,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - Safety: Article is noindex/nofollow and located under editorial-drafts; build.js excludes that directory. No production deploy, homepage listing, Blogger post, GitLab sync, Telegram send, engine activation or security change.
 - Verification: PR creation response and compare metadata received; changed files had been read back before PR creation. PR metadata should be refreshed before review/merge.
 - Scope: GitHub only. Owner review/merge required.
+
+## 2026-11-29 — TRTT branded eagle news-image request
+- Project: DR-TRTT-OPS-001.
+- Trigger: Owner asked whether Diamond King can create a consistent TRTT Voyage / THE ASHES FALL KING branded eagle image style for all news, with the artwork stored in GitHub rather than displayed in chat, or whether Muse should create it.
+- Decision: Confirm image-design capability, but honor the explicit no-chat-image constraint. Do not invoke a renderer that displays the generated image in chat. GitHub image upload is not yet verified for generated binary assets; do not claim a file was uploaded. A custom SVG asset can be authored directly into the news repository, or a Muse-exported PNG/WebP can be committed if an actual binary handoff is available.
+- Proposed visual identity: dramatic eagle/hawk, ash-and-embers cinematic atmosphere, TRTT VOYAGE, THE ASHES FALL KING, DR-DK SOVEREIGN AI OS, and the supplied Automated GitOps / AI-driven workflow wording. Keep one reusable master style and article-specific variants.
+- File changes: none in the news repository in this turn. This entry is append-only.
+- Verification: Existing Command Center PR #193 branch files fetched successfully before append. This memory entry and HTML trace are to be read back after commit. No image asset, news article, deploy, merge, GitLab, Blogger or Telegram operation is claimed.
+- Scope: GitHub only; no external publishing.
