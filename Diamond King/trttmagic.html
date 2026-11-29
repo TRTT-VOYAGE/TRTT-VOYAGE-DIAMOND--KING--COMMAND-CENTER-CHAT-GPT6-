@@ -1360,3 +1360,9 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>Added only <code>actions: read</code> to the <code>analyze</code> job permissions in <code>.github/workflows/codeql.yml</code>. Workflow commit: <code>4e5cefd1b655898309004d0e58ea019c857e1a8f</code>. The workflow was fetched back from the feature branch; the new permission and all existing permissions were confirmed. PR #193 workflow diff is exactly +1 line / -0 lines.</p>
 <p>PR #193 remains OPEN, unmerged, and mergeable=true. New CodeQL run <code>46274074151</code> started on the updated workflow commit and was still IN_PROGRESS at last check. Final success is NOT VERIFIED. Keep PR unmerged until the check finishes successfully.</p>
 </section>
+
+<section id="repo-visibility-guidance-20261129">
+<h2>2026-11-29 — Repository Visibility Guidance</h2>
+<p>Decision: Keep the Command Center repository private. Continue the CodeQL SARIF artifact workflow. Native GitHub Code Scanning alerts on private repositories require an eligible Code Security plan. If native alerts become essential, first identify a separate code-only repository and audit secrets, personal data, workflows, and configuration before the Owner considers a visibility change.</p>
+<p>Append-only project memory trace. No repository visibility or security settings changed. GitHub only; GitLab, Blogger, Telegram, deployment, and merge were not performed.</p>
+</section>
