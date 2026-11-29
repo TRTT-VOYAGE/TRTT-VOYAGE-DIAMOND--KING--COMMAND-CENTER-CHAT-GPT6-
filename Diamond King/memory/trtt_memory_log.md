@@ -2556,3 +2556,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Next action required:** Owner must confirm whether Code Scanning can be enabled for this private repository under its current GitHub plan, and explicitly authorize the repository security-setting change if eligible. After that, rerun CodeQL and verify the completed check.
 - **Verification:** Run/job logs inspected; exact failure captured. Memory and command-center entries appended on a new feature branch; read-back verification pending.
 - **Scope:** GitHub only. GitLab, Blogger, Telegram, production deployment and secrets untouched.
+
+
+## 2026-11-29 — Private-repository CodeQL workflow adaptation
+- **Project code:** DR-TRTT-OPS-001.
+- **Trigger summary:** Owner authorized proceeding with the project and said the repository could be opened if necessary.
+- **Repository state:** Command Center repository visibility verified PRIVATE. GitHub documentation confirms code scanning uploads/alerts are free for public repositories, while private repositories require GitHub Code Security on an eligible Team/Enterprise plan. Do not change visibility without explicit Owner action.
+- **Engineering decision:** Preserve the repository as private and adapt the CodeQL workflow to run analysis without attempting GitHub Code Scanning upload. Configure analyze output to a local SARIF directory, set upload: never, and archive SARIF as a 14-day GitHub Actions artifact. Remove unused security-events: write permission; retain actions: read, contents: read, and pull-requests: read. This preserves static analysis evidence but does NOT create GitHub Security-tab alerts.
+- **Verification plan:** PR workflow must complete successfully; verify Analyze conclusion and artifact upload. A successful artifact-only run is not equivalent to native GitHub Code Scanning enablement.
+- **Changes:** Workflow and this memory entry plus command-center trace appended to existing PR #194 feature branch. No visibility, billing, secrets, or security settings changed.
+- **Status:** Implementation committed to PR branch; workflow execution pending.
+- **Scope:** GitHub only. GitLab, Blogger, Telegram and production deployment untouched.
