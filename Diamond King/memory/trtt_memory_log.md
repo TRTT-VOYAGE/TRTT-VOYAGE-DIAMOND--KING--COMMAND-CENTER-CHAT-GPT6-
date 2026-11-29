@@ -2146,3 +2146,112 @@ Policy: append-only; preserve all earlier entries.
 - **Post-merge verification:** All six changed files fetched from Sovereign OS `main` and matched the reviewed branch blob SHAs. Files: workflow, verification workflow docs, empty evidence example, JSON schema, Python validator and unit tests.
 - **Memory status:** This outcome addendum is appended to the same feature branch; PR and final read-back pending.
 - **No external side effects:** GitLab mirror, live partner-account checks, Blogger draft creation, Blogger live publishing, payments, analytics collection and Telegram delivery remain NOT TESTED/not performed.
+
+
+## 2026-11-29 — STAGE 5 BLOGGER DRAFT-FIRST DISTRIBUTION
+
+- **Timestamp:** 2026-11-29, Europe/Rome (UTC+01:00)
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner approved continuation with “Ok করো” after the Stage 5 partner-offer verification intake.
+- **GitHub-first inspection:** Inspected TRTT Blog `AGENTS.md`, open PRs, Blogger DRAFT-only workflow, Blogger HTML draft creator/validator, package validation workflow, tests, current draft, affiliate disclosure, Travelpayout register and Amazon Picks catalogue. No open PR existed at inspection.
+- **Source research:** Rechecked official Barumini Foundation tickets/opening-hours page and official Su Nuraxi page on 29 November 2026. The operator currently says guided tours are required; tours depart every 30 minutes and last approximately one hour; bad weather may restrict access; comfortable clothing and non-slip shoes are recommended; a combined ticket covers Su Nuraxi, Casa Zapata and Giovanni Lilliu Centre. No price or availability claim is included.
+- **Image rights:** Reused the same Su Nuraxi Wikimedia Commons image already present in the repository’s earlier guide, retaining attribution to Domimf and CC BY-SA 3.0 statement.
+- **TRTT Blog PR #9:** https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/9 — branch `feature/stage5-blogger-draft-distribution-20261129`; latest head `b0504706432cb2caeed9a875235ac9da676b4c98`; open, unmerged, mergeable true at last fetch.
+- **Files in PR:** New `blog/drafts/2026-11-29-sunuraxi-booking-planning-guide.html`; new `docs/STAGE-5-BLOGGER-DRAFT-FIRST-DISTRIBUTION.md`; append-only `docs/BUILD-LOG.md`; update `.github/workflows/validate.yml` to validate all HTML drafts offline; update `tests/test_blog_package.py` with a subprocess validation test for each HTML draft.
+- **Blogger draft behavior:** Existing workflow runs on push to main for changed `blog/drafts/*.html`; it checks presence of `BLOGGER_BLOG_ID`, `BLOGGER_CLIENT_ID`, `BLOGGER_CLIENT_SECRET`, `BLOGGER_REFRESH_TOKEN` without printing values. Missing secrets skip creation. If configured, it inserts only with `isDraft=True` and verifies Post ID, title, content and DRAFT status. No Blogger API call occurred in this turn.
+- **CI status:** GitHub Actions validation run `46229887426`, job `141243118778`, was QUEUED at last inspection. CI result pending; do not report PASS until completed successfully.
+- **Safety:** New article has no affiliate links, prices, commissions, transport fares or live availability claims. Existing affiliate data files unchanged. No live Blogger publish/theme import/page mutation, payment, analytics collection, Telegram send, GitLab write, secret access or production deployment.
+- **Next:** Verify CI and read back all five changed files. Owner review/merge of PR #9 is required before Blogger workflow can run. After merge, require a verified Blogger Post ID and DRAFT read-back before claiming a Blogger draft exists.
+- **Memory change:** This entry and matching HTML trace are appended on this feature branch; memory PR and post-merge read-back pending.
+
+
+## Verification addendum — Stage 5 Blogger draft package — 2026-11-29
+
+- **TRTT Blog PR #9:** https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/9 remains OPEN/unmerged. Latest feature head after the build-log verification addendum: `75b11d907496b6054c5e1447918a9f4f740ce89f`; mergeability was temporarily false while GitHub recalculated.
+- **Earlier exact-head CI evidence:** GitHub Actions run `46229887426`, job `141243118778`, completed SUCCESS on prior PR head `b0504706432cb2caeed9a875235ac9da676b4c98`. Source package validator, every HTML draft offline validator and full unit test suite all passed.
+- **Read-back:** Five changed files were read from the PR branch after writes; all had valid content and recorded blob SHAs. A build-log addendum was then appended to capture the successful CI result; final head CI after that additive log update is pending recheck.
+- **No Blogger action:** PR is not merged, so no main-branch Blogger draft workflow ran. No Blogger Post ID was created or verified. Blogger draft remains NOT TESTED.
+- **Next:** Recheck the latest head CI and mergeability. Keep PR open for Owner review/merge. After Owner merge, verify the Blogger workflow and require a returned Post ID plus DRAFT status.
+
+
+### Final PR CI verification — 2026-11-29
+
+- **Latest TRTT Blog PR #9 head:** `75b11d907496b6054c5e1447918a9f4f740ce89f`.
+- **GitHub Actions run:** `46229930903`, job `141243239904`, completed SUCCESS on the exact latest head.
+- **Verified steps:** source package validator PASS; every Blogger HTML draft offline validator PASS; full unit test suite PASS.
+- **PR status:** OPEN, unmerged, mergeable true at final fetch. No agent merge performed.
+- **Blogger:** No main-branch push occurred; no Blogger draft workflow ran and no Blogger Post ID was returned. Blogger DRAFT status remains NOT TESTED.
+
+
+### GitLab mirror verification — Stage 5 Blogger draft package — 2026-11-29
+
+- **GitLab project:** Private `trttnews24bd-group/Cocvghuj-trtt-news-bot`, project ID `88270725`.
+- **GitLab MR !34:** https://gitlab.com/trttnews24bd-group/Cocvghuj-trtt-news-bot/-/merge_requests/34 is OPEN/unmerged. Source branch `feature/stage5-blogger-draft-distribution-20261129`; target `feature/trtt-blog-github-gitlab-bridge-20261128`.
+- **GitLab mirror commit:** `1f9c2b4e8202dbce4a257709f5ce13a5f0a112a8`.
+- **Parity:** GitLab blob IDs exactly match all five GitHub source blobs for the validation workflow, article, BUILD-LOG at mirror commit, runbook and tests. GitLab main untouched; existing MR !33 untouched.
+- **GitLab CI:** Pipeline `3128158657`, job `18460635455`, failed before runner start with `ci_quota_exceeded`; no test actually ran. GitLab CI NOT PASS.
+- **GitHub follow-up:** Appended this mirror evidence to TRTT Blog `docs/BUILD-LOG.md` on PR #9. New latest head `6cdc441dda67a3aef70814d30862642a540e2269`; the follow-up GitHub Actions run had not appeared at the time of this memory append. Previous exact-head CI run `46229930903` passed all steps.
+- **Next:** Recheck GitHub PR #9 CI on latest head. Keep PR #9 and GitLab MR !34 open for Owner review/merge. Blogger API/DRAFT status remains NOT TESTED until the GitHub PR is merged and workflow returns a verified Post ID and DRAFT status.
+
+
+### Final GitLab mirror and GitHub CI verification — 2026-11-29
+
+- **GitHub TRTT Blog PR #9:** latest head `6cdc441dda67a3aef70814d30862642a540e2269`; GitHub Actions run `46230038785` completed SUCCESS on this exact head. Package validator, every Blogger HTML draft validator and full unit test suite passed. PR remains open/unmerged, mergeable true.
+- **GitLab MR !34:** latest source commit `35bd5a046b9d1401f081d3f4e6bfa295fcd9cfd7`; five mirrored files were rechecked after syncing the GitHub BUILD-LOG addendum. All five GitLab blob IDs exactly match the latest GitHub feature-branch source blob IDs.
+- **GitLab CI:** latest pipeline `3128159656` failed before runner start with `ci_quota_exceeded`; no tests ran. Earlier pipeline `3128158657` also failed for the same quota reason. GitLab CI NOT PASS.
+- **GitLab safety:** MR !34 remains open/unmerged; target is the non-default mirror bridge branch. GitLab `main` unchanged; existing MR !33 untouched.
+- **Blogger:** No Owner merge of GitHub PR #9 has occurred. No main push, Blogger API workflow, Post ID or DRAFT read-back exists. Blogger draft status NOT TESTED.
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-blogger-merge-workflow-result-20261129
+Owner trigger: Next. GitHub TRTT Blog PR #9 verified MERGED at 92e416fc14781aa26f7c7e91d3b613dbefbff688. Main-push Blogger workflow run 46230700146 completed SUCCESS, but secret-presence check found all four required Blogger secrets absent (BLOGGER_BLOG_ID, BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN); draft creation steps safely SKIPPED and workflow log confirms no post created. No Blogger Post ID; Blogger draft NOT VERIFIED. Package validation workflow run 46230700166 SUCCESS. Memory PR #175 remains open/mergeable; this append records the merge and safe skip. No secret values accessed or exposed, no Blogger API, live publish, Telegram, payments, production deployment or GitLab writes.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-system-diagnostic-correction-20261129
+Owner challenged the previous claim that Blogger secrets were absent from GitHub. Correction: workflow run 46230700146 log proves only that the four environment variables were blank/unavailable to that specific workflow execution and draft steps were skipped. It does NOT prove the secrets are absent from repository/org/environment settings. Previous assistant incorrectly generalized this as missing GitHub secrets and told Owner to add them again. Correct diagnostic policy: distinguish secret existence, scope/access policy, environment binding, workflow context and runtime availability; report only the narrow fact supported by logs. Do not ask Owner to re-add existing secrets. Before changing workflow, inspect repository/org/environment secret scope and workflow environment configuration using metadata only; never read or expose secret values. No workflow or secret settings changed. User requests fixing assistant/system verification discipline before continuing Blogger work.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-master-prompt-refresh-20261129
+Timestamp: 2026-11-29 (local clock time not available from GitHub connector)
+Project: DR-TRTT-OPS-001
+Trigger summary: Owner re-issued the TRTT AI Agent Master Operating Prompt (Diamond Version), reaffirming GitHub-first execution, append-only per-prompt memory, feature branches and PRs, Owner-only PR merges, GitLab mirroring after PR creation, free-only tools, strict secret handling, draft-first Blogger, approval-gated Telegram, and mandatory status reporting.
+Decisions: Treat this prompt as the active operating instruction for this project. In particular, never merge PRs; Owner alone reviews and merges. Never infer that a secret is absent from GitHub based only on blank workflow environment variables. Keep secret values inaccessible and undisclosed. One trigger = one stage. No new build, Blogger action, publish, Telegram send, deployment, or settings change was authorized by this prompt.
+File changes: Appended this structured entry to Diamond King/memory/trtt_memory_log.md and a matching marker to Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129. No prior history modified.
+Verification: Source repository search found canonical repository TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6; legacy URL/owner spelling Cocvghuj was not returned as the active repository identity. Both append-only files were read before modification. PR #175 remains open, unmerged, mergeable; latest recorded head before this append was ab4ed48a802cacb130f1921556c73bdd82188d77. Post-write read-back pending.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-master-prompt-confirmation-20261129-02
+Timestamp: 2026-11-29 (time not supplied by repository connector)
+Project: DR-TRTT-OPS-001
+Trigger summary: Owner re-sent the complete TRTT AI Agent Master Operating Prompt, this time explicitly naming TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6 as the command-memory repository while retaining the legacy Cocvghuj URL in the memory rule.
+Decisions: Confirm the canonical repository as TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6, already verified by GitHub repository search and redirect metadata. Continue GitHub-first, feature-branch/PR-only work; Owner alone merges PRs. Keep every-prompt append-only memory, GitLab mirroring after PR creation, free-only services, strict secret confidentiality, Blogger draft-first, and approval-gated live publishing/Telegram. No separate build, Blogger draft creation, publication, Telegram delivery, deployment, DNS, security, or secret-setting action was requested by this repeated operating prompt.
+File changes: Appended this entry to Diamond King/memory/trtt_memory_log.md and a matching trace marker to Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129. Existing history preserved.
+Verification: Both target files fetched from the feature branch before writing. PR #175 was OPEN, unmerged, and mergeable at head a939582c1519d223d29a9dc1210d63863d2a612a before this append. Post-write read-back required.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-github-only-command-scope-20261129
+Timestamp: 2026-11-29 (time not supplied by repository connector)
+Project: DR-TRTT-OPS-001
+Trigger summary: Owner narrowed the agent's operational scope to GitHub only and asked the agent to follow commands given in chat while updating GitHub and project memory.
+Decisions: From this instruction onward, perform project work only on GitHub. Do not perform GitLab, Blogger/blog publishing, or Telegram operations. Follow applicable Owner commands in chat within platform capabilities, safety requirements, and approval gates. Keep repository changes append-only where memory/history is concerned; work on feature/* branches, create PRs, and never merge PRs because Owner alone merges. For every new project prompt, append a structured memory record and matching trace marker to the canonical GitHub command-memory repository. Be transparent when a request cannot be executed or verified; never claim an action succeeded without evidence.
+File changes: Appended this scope decision to Diamond King/memory/trtt_memory_log.md and mirrored the trace marker in Diamond King/trttmagic.html on feature/memory-stage5-blogger-distribution-20261129.
+Verification: Source files were fetched from the feature branch before update. Post-write read-back required. No GitLab, Blogger, blog, or Telegram tool was used.
+-->
+
+
+## 2026-11-29 — OWNER AUTHORIZES AGENT-LED GITHUB PR MERGES
+
+- **Timestamp:** 2026-11-29 07:26 Europe/Rome (UTC+01:00)
+- **Project:** DR-TRTT-OPS-001
+- **Trigger:** Owner explicitly changed the merge policy: “এখন থেকে সব কিছু তুমিই মার্জ করবা” and directed the agent to start with PR #175.
+- **Scope:** GitHub only. Do not perform GitLab, Blogger/blog, or Telegram operations under the current scope instruction.
+- **Decision:** This explicit newer instruction supersedes prior Owner-only merge rules. The agent is authorized to merge GitHub PRs after inspecting the exact PR head, changed files, review feedback, mergeability, required checks and security implications. Never bypass failing/pending required checks or branch protections; if merge is unsafe or blocked, report the exact blocker. Do not merge unrelated PRs without an applicable command/trigger.
+- **PR #175 initial inspection:** Canonical repository `TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6`; PR #175 title “Record Stage 5 Blogger draft distribution work”; base `main`; head branch `feature/memory-stage5-blogger-distribution-20261129`; head SHA `86893b872a55956274d070a3ed0feb224a4a53ff`; OPEN, not merged, mergeable true, not draft. Two changed files: `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html`. No submitted reviews or inline review threads were returned.
+- **CI/security evidence:** CodeQL workflow run `46232966423` completed SUCCESS on the inspected head. Combined commit status endpoint returned no status entries; no other PR-triggered workflow runs were returned. No claim is made that repository branch protection has no additional requirements.
+- **Historical accuracy correction required before merge:** An earlier appended trace incorrectly said the Blogger secret-presence check proved the four secrets were absent. This is superseded by the later correction already in the same PR: workflow evidence proves only that variables were unavailable/blank in that particular execution; it does not prove stored-secret absence. Append a clear correction and merge-policy update without deleting or rewriting history.
+- **Files:** Append this entry and a matching marker to the two memory files on this feature branch; preserve all earlier content.
+- **Verification:** Pre-write file reads completed. Post-write read-back, latest-head CI check and merge result verification are required. No GitLab, Blogger, blog, or Telegram operations performed.

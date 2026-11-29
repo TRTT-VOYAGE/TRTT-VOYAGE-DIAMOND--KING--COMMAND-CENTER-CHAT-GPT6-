@@ -1011,3 +1011,53 @@ Stage 5 commerce foundation PR #19 merged to DR-DK-SOVEREIGN-AI-OS main at 8574c
 <!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-partner-offer-intake-result-20261128
 Sovereign OS PR #20 MERGED at c259ce42b1bf6e59397615af72455be7c973e027. Commerce Distribution CI 46195923420 SUCCESS; all six workflow runs on exact head SUCCESS after Core-03 metadata job retry attempt 2. All six changed files read back from main with expected blob SHAs. Offline evidence intake now requires provider-official or affiliate-dashboard evidence, reviewer and timezone-aware timestamp <=30 days; owner-supplied links stay pending. No source affiliate files changed; no external partner check, GitLab mirror, Blogger draft/live publish, payment, analytics collection or Telegram delivery performed.
 -->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-blogger-draft-distribution-20261129
+Owner approved continuation. TRTT Blog PR #9 open/unmerged: feature/stage5-blogger-draft-distribution-20261129, latest head b0504706432cb2caeed9a875235ac9da676b4c98. Added source-checked English Su Nuraxi/Barumini Blogger HTML draft, draft-first runbook, offline draft validation in PR CI and tests, and append-only build log. Barumini Foundation pages checked 2026-11-29. No affiliate links, prices or availability claims; existing Wikimedia image attribution/license retained. Blogger workflow after owner merge checks secret presence without revealing values; if configured, creates isDraft=true and reads back ID/title/content/DRAFT status. CI run 46229887426 queued at last inspection. No Blogger API, live publish, payment, analytics, Telegram, GitLab write, secrets or production deployment.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-blogger-draft-ci-pass-20261129
+TRTT Blog PR #9 remains open/unmerged. CI run 46229887426, job 141243118778, SUCCESS on earlier head b0504706432cb2caeed9a875235ac9da676b4c98: source package validation, every Blogger HTML draft offline validation, full tests all PASS. Five changed files read back with blob SHAs recorded in BUILD-LOG. A subsequent append-only BUILD-LOG verification addendum moved the PR head to 75b11d907496b6054c5e1447918a9f4f740ce89f; final-head CI recheck pending. No Blogger API call or post creation because PR remains unmerged; no Post ID. No live publish, payment, analytics, Telegram, GitLab write, secrets or production deploy.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-blogger-draft-final-ci-20261129
+Latest TRTT Blog PR #9 head 75b11d907496b6054c5e1447918a9f4f740ce89f. GitHub Actions run 46229930903 / job 141243239904 SUCCESS on exact head: package validator, all Blogger HTML draft offline validation, full tests. PR remains open, unmerged, mergeable true; Owner merge required. No Blogger main push/API run and no Blogger Post ID; DRAFT status NOT TESTED.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-blogger-gitlab-mirror-20261129
+GitLab private project trttnews24bd-group/Cocvghuj-trtt-news-bot project 88270725; MR !34 open/unmerged. Mirror branch feature/stage5-blogger-draft-distribution-20261129, commit 1f9c2b4e8202dbce4a257709f5ce13a5f0a112a8, target feature/trtt-blog-github-gitlab-bridge-20261128. Five GitLab blob IDs exactly match GitHub source files. Pipeline 3128158657/job 18460635455 failed before runner start with ci_quota_exceeded; no tests ran. GitLab main and existing MR !33 untouched. GitHub TRTT Blog PR #9 build log appended with mirror details; latest head 6cdc441dda67a3aef70814d30862642a540e2269; latest CI pending at memory append. No Blogger API or post creation.
+-->
+
+
+<!-- TRTT MEMORY TRACE: trtt-dr-trtt-ops-001-stage5-blogger-gitlab-final-verification-20261129
+GitHub TRTT Blog PR #9 latest head 6cdc441dda67a3aef70814d30862642a540e2269; Actions run 46230038785 SUCCESS: package validator, all Blogger draft offline validation, full tests PASS. GitLab MR !34 latest commit 35bd5a046b9d1401f081d3f4e6bfa295fcd9cfd7; five GitLab blob IDs exactly match current GitHub feature branch. Latest GitLab pipeline 3128159656 failed before runner start with ci_quota_exceeded; no tests ran. MR !34 open/unmerged; GitLab main unchanged and Stage 3 MR !33 untouched. No Owner merge of GitHub PR #9; no Blogger API run, Post ID or DRAFT verification.
+-->
+
+
+<!-- trtt-dr-trtt-ops-001-stage5-blogger-merge-workflow-result-20261129: PR #9 merged at 92e416fc14781aa26f7c7e91d3b613dbefbff688; Blogger workflow 46230700146 SUCCESS but safely skipped draft creation because all four required Blogger secrets were absent; no Post ID. Validation run 46230700166 SUCCESS. -->
+
+
+<!-- trtt-dr-trtt-ops-001-system-diagnostic-correction-20261129: Prior conclusion 'secrets absent from GitHub' was unsupported. Evidence only showed secret env vars unavailable to workflow run 46230700146. Future diagnosis must distinguish stored secret scope from workflow runtime access; never ask to re-add without evidence. No settings changed. -->
+
+
+<!-- trtt-dr-trtt-ops-001-master-prompt-refresh-20261129: Active operating rules reaffirmed. GitHub-first; append-only memory; feature branch + PR; Owner alone merges; GitLab mirror after PR creation; free-only; never expose or infer secret presence; draft-first Blogger; Owner approval for live publish/deploy/Telegram. No operational build or publishing action authorized by this prompt. -->
+
+
+<!-- trtt-dr-trtt-ops-001-master-prompt-confirmation-20261129-02: Canonical command-memory repository confirmed as TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6. Owner-only PR merge; feature branch + PR; append-only memory; GitLab mirror after PR creation; free-only; secret values remain private; Blogger draft-first; live publishing and Telegram require approval. No additional build or publishing action authorized. -->
+
+
+<!-- trtt-dr-trtt-ops-001-github-only-command-scope-20261129: GitHub-only operating scope. Do not perform GitLab, Blogger/blog publishing, or Telegram operations. Follow Owner chat commands within capability, safety, and approval gates. Append project memory on GitHub; use feature branches and PRs; Owner alone merges. -->
+
+
+<!-- trtt-dr-trtt-ops-001-agent-led-github-pr-merge-authorization-20261129
+Timestamp: 2026-11-29 07:26 Europe/Rome (UTC+01:00). Project: DR-TRTT-OPS-001.
+Owner explicitly authorizes Diamond King to merge GitHub PRs going forward, starting with PR #175. This supersedes earlier Owner-only merge instructions. Scope remains GitHub only; no GitLab, Blogger/blog, or Telegram operations.
+Merge policy: inspect exact head, diff, review feedback, mergeability, required checks and security impact before each merge. Never bypass failing/pending required checks or branch protections; report blockers instead. This is not blanket authorization to merge unrelated PRs without an applicable command.
+PR #175 initial state: OPEN, unmerged, mergeable true, base main, head feature/memory-stage5-blogger-distribution-20261129 at 86893b872a55956274d070a3ed0feb224a4a53ff; two memory files changed; no submitted reviews or inline review threads returned. CodeQL run 46232966423 SUCCESS. Combined status endpoint returned no status entries; no other PR-triggered workflow runs returned.
+Correction: an earlier memory line incorrectly stated Blogger secrets were absent. The evidence only showed variables unavailable in one workflow run; it does not prove stored-secret absence. Preserve historical entry and explicitly supersede its unsupported conclusion.
+Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond King/trttmagic.html on the PR feature branch. Post-write read-back and merge verification required. No non-GitHub systems touched.
+-->
