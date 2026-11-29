@@ -1466,3 +1466,12 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>The GitHub connector in this session did not expose a general Actions run-list or workflow-dispatch action. The available commit status showed Vercel success only; no Blogger workflow result or Blogger Post ID was returned. Therefore Blogger Draft creation remains NOT VERIFIED. No paid browser automation, wallet top-up, paid fallback, live publish, GitLab sync or Telegram delivery was performed.</p>
 <p>This record is mirrored additively on a feature branch; prior memory history is preserved.</p>
 </section>
+
+
+<section id="blogger-send-existing-draft-conflict-20261129">
+<h2>Blogger Send Attempt and Safe Stop</h2>
+<p><strong>Timestamp:</strong> 2026-11-29 (Europe/Rome; exact clock time not asserted). <strong>Project:</strong> DR-TRTT-OPS-001.</p>
+<p>Owner requested “Send blog”. GitHub Actions run <code>46290477141</code>, job <code>141432708282</code>, completed with failure. The job log reports: “A matching Blogger DRAFT has different content; refusing to overwrite it.” This confirms a same-title Blogger draft exists, but no verified Post ID or existing content was returned.</p>
+<p>The existing draft was preserved. A new source file with a distinct title, official embedded image, TRTT branding and labels was created on <code>feature/blogger-draft-unique-title-20261129</code>; PR #158 was opened. PR #158 is mergeable but has a pending Netlify deploy-preview status. Branch-protection read was denied to the connected integration (403), so no merge or check bypass was attempted.</p>
+<p>No new Blogger draft/Post ID is verified. No live publish, GitLab sync or Telegram delivery occurred. This memory entry is appended additively; prior history is preserved.</p>
+</section>
