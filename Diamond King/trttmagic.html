@@ -1132,3 +1132,14 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>The connected GitHub toolset did not expose a repository-settings mutation action. Visibility, forking, collaborator access, branch protection and secret-scanning settings were NOT changed. No security configuration is claimed as enabled.</p>
 <p>Added <a href="https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6/blob/feature/command-center-security-baseline-20261129/docs/COMMAND-CENTER-SECURITY-BASELINE.md">Command Center Security Baseline</a> on feature branch <code>feature/command-center-security-baseline-20261129</code>. It records the verified baseline, target controls and Owner-side settings checklist. No secrets or credentials were accessed or recorded.</p>
 </section>
+
+
+<section id="trtt-github-state-recheck-after-owner-updates-20261129">
+<h3>GitHub State Recheck After Owner Updates — 2026-11-29</h3>
+<p>The Command Center repository was renamed to <code>TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-</code> and is confirmed private. PR #186 merged at 2026-11-29T10:03:02Z; merge commit <code>af7c8735a04f8a94b670a1fbd18f5ffca2d3f669</code> is the current <code>main</code> head.</p>
+<p>Security is not complete: Command Center raw metadata reports <code>allow_forking=true</code> and <code>main.protected=false</code>. Secret scanning/push protection are NOT VERIFIED. Private Vault and DR-DK SOVEREIGN AI OS are also private, but each reports forking enabled and main unprotected. No repository settings were changed.</p>
+<p>Command Center PRs #184, #181, #180, #179 and #166 remain open and diverged from current main; CodeQL succeeded for their recorded heads, but mergeability is false. No rebase or merge was performed.</p>
+<p>DR-DK SOVEREIGN AI OS PRs #16–#20 are merged. The current repository includes a local Product Factory, commerce catalogue, partner-offer intake and engine contracts. Runtime AI, payments, publishing, Telegram delivery and production deployment remain unimplemented or untested per repository documentation.</p>
+<p>The public blog theme/update repository has PR #10 (Diamond Horizon theme candidate) and #11 (manual GitLab backup policy) merged; both PR validation runs succeeded. GitLab workflow is manual-only. No GitLab backup, Blogger import/live update or Android runtime test occurred in this recheck.</p>
+<p>Scope: GitHub inspection only. No settings changes, secret access, merges, rebases, GitLab, Blogger, Telegram, production or DNS operations.</p>
+</section>
