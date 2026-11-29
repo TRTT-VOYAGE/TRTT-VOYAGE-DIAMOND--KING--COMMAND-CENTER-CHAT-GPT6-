@@ -1635,3 +1635,12 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>Verification:</strong> PR #127 merged at 2026-11-29T19:14:47Z; merge commit 828783b762186e337ff1cdd8539808aba3e83ab9. PR #128 rechecked as mergeable=false.</p>
 <p><strong>GitLab/Blogger/Telegram:</strong> Not executed.</p>
 </section>
+
+<section data-trtt-memory="2026-11-29-continuation-pr229-safety-recheck">
+<h3>2026-11-29 — Continuation: PR #229 Merge and Safety Recheck</h3>
+<p><strong>Project:</strong> DR-TRTT-OPS-001</p>
+<p><strong>Trigger:</strong> Owner sent continuation signal (👉).</p>
+<p><strong>Decision:</strong> PR #229 contained only append-only memory updates and was merged after review. Command-center PR #128 changes checkout v4 to v7 only in CodeQL and workflow_dispatch dispatcher workflows; neither uses pull_request_target or workflow_run. GitHub nevertheless reports mergeable=false after base updates, so it remains held without force. News PR #91's Netlify preview remains pending, so it is not merged.</p>
+<p><strong>Verification:</strong> PR #229 merged at 2026-11-29T19:26:25Z; merge commit 2ed2a4fbbb460a13dd74c386680763e4081c9302. Both memory files read back from main. PR #128 mergeable=false; PR #91 deploy-preview=pending.</p>
+<p><strong>GitLab/Blogger/Telegram/production deployment:</strong> Not executed.</p>
+</section>
