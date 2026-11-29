@@ -2485,3 +2485,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - Changes: Append this diagnosis to the existing PR #193 feature branch memory log and HTML trace. No history removed.
 - Verification: PR metadata, diff, commit workflow runs, job steps and decoded job log were inspected. Both memory files are to be read back after this append.
 - Scope: GitHub only. No secrets, settings changes, GitLab, Blogger, Telegram or production operations.
+
+
+## 2026-11-29 — King’s Eye: strategic vision principle
+- Timestamp: 2026-11-29 (time not recorded)
+- Project: DR-TRTT-OPS-001
+- Trigger: Owner stated, “এইটারে কয় - King এর চোখ! King যেদিকে তাকায়, ঐদিকেই রাজ্য দেখে!”
+- Interpretation: Treat this as the project’s vision-and-opportunity principle: when the Founder points toward a direction, inspect the surrounding system, identify connected opportunities and dependencies, and propose or execute safe, evidence-backed work within the approved scope.
+- Decision: Expand the analysis beyond the literal suggestion, but never confuse vision with verified reality. Repository discovery is not authorization; no unreviewed enrollment, permission changes, destructive actions, production deployment, or live publishing.
+- Changes: Append this entry to the existing memory log and add a matching trace section to trttmagic.html on the current feature branch. No prior history is replaced.
+- Verification: Memory and HTML files must be read back after the append. No runtime or engine readiness check was performed by this prompt.
+- Scope: GitHub only. GitLab, Blogger and Telegram remain untouched.
