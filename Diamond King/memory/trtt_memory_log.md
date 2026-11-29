@@ -2438,3 +2438,9 @@ Verification: Source files were fetched from the feature branch before update. P
 - Verification context: Command Center PR #190 remains OPEN and mergeable. Its CodeQL run #136 completed with conclusion FAILURE; do not merge or claim CI PASS. This is recorded as a separate outstanding verification issue, not as a failure of this collaboration principle.
 - Changes: Append this entry and matching HTML trace only; preserve all prior history.
 - Scope: GitHub only. No GitLab, Blogger, Telegram, production deployment, settings changes or secrets accessed.
+
+
+## 2026-11-29 — CodeQL failure diagnosis for PR #190
+- Follow-up verification: Workflow run 46257220505 job 141328488851 completed with configuration error. The Analyze step ran and CodeQL scanned 12/12 HTML files; post-processing then failed with “Resource not accessible by integration” while requesting workflow-run metadata. The log states CodeQL job status was configuration error.
+- Interpretation: This run does not establish a source-code vulnerability finding, nor does it establish a clean security scan. Treat CodeQL as FAIL / configuration-blocked until repository Actions permissions/integration access is reviewed by an authorized maintainer and a fresh run succeeds. Do not change permissions automatically.
+- Evidence: GitHub Actions job log for run 46257220505, job 141328488851.
