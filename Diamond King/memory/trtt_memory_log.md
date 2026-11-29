@@ -2749,3 +2749,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Retried the free direct page fetch; it returned DisabledError. No paid browser automation was used. The URL itself does not establish Blogger workflow success or draft status. Requested a current screenshot or Actions run URL/log for visual or workflow verification.
 - **File changes:** Append this entry to the existing memory log and mirror it in trttmagic.html on the existing feature branch.
 - **Verification:** Fresh live page content: NOT VERIFIED. Blogger workflow run, Post ID and DRAFT status: NOT VERIFIED. No live edit, publish, Telegram send, GitLab mirror, secret access, or production change.
+
+
+## 2026-11-29 — Repeated Public Article Link
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner resent the same public article URL: https://www.trttvoyage.com/2026/11/github-agentic-workflows-practical.html.
+- **Decision:** This is the same URL already checked in the immediately preceding turn; no new live-page evidence or Blogger Actions run evidence was supplied. Do not treat the URL alone as proof of Blogger draft status. Ask for a screenshot or Actions run URL/log to verify current page content or workflow result.
+- **File changes:** Append this trigger to the memory log and mirror it in trttmagic.html on the existing feature branch.
+- **Verification:** Existing fresh fetch restriction remains; current page content NOT VERIFIED. Blogger workflow, Post ID and DRAFT status NOT VERIFIED. No paid automation, live edit/publish, Telegram send, GitLab mirror, secret access, or production change.
