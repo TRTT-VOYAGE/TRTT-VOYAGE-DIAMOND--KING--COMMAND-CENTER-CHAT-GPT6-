@@ -2163,3 +2163,12 @@ Policy: append-only; preserve all earlier entries.
 - **Safety:** New article has no affiliate links, prices, commissions, transport fares or live availability claims. Existing affiliate data files unchanged. No live Blogger publish/theme import/page mutation, payment, analytics collection, Telegram send, GitLab write, secret access or production deployment.
 - **Next:** Verify CI and read back all five changed files. Owner review/merge of PR #9 is required before Blogger workflow can run. After merge, require a verified Blogger Post ID and DRAFT read-back before claiming a Blogger draft exists.
 - **Memory change:** This entry and matching HTML trace are appended on this feature branch; memory PR and post-merge read-back pending.
+
+
+## Verification addendum — Stage 5 Blogger draft package — 2026-11-29
+
+- **TRTT Blog PR #9:** https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG/pull/9 remains OPEN/unmerged. Latest feature head after the build-log verification addendum: `75b11d907496b6054c5e1447918a9f4f740ce89f`; mergeability was temporarily false while GitHub recalculated.
+- **Earlier exact-head CI evidence:** GitHub Actions run `46229887426`, job `141243118778`, completed SUCCESS on prior PR head `b0504706432cb2caeed9a875235ac9da676b4c98`. Source package validator, every HTML draft offline validator and full unit test suite all passed.
+- **Read-back:** Five changed files were read from the PR branch after writes; all had valid content and recorded blob SHAs. A build-log addendum was then appended to capture the successful CI result; final head CI after that additive log update is pending recheck.
+- **No Blogger action:** PR is not merged, so no main-branch Blogger draft workflow ran. No Blogger Post ID was created or verified. Blogger draft remains NOT TESTED.
+- **Next:** Recheck the latest head CI and mergeability. Keep PR open for Owner review/merge. After Owner merge, verify the Blogger workflow and require a returned Post ID plus DRAFT status.
