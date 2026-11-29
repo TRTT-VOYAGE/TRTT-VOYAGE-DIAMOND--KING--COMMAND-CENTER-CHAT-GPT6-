@@ -1325,3 +1325,10 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p>The MCP / Agent Skills / AAIF article remains an unpublished editorial draft under <code>private/editorial-drafts/</code>, excluded from the public build. Merge does not prove deployment or publication. No Blogger draft or Telegram distribution was performed. PR #148 is also confirmed merged.</p>
 <p>Project code: <strong>DR-TRTT-OPS-001</strong>. GitHub-only scope preserved.</p>
 </section>
+
+<section id="pr193-append-only-integrity-audit-20261129">
+<h2>2026-11-29 — PR #193 Append-Only Integrity Audit</h2>
+<p>Owner said “Go king” after confirming News PRs #148 and #150 merged. A main-to-feature comparison found the Command Center feature-branch memory log had 40 lines / 4,851 characters versus 2,459 lines / 362,013 characters on main, causing 2,442 deletions in PR #193. This violated the append-only safety expectation and made the PR unsafe to merge.</p>
+<p><strong>Recovery:</strong> Preserve the entire main-branch memory log, append all branch-only entries, and append this audit record. Verify the resulting file and compare statistics. PR #193 remains Owner-merge-only; no merge or settings change is authorized.</p>
+<p>GitHub-only. No secrets, deployment, GitLab, Blogger or Telegram operations.</p>
+</section>
