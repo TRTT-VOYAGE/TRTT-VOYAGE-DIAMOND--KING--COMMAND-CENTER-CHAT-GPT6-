@@ -2255,3 +2255,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Historical accuracy correction required before merge:** An earlier appended trace incorrectly said the Blogger secret-presence check proved the four secrets were absent. This is superseded by the later correction already in the same PR: workflow evidence proves only that variables were unavailable/blank in that particular execution; it does not prove stored-secret absence. Append a clear correction and merge-policy update without deleting or rewriting history.
 - **Files:** Append this entry and a matching marker to the two memory files on this feature branch; preserve all earlier content.
 - **Verification:** Pre-write file reads completed. Post-write read-back, latest-head CI check and merge result verification are required. No GitLab, Blogger, blog, or Telegram operations performed.
+
+
+## 2026-11-29 07:28 CET — Owner authorizes autonomous PR merging; starts with PR #175
+- Project: DR-TRTT-OPS-001.
+- Trigger: Owner changes the operating rule: Diamond King is authorized to merge GitHub PRs going forward, starting with PR #175.
+- Scope: GitHub only. No GitLab, Blogger/blog, or Telegram operations.
+- PR #175 inspection result: already merged before this trigger was processed. Canonical repository: TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6. PR title: “Record Stage 5 Blogger draft distribution work”. Base: main. Head branch: feature/memory-stage5-blogger-distribution-20261129. Head SHA: 9c822a872aeae178c37d6d189d80086e86d6521e. Merge commit: 4b76a6b096b3575604dde64128b73f42803ea3ea. Merged at 2026-11-29T06:27:30Z.
+- PR #175 changed only the two append-only memory files: Diamond King/memory/trtt_memory_log.md (+109, 0 deletions) and Diamond King/trttmagic.html (+50, 0 deletions).
+- Checks on exact PR head: CodeQL completed SUCCESS; analyze completed SUCCESS. Combined commit status endpoint returned pending with zero status entries; no additional status entries were present. The PR was already merged, so no merge action was taken in this trigger.
+- New standing rule: Owner authorizes Diamond King to merge GitHub PRs when the user explicitly triggers the work. Before each merge, inspect the exact current PR head, changed files/diff, review state, mergeability, required checks and security implications. Use the expected head SHA to prevent stale-head merges. Never bypass failing/pending required checks or branch protections; if merge safety is uncertain, stop and report the blocker. This replaces the earlier “Owner alone merges” rule prospectively.
+- Continue GitHub-only scope. Do not perform GitLab, Blogger/blog, or Telegram operations.
+- Files: append this entry to the memory log and add a matching trace marker to trttmagic.html on feature/memory-owner-authorized-pr-merging-20261129; create a PR; do not merge this memory PR unless a later explicit trigger authorizes it.
+- Verification: PR #175 state, merge SHA, changed-file counts, exact-head check-runs and combined status were fetched from GitHub API. New memory changes require post-write read-back and PR creation verification.
