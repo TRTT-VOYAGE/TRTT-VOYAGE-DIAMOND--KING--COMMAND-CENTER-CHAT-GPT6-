@@ -2733,3 +2733,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Decision:** Opened the URL and confirmed the page is publicly accessible with the expected title, publication date (29 November 2026), article content, image reference, and TRTT branding. Flagged visible editorial defects: the body still labels the article a “Blogger draft candidate” despite public accessibility, and contains an unpolished paragraph plus the misspelling “operaction”. These require a separate corrective change; no live-site edit was made.
 - **File changes:** Append this verification record to the memory log and mirror it additively in Diamond King/trttmagic.html on the existing feature branch.
 - **Verification:** Public page fetch succeeded. Public accessibility: PASS. Content/editorial consistency: FAIL (corrections needed). This observation alone does not verify Blogger workflow run metadata, Blogger Post ID, or draft status. No live publish action, Telegram send, GitLab mirror, secret access, or production modification was performed by the agent.
+
+
+## 2026-11-29 — Owner Requested Live Blog Recheck
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner asked to check the published TRTT Voyage blog article again.
+- **Decision:** Attempted a fresh direct fetch of https://www.trttvoyage.com/2026/11/github-agentic-workflows-practical.html; the web fetch returned DisabledError. A targeted public search also returned no results. Did not use paid browser automation or claim a fresh live verification. Earlier successful public-page inspection is historical evidence only.
+- **File changes:** Append this entry to the memory log and mirror it additively in trttmagic.html on the existing feature branch.
+- **Verification:** Fresh live blog check: NOT VERIFIED due to fetch restriction. Blogger workflow run, Post ID and DRAFT status: NOT VERIFIED. No site edit, live publish, Telegram send, GitLab mirror, secret access, or paid automation.
