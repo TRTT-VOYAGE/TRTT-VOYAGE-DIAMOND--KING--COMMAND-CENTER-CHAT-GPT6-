@@ -4026,3 +4026,10 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Scope:** GitHub only. No main-branch write, merge, source-PR closure, deployment, GitLab backup, Blogger publication, Telegram delivery, secret access or production setting change.
 - **Verification plan:** Read back both updated files and validate HTML tag counts/IDs before opening the owner-review PR. Browser rendering and automated CI remain NOT TESTED unless actual run evidence appears.
 - **Marker:** trtt-revert-unverified-audit-correction-20261130
+
+## Revert-chain inventory addendum — 2026-11-30
+
+- **PRs #244–#258:** All fifteen PRs are CLOSED/MERGED. #244 added the 45-line owner-review record. The fourteen subsequent PRs #245–#258 alternated deletion/addition of those 45 lines: odd-numbered steps #245, #247, #249, #251, #253, #255, #257 deleted the record; even-numbered steps #246, #248, #250, #252, #254, #256, #258 restored it. Thus #258 left the #244 record restored.
+- **PR #261:** CLOSED/MERGED; it reverts commit #258 (146e4c3335b4a8d0fb1212df8c3dcb7e9cf1fd60) but its actual patch deleted only the 10-line HTML section. The corresponding memory-log record remained. This audit PR restores that HTML history as a new append-only section.
+- **PR #263:** OPEN, mergeable=true on latest metadata; head 176a8d876e63ff786df8964360fe8169325080e2 at initial verification. The final head advances with this addendum commit.
+- **Remaining open items:** The 24 source PRs listed above are still OPEN; they are consolidated duplicates but have not been closed. Closing them is intentionally left to Owner authorization. Automated CI has no returned run/status evidence and remains NOT VERIFIED; browser/device rendering remains NOT TESTED.
