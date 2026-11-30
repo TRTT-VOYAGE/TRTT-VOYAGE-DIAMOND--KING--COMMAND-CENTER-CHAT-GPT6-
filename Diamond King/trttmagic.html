@@ -340,7 +340,7 @@ $("build").addEventListener("click",makeList);$("reset").addEventListener("click
 <p>No LIVE publish, Telegram send, GitLab mirror, paid browser automation, wallet top-up, secret access, deployment, DNS/security change or destructive operation was performed. Append-only project trace.</p>
 </section>
 
-
+</body></html>
 <section id="legacy-pr-exclusion-20261129"><h2>2026-11-29 22:37 CET — Legacy PR exclusion reset</h2><p><strong>Project:</strong> DR-TRTT-OPS-001.</p><p><strong>Decision:</strong> All 31 PRs found open at the cutoff are classified as legacy and excluded from future merge queues using the <code>legacy-excluded</code> label. New queue candidates must be created after the cutoff and must not carry this label.</p><p><strong>Safety:</strong> Labels only; no PR was merged, closed, deleted, rebased or retargeted.</p><p><strong>Verification:</strong> 31/31 label actions returned success. Policy and documentation are proposed on feature/legacy-pr-exclusion-policy-20261129; read-back and PR creation pending.</p><p><strong>GitLab/Blogger/Telegram:</strong> NOT TESTED.</p></section>
 
 <section id="verified-cv-update-2026-11-30" style="margin:24px auto;padding:18px;max-width:980px;border:1px solid #B77991;border-radius:12px;background:#11152D;color:#FFFFFF">
@@ -1853,7 +1853,7 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 
 <!-- Consolidated from open PR #219: Append news PR #158 merge and Blogger verification memory -->
 
-<section id="news-pr158-merge-memory-20261129-consolidated-copy">
+<section id="news-pr158-merge-memory-20261129">
 <h2>2026-11-29 — News PR #158 Merge and Blogger Workflow Verification Pending</h2>
 <p>News repository PR #158, “Create uniquely titled Blogger draft without overwriting existing post,” was inspected before merge. Both Netlify deploy-preview statuses were SUCCESS; no submitted reviews or review threads were returned; PR was mergeable. It was merged using expected head SHA <code>a5f09ac9a28def74d8dd668bbaf92dd8865d5966</code>. Merge commit: <code>b8b9a3fde416009c889ca2f68ce72a6663cf0ee9</code>.</p>
 <p>The new article file was fetched from <code>main</code>; its unique title, embedded official GitHub image, TRTT branding and labels were confirmed. The available commit-workflow lookup is limited to pull-request-triggered runs and returned no runs, so the push-triggered Blogger workflow execution, Blogger Post ID and DRAFT status remain NOT VERIFIED. The earlier same-title conflict remains preserved; no existing Blogger post was overwritten.</p>
@@ -2269,19 +2269,5 @@ Marker: amazon-picks-hub-build-20261128
 <p><strong>PR #261:</strong> Its actual patch deleted only the 10-line HTML owner-review section from the #258 content; the corresponding memory-log addition remained. The section has been restored in this branch as a new append-only trace.</p>
 <p><strong>Remaining:</strong> The 24 source PRs remain open pending Owner decision. Automated CI has no returned run/status evidence (NOT VERIFIED); browser/device rendering is NOT TESTED.</p>
 </section>
-
-<section id="post-merge-reconciliation-20261130" data-project="DR-TRTT-OPS-001">
-<h2>2026-11-30 — Post-merge reconciliation</h2>
-<p><strong>PR #263:</strong> CLOSED / MERGED at 2026-11-30 15:28:31 UTC. Merge commit: <code>65d6d6031e0e2f605139500bfbd8fc14373da58f</code>. This supersedes the earlier stale statement that #263 remained open.</p>
-<p><strong>CI:</strong> CodeQL Security Analysis run #346 (ID <code>46450334385</code>) for head <code>ba2985a65acdfb898d19f1de7c3950637dc964b8</code> completed successfully. Browser/device rendering was not tested.</p>
-<p><strong>Formerly open source PRs:</strong> All 24 PRs (#8, #109, #117, #134, #135, #149, #166, #179, #180, #181, #184, #190, #206, #208, #209, #210, #211, #212, #213, #214, #215, #216, #218, #219) were individually checked. All are now closed. #109, #216 and #219 are merged; the other 21 are closed without merge. This supersedes the earlier statement that all 24 remained open.</p>
-<p><strong>Current repository status:</strong> The repository open-PR searches returned zero open PRs at audit time. No PR was merged or closed by this reconciliation task.</p>
-<p><strong>Safety:</strong> Append-only correction proposed through a feature branch; no direct main write, deployment, external publishing or secret access.</p>
-
-<p><strong>Static HTML repair:</strong> The prior read-back found a premature closing body/html pair before later appended history and a duplicate section ID. The premature close was moved to the document end (content retained), and the later duplicate ID was made unique without deleting either history section. Final static validation: one doctype, one html open/close, one body open/close, no duplicate IDs, and closing tags at EOF.</p>
-
-<p><strong>Owner-review PR:</strong> PR <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/279">#279</a> is OPEN on branch <code>feature/reconcile-post-merge-audit-20261130</code>, targeting <code>main</code>. Initial PR metadata reported mergeable=true; CodeQL run #385 was IN PROGRESS at the latest check. Owner merge required.</p>
-</section>
-
 </body>
 </html>
