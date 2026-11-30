@@ -373,16 +373,6 @@ $("build").addEventListener("click",makeList);$("reset").addEventListener("click
 <p><strong>Verification:</strong> Pending post-write read-back and PR/check review. GitLab, Blogger and Telegram not executed.</p>
 </section>
 
-
-<section id="owner-review-pr-merge-20261130" data-project="DR-TRTT-OPS-001">
-<h2>2026-11-30 — Owner Review While PR Merge Continues</h2>
-<p><strong>Trigger:</strong> Owner instructed that PR merging should continue while they review the CV.</p>
-<p><strong>Action:</strong> PR #243 merged after CodeQL Security Analysis run #290 completed successfully. GitHub merge commit: <code>95f2de7f5237744e4d518651ec17b102e1d90ee4</code>.</p>
-<p><strong>CV PR #15:</strong> Still open; not merged because GitHub reported <code>mergeable: false</code>. No bypass or forced merge attempted. Owner is reviewing the CV.</p>
-<p><strong>Next action:</strong> Diagnose the mergeability blocker and merge only after GitHub confirms it is safe.</p>
-<p><strong>Scope:</strong> GitHub only. GitLab, Blogger and Telegram not executed.</p>
-</section>
-
 </body></html>
 
 <section id="pr-mergeability-triage-20261127" style="margin:24px auto;max-width:1080px;padding:20px;border:1px solid #D6A542;border-radius:14px;background:#11152D;color:#fff;font-family:Arial,sans-serif">
@@ -1778,14 +1768,4 @@ Files: append-only updates to Diamond King/memory/trtt_memory_log.md and Diamond
 <p><strong>Decision:</strong> No new merge candidate approved. Command Center PRs #238, #220, #219 and #218 are open with mergeable=false. PRs #216–#211 are open with mergeable=false and include draft/conflict blockers. Command Center #237 and #239, News #91 and #144 are confirmed merged=true; this agent did not merge them.</p>
 <p><strong>Verification:</strong> Refreshed GitHub metadata and commit statuses for the named PRs. No open PR in the inspected set is cleared for merge. Complete organization-wide diff/review/check audit remains NOT TESTED.</p>
 <p><strong>GitLab/Blogger/Telegram:</strong> NOT TESTED.</p>
-</section>
-
-<section id="concise-profile-bio-20261130" data-project="DR-TRTT-OPS-001">
-<h2>2026-11-30 — Concise Public Profile Bio Request</h2>
-<p><strong>Trigger:</strong> Owner supplied a concise professional summary for GitHub profile and LinkedIn About.</p>
-<p><strong>Decision:</strong> Add the 10-second professional summary near the top of the GitHub profile README through existing CV PR #15; preserve the detailed CV. No direct GitHub account Bio or LinkedIn About edit is claimed because no connected write capability is available for those profile fields.</p>
-<p><strong>Accuracy:</strong> Approximately 12 years is overall experience, not SEO tenure. KDS Logistics SEO is described as a contribution. Diet House title/duties remain unspecified. The reported 196 OS-related project portfolio is qualified as a mix of original work, forks and experiments, with count/classification requiring repository verification. DR-DK SOVEREIGN AI OS remains an evolving architecture.</p>
-<p><strong>GitHub:</strong> TRTT-VOYAGE/abu-taher README.md · feature/abu-taher-verified-cv-20261130 · existing PR #15.</p>
-<p><strong>LinkedIn:</strong> Manual paste required; direct edit not available through connected tools.</p>
-<p><strong>Verification:</strong> Read-back and PR status check pending. GitLab/Blogger/Telegram not executed.</p>
 </section>
