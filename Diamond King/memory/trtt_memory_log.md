@@ -2953,6 +2953,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - GitLab/Blogger/Telegram/production deployment: Not executed.
 
 
+## 2026-11-29 21:19 CET — Owner requested currently mergeable PRs
+- Project: DR-TRTT-OPS-001.
+- Trigger: User asked which open PRs can be merged.
+- Decision: Recheck previously suggested candidates and current organization open PRs; do not merge on the owner's behalf. PRs #234, #235, #236, #128 (Command Center), #26 and #25 (News), and #6 (Private Vault) were confirmed closed and merged. Current open candidates inspected: Command Center #237 is open, non-draft, mergeable=true, but its patch records a stale 49-PR inventory and should be corrected before merge; no status checks/reviews/review threads were returned. News #91 is open, non-draft, mergeable=true, but Netlify deploy-preview remains PENDING; do not merge yet. News #144 is draft; do not merge. News #128 is mergeable=false. Other open PRs were not fully re-audited in this pass.
+- Verification: GitHub search returned 42 open PR results. PR metadata and selected status/review/patch evidence inspected. No PR merged by agent. Append-only memory update and HTML mirror on feature/mergeable-pr-audit-20261129-2119; read-back and PR creation follow.
+- GitLab/Blogger/Telegram/production deployment: Not executed.
 ## 2026-11-29 CET — Owner asks for PRs that can be merged
 - Project: DR-TRTT-OPS-001.
 - Trigger: User asks to provide only PRs that can be merged.
