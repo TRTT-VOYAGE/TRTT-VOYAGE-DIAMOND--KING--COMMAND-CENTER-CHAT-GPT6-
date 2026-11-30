@@ -2838,6 +2838,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Verification:** Source files fetched from main before append. Feature-branch read-back and PR creation are the next verification steps. Blogger Draft: NOT VERIFIED; GitLab and Telegram: NOT TESTED.
 
 
+## Entry — 2026-11-29 — Blogger Run Readiness Recheck
+
+- **Project code:** DR-TRTT-OPS-001
+- **Trigger summary:** Owner asked whether the merged TRTT Voyage Agentic Workflows article is ready for the Blogger automation run.
+- **News source:** On the news repository main branch, `blog/drafts/2026-11-29-github-agentic-workflows-trtt-guide.html` was re-fetched. Unique title, embedded image markup, and Blogger labels were confirmed. The DRAFT-only Blogger workflow was re-fetched and its push trigger confirmed.
+- **Memory PR state:** PR #219 remains OPEN and unmerged. Its changes are present on its feature branch only; the memory log and command-center HTML on main do not yet contain that entry. A contradictory merge_commit_sha field in one response is not accepted as merge proof; PR state and main read-back take precedence.
+- **Execution limitation:** Available GitHub Actions tools in this session can inspect PR-triggered workflow runs and job logs, but do not expose a workflow-run list for push-triggered runs or a workflow-dispatch action. Therefore the Blogger workflow run, Blogger Post ID and DRAFT status remain NOT VERIFIED. No duplicate workflow run was fabricated or claimed.
+- **Decision:** Article source is prepared for the push-triggered draft workflow, but Blogger completion cannot be confirmed with current tool access. No LIVE publish, Telegram send, GitLab mirror, secret access, paid service, or destructive operation.
+- **Verification:** This prompt's memory entry is being appended additively to both files on a feature branch; read-back and PR creation follow.
 ## 2026-11-29 — Manual Blogger Workflow Run Link
 - **Project code:** DR-TRTT-OPS-001
 - **Trigger summary:** Owner asked for the GitHub Actions link so they can manually run the TRTT Blogger draft workflow.
