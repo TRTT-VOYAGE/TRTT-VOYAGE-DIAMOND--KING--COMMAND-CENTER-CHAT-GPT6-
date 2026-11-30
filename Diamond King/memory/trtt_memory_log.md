@@ -4044,3 +4044,10 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Older chain:** PRs #244–#259, #261–#263 are merged; #260 is closed and not merged, as previously verified. No additional merge was performed by this reconciliation task.
 - **Scope and safety:** This is an append-only correction. No PR was merged or closed by the agent, no main-branch file was changed directly, no deployment or external publishing occurred, and no secret was accessed.
 - **Verification:** This addendum is proposed through a feature branch and owner-review PR. File read-back and HTML static checks are required before PASS.
+
+
+## HTML structural repair addendum — 2026-11-30
+
+- Read-back of the reconciliation branch exposed two pre-existing structural issues in trttmagic.html: a premature </body></html> pair before later appended history, and a duplicate section ID (news-pr158-merge-memory-20261129).
+- Corrected on this feature branch without deleting history: removed the premature closing pair so all existing sections remain inside the document, renamed only the later duplicate ID to news-pr158-merge-memory-20261129-consolidated-copy, and retained both sections.
+- Final static validation after read-back: one doctype, one html opening/closing tag, one body opening/closing tag, zero duplicate IDs, and closing tags at EOF. Browser/device rendering remains NOT TESTED.
