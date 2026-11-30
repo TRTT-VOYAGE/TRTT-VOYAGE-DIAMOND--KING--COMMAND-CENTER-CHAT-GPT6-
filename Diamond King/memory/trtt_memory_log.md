@@ -4061,3 +4061,22 @@ Verification: Source files were fetched from the feature branch before update. P
 - **HTML repair commit before this log append:** 520e7ecd71a92dffead2a277baf28d7a5eaf94ab. The PR contains four commits at creation and two changed files; this append advances its head.
 - **PR state at submission:** OPEN, mergeable=true on latest metadata; CodeQL run #385 (ID 46462026778) was IN_PROGRESS at last check. No merge performed. Owner review/merge required.
 - **Verification:** File read-back and HTML static checks passed before PR creation: 1 doctype, 1 html open/close, 1 body open/close, 0 duplicate IDs, closing tags at EOF. Browser/device rendering NOT TESTED.
+
+
+## Central OS consolidation audit — 2026-11-30
+
+- **Project:** DR-TRTT-OPS-001.
+- **Owner direction:** Consolidate shared TRTT/DR-DK memory and operating rules in one central OS location; stop creating repeated governance/memory PRs across project repositories.
+- **Canonical repository:** `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`.
+- **Branch:** `feature/central-os-memory-rules-20261130`.
+- **Files added:** `docs/CENTRAL-OS-OPERATING-POLICY-001.md`; `docs/CENTRAL-MEMORY-AND-REPOSITORY-INDEX-001.md`.
+- **Files updated:** `README.md`; `Diamond King/memory/trtt_memory_log.md`; `Diamond King/trttmagic.html`.
+- **Source documents inspected:** Command Center AGENTS.md, trigger rules, merge approval rules, repository registries and multi-system architecture; News repository AGENTS.md and three TRTT Magic AI Tool Builder memory records; Private Vault project state, protection rules, mobile PR rule and master operating prompt; Lerling Journey project and journal rules; Abu Taher profile project directory and portfolio index.
+- **Repository discovery:** Connected organization listing returned 100 repositories. A path scan was run across 18 candidate project repositories. This is not proof that all 100 are first-party TRTT projects or that every file/issue/commit has been audited. Known upstream forks and learning imports are not treated as original TRTT products.
+- **Privacy:** Private Vault details were not copied into this public repository. Only public-safe summaries and source pointers are recorded.
+- **Current PR snapshot:** 23 organization-wide open PRs at audit time, including 17 repeated copies of `.github/TRTT-SOVEREIGN-CORE.md`, News PR #161 (revert of merged #160), Abu Taher #15, DR-DK-SOVEREIGN-AI-OS #37, News #8/#9 and Blogger Backup #1. No source PR was merged, closed, or reopened by this task.
+- **Command Center history:** #279 merged at `33a92792a82d7253f6bf133754a521133f08151c`; #280 merged a revert at `4b0e024bcff1fcad591966105f9b93f624f89fae`; #281 merged a revert of #280 at `90c57ef6a89cb887bd68a992e8606d67eb876098`. Current main tip verified as the #281 merge commit. The chain is documented; no historical PR was changed.
+- **Verification planned/performed:** Source documents were fetched from GitHub. Central branch was created from current main. Full post-write read-back, Markdown/link checks, and HTML structural checks are required before the central PR is submitted. Browser/mobile rendering is NOT TESTED.
+- **Not performed:** No main-branch write, merge, PR closure/reopen, GitLab backup, Blogger draft/publication, Telegram delivery, deployment, DNS/security change, or secret access.
+- **Audit boundary:** This is the first consolidation batch. Repositories without matching named memory/rule files in the tree scan remain NOT FULLY AUDITED; README/commit/issue/history content may still contain relevant context.
+- **Marker:** drdk-central-os-consolidation-20261130
