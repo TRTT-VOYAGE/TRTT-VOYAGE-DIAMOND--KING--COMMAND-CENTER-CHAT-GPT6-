@@ -3041,3 +3041,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - This is explicitly framed as a single observed access/usage constraint, not proof that every TinyFish use case fails or a blanket judgement of the provider.
 - The CV also states the user's product-design recommendation: involve active independent builders who work across repositories, deployment platforms and publishing systems.
 - CV read-back check confirms the TinyFish example and its qualification.
+
+
+## 2026-11-30 — Real Builder Perspective on AI Tools / CV Wording Update
+
+- **Project:** DR-TRTT-OPS-001 / TRTT Voyage.
+- **Trigger:** Owner supplied refined first-person wording for the CV's Real Builder Perspective on AI Tools section.
+- **Decision:** Preserve the owner's central message while keeping claims evidence-based. Describe ChatGPT/plugin use as firsthand project experience; describe the TinyFish negative-wallet event as one specific attempted workflow, not a universal product verdict. Present DR-DK SOVEREIGN AI OS as an ongoing GitHub-hosted project and product vision, not as proof that every planned capability is complete or deployed. Frame OpenAI product recommendations and the potential value of real-builder involvement as the owner's opinion.
+- **CV update:** Expanded the section to cover daily ChatGPT use, GitHub/GitLab/Vercel/Cloudflare/Netlify project context, the need for Automated GitOps & AI-Driven Workflow and Headless AI-Powered Content Pipeline, and the owner's OpenAI product perspective. Retained the statement “I am not just a user. I am the OS.” and TRTT Voyage — Rise From Ashes.
+- **Files changed:** `CV.md` in `TRTT-VOYAGE/abu-taher`; append-only `Diamond King/memory/trtt_memory_log.md` and matching `Diamond King/trttmagic.html` entry in `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`.
+- **Branches:** `feature/abu-taher-verified-cv-20261130` and `feature/diamond-king-cv-memory-20261130`.
+- **PRs:** Existing CV PR #15 and memory PR #243 are to be updated in place; no new PR and no merge.
+- **Verification plan:** Read back all three changed files and confirm the new wording/marker. CI and branch protection must be checked separately; no test pass is assumed.
+- **Scope:** GitHub only. No GitLab backup, Blogger draft/live publication, Telegram delivery, deployment, secret access, destructive action or merge performed.
+- **Status at entry:** Content prepared; write/read-back and PR status verification pending.
