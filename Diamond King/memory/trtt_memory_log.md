@@ -4033,3 +4033,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **PR #261:** CLOSED/MERGED; it reverts commit #258 (146e4c3335b4a8d0fb1212df8c3dcb7e9cf1fd60) but its actual patch deleted only the 10-line HTML section. The corresponding memory-log record remained. This audit PR restores that HTML history as a new append-only section.
 - **PR #263:** OPEN, mergeable=true on latest metadata; head 176a8d876e63ff786df8964360fe8169325080e2 at initial verification. The final head advances with this addendum commit.
 - **Remaining open items:** The 24 source PRs listed above are still OPEN; they are consolidated duplicates but have not been closed. Closing them is intentionally left to Owner authorization. Automated CI has no returned run/status evidence and remains NOT VERIFIED; browser/device rendering remains NOT TESTED.
+
+
+## Post-merge reconciliation — 2026-11-30 17:24 CET
+
+- **PR #263:** VERIFIED CLOSED/MERGED at 2026-11-30 15:28:31 UTC. Merge commit: 65d6d6031e0e2f605139500bfbd8fc14373da58f. The earlier statement in this log that PR #263 was OPEN is stale and superseded by this correction.
+- **CI:** CodeQL Security Analysis run #346 (run ID 46450334385) for head ba2985a65acdfb898d19f1de7c3950637dc964b8 completed with conclusion SUCCESS. This confirms that workflow only; it is not a browser/device rendering test.
+- **Formerly open source PRs:** All 24 PRs (#8, #109, #117, #134, #135, #149, #166, #179, #180, #181, #184, #190, #206, #208, #209, #210, #211, #212, #213, #214, #215, #216, #218, #219) were individually checked on 2026-11-30. All are now CLOSED. #109, #216 and #219 are MERGED; the other 21 are CLOSED / NOT MERGED. The prior statement that all 24 remained OPEN is superseded.
+- **Current open-PR check:** Repository-level search and recent-open-PR listing returned no open PRs at the time of this audit. Result: 0 open PRs in this repository.
+- **Older chain:** PRs #244–#259, #261–#263 are merged; #260 is closed and not merged, as previously verified. No additional merge was performed by this reconciliation task.
+- **Scope and safety:** This is an append-only correction. No PR was merged or closed by the agent, no main-branch file was changed directly, no deployment or external publishing occurred, and no secret was accessed.
+- **Verification:** This addendum is proposed through a feature branch and owner-review PR. File read-back and HTML static checks are required before PASS.
