@@ -4094,3 +4094,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Browser/mobile rendering:** NOT TESTED.
 - **Open PR count:** The organization-wide search returned 23 open PRs before this central PR was created; this PR adds one central Command Center PR. No other repository PR was created by this task.
 - **Owner action:** Review and merge PR #282 if satisfied. Do not merge automatically.
+
+
+## Central OS audit correction and refreshed open-PR snapshot — 2026-11-30
+
+- **Owner instruction:** Consolidate shared Memory and Rules in one central OS; stop repeated governance PRs across product repositories.
+- **Central PR #282:** VERIFIED CLOSED/MERGED at `ba7243990fd650148cc4de717d6823e43ba5a380`. This corrects the stale submission entry above, which still described #282 as OPEN. No historical entry was deleted or rewritten.
+- **Central files read back from main:** `docs/CENTRAL-OS-OPERATING-POLICY-001.md`, `docs/CENTRAL-MEMORY-AND-REPOSITORY-INDEX-001.md`, `Diamond King/memory/trtt_memory_log.md`, and `Diamond King/trttmagic.html`.
+- **Refreshed organization-wide open PR search:** 21 currently open PRs at the time of this check. 17 are repeated copies of `.github/TRTT-SOVEREIGN-CORE.md`; other open PRs include News #8, #9 and #161, Abu Taher #14, DR-DK-SOVEREIGN-AI-OS #37, and Blogger Backup #1. Search result is a time-stamped snapshot, not an instruction to merge or close them.
+- **Important PR history:** News #161 is an open revert PR relating to merged #160. The earlier central Command Center #279/#280/#281 revert chain remains documented in the prior entries.
+- **CI:** PR #282 merge-commit status/workflow lookup returned no check entries; CI is NOT VERIFIED. Browser/mobile rendering is NOT TESTED.
+- **Scope and safety:** No PR was merged, closed, reopened, or deleted. No product-repository PR was created. No GitLab, Blogger, Telegram, deployment, DNS, security settings, or secrets were accessed.
+- **Audit boundary:** This correction does not claim that all 100 visible organization repositories or every historical merge, issue, branch, and file have been fully audited. The central index describes a first-batch, path-based audit; broader history review remains outstanding.
+- **Marker:** central-os-audit-correction-20261130
