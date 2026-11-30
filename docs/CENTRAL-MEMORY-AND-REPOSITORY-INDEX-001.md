@@ -66,3 +66,12 @@ Repository-local product safety instructions remain in force for their own appli
 - Continue the inventory in controlled batches, prioritizing first-party repositories and source records. Append findings here and in the central memory log; do not fan out copies of the central OS rules.
 
 **Marker:** drdk-central-memory-repository-index-20261130
+
+
+## 8. Post-merge correction — 2026-11-30
+
+- Central Command Center PR #282 is VERIFIED CLOSED/MERGED at `ba7243990fd650148cc4de717d6823e43ba5a380`; the earlier submission record in the memory log and HTML was stale and is corrected by append-only entries.
+- Refreshed organization-wide open PR search returned 21 open PRs: 17 repeated governance-file PRs and four other open PRs (News #8/#9/#161 and Blogger Backup #1). Abu Taher #14 is among the repeated governance PRs; DR-DK-SOVEREIGN-AI-OS #37 was not in the refreshed open results. Search listing and category count must be reconciled in the next full PR-level review; do not treat it as merge approval.
+- PR #282 CI remains NOT VERIFIED; browser/mobile rendering NOT TESTED.
+- This is not a complete audit of every repository/file/commit/issue/merged PR in the 100 visible repositories.
+- Marker: central-os-audit-correction-20261130
