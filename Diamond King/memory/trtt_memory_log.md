@@ -3033,3 +3033,11 @@ Verification: Source files were fetched from the feature branch before update. P
 - **GitHub:** Update the existing CV PR #15 feature branch and profile README; update existing memory PR #243 branch and dashboard. No new PR required unless the existing PR is no longer open.
 - **Truth guardrails:** No claim that OpenAI promised a job, endorsed DR-DK OS, or should make ChatGPT free; no unsupported CEO timeline or claims about all plugins. Linux/Ollama are presented as open/local alternatives. No claim that every planned DR-DK capability is already complete or deployed.
 - **Verification:** Pending file writes and read-back.
+
+
+### Addendum — Specific AI Tool Workflow Feedback — 2026-11-30
+
+- CV now records one firsthand TinyFish browser-automation attempt that was blocked by a negative wallet balance.
+- This is explicitly framed as a single observed access/usage constraint, not proof that every TinyFish use case fails or a blanket judgement of the provider.
+- The CV also states the user's product-design recommendation: involve active independent builders who work across repositories, deployment platforms and publishing systems.
+- CV read-back check confirms the TinyFish example and its qualification.
