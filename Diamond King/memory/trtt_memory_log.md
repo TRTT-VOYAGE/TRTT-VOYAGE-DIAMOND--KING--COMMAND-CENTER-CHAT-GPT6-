@@ -3055,3 +3055,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Verification plan:** Read back all three changed files and confirm the new wording/marker. CI and branch protection must be checked separately; no test pass is assumed.
 - **Scope:** GitHub only. No GitLab backup, Blogger draft/live publication, Telegram delivery, deployment, secret access, destructive action or merge performed.
 - **Status at entry:** Content prepared; write/read-back and PR status verification pending.
+
+
+## 2026-11-30 — Owner Review While PR Merge Continues
+
+- **Trigger:** Owner instructed that PR merging should continue while they review the CV.
+- **Decision:** Proceed only with PRs whose latest checks and GitHub mergeability support a safe merge; do not bypass pending/failed checks or mergeability blockers.
+- **Action:** Merged memory/dashboard PR #243 after its CodeQL Security Analysis run #290 completed with conclusion `success`; GitHub confirmed `merged: true`.
+- **CV PR:** #15 remains open and was not merged because GitHub had reported `mergeable: false`. No bypass or forced merge attempted. Owner is reviewing the CV content.
+- **Merge commit:** `95f2de7f5237744e4d518651ec17b102e1d90ee4`.
+- **Files in merged PR:** `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html` (prior append-only entries preserved).
+- **Next action:** Diagnose PR #15 mergeability and wait for GitHub to report it safely mergeable; keep the owner informed. No further merge performed in this entry.
+- **Scope:** GitHub only. GitLab backup, Blogger draft and Telegram publication not executed.
