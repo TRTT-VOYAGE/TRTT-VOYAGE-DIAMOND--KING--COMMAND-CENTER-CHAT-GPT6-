@@ -2237,5 +2237,29 @@ Marker: amazon-picks-hub-build-20261128
 <p>No source PR was closed. No Blogger publication, GitLab backup, Telegram send, deployment, secret access or production setting change. Owner retains final review and merge decision.</p>
 </section>
 
+
+
+<section id="owner-review-pr-merge-20261130-restored" data-project="DR-TRTT-OPS-001">
+<h2>2026-11-30 — Owner Review While PR Merge Continues (restored historical trace)</h2>
+<p><strong>Trigger:</strong> Owner instructed that PR merging should continue while they review the CV.</p>
+<p><strong>Action:</strong> PR #243 merged after CodeQL Security Analysis run #290 completed successfully. GitHub merge commit: <code>95f2de7f5237744e4d518651ec17b102e1d90ee4</code>.</p>
+<p><strong>CV PR #15:</strong> Still open at the time of the original record; not merged because GitHub reported <code>mergeable: false</code>. No bypass or forced merge was attempted.</p>
+<p><strong>Historical note:</strong> PR #261 later removed the original section while reverting commit <code>146e4c3335b4a8d0fb1212df8c3dcb7e9cf1fd60</code>. This append-only entry restores the historical trace without rewriting prior records.</p>
+</section>
+
+<section id="revert-unverified-audit-20261130" data-project="DR-TRTT-OPS-001">
+<h2>2026-11-30 — Revert-chain and current-state audit</h2>
+<p><strong>PR states:</strong> #259 MERGED at <code>75d612cd80f518225554caa9a9d92e08c3648089</code>; #260 CLOSED/NOT MERGED; #261 MERGED at <code>0ff07a28a21fce83592a73d835d83133bde1240d</code>; #262 MERGED at <code>21d70a1082d2af2a09eb291ff3f8e1c9f14f91e9</code>.</p>
+<p><strong>Revert:</strong> PR #261 reverts <code>146e4c3335b4a8d0fb1212df8c3dcb7e9cf1fd60</code> and removed the historical owner-review section. The section is restored above as an append-only record.</p>
+<p><strong>Source PRs:</strong> The 24 source PRs (#8, #109, #117, #134, #135, #149, #166, #179, #180, #181, #184, #190, #206, #208, #209, #210, #211, #212, #213, #214, #215, #216, #218, #219) remain OPEN in the current GitHub search, although their consolidated content is present through #259. They are not closed by this audit.</p>
+<p><strong>Verification:</strong> Main read-back: one doctype, one html open/close, one body open/close, zero duplicate IDs; final closing tags at EOF. CI workflow status is NOT VERIFIED because no run/status evidence was returned. Browser rendering is NOT TESTED.</p>
+</section>
+
+<section id="revert-chain-inventory-addendum-20261130" data-project="DR-TRTT-OPS-001">
+<h2>2026-11-30 — Revert-chain inventory addendum</h2>
+<p><strong>PRs #244–#258:</strong> All fifteen are CLOSED/MERGED. #244 added 45 lines; #245, #247, #249, #251, #253, #255 and #257 deleted them; #246, #248, #250, #252, #254, #256 and #258 restored them. Therefore #258 left the original record restored.</p>
+<p><strong>PR #261:</strong> Its actual patch deleted only the 10-line HTML owner-review section from the #258 content; the corresponding memory-log addition remained. The section has been restored in this branch as a new append-only trace.</p>
+<p><strong>Remaining:</strong> The 24 source PRs remain open pending Owner decision. Automated CI has no returned run/status evidence (NOT VERIFIED); browser/device rendering is NOT TESTED.</p>
+</section>
 </body>
 </html>

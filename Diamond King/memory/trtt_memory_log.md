@@ -4010,3 +4010,26 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Branch:** feature/consolidate-24-open-prs-20261130.
 - **Verification:** Main/branch read-back completed. Consolidation inventory and memory additions verified. PR #262 mergeable=true on latest PR read-back; GitHub Actions workflow runs and commit statuses returned no entries, so automated CI is NOT VERIFIED. HTML read-back confirms one doctype, one html open/close and one body open/close.
 - **Safety:** No merge performed by this verification step. No source PR closed, no direct main write, no Blogger publication, GitLab backup, Telegram send, deployment, secret access or production setting change. Owner retains final review/merge decision.
+
+
+## Correction Entry — 2026-11-30 — Revert-chain and current-state audit
+
+- **Project:** DR-TRTT-OPS-001.
+- **Trigger:** Owner instructed a repeat audit so revert-related omissions and unverified status claims are not left unexamined.
+- **Repository:** TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-.
+- **Live PR state verified from GitHub:** PR #259 CLOSED/MERGED at 75d612cd80f518225554caa9a9d92e08c3648089 (28 files, +4,259/-0); PR #260 CLOSED/NOT MERGED (duplicate consolidation attempt); PR #261 CLOSED/MERGED at 0ff07a28a21fce83592a73d835d83133bde1240d (one HTML file, +0/-10); PR #262 CLOSED/MERGED at 21d70a1082d2af2a09eb291ff3f8e1c9f14f91e9 (2 files, +27/-1).
+- **Revert evidence:** PR #261 explicitly reverts commit 146e4c3335b4a8d0fb1212df8c3dcb7e9cf1fd60. That commit had added the historical “Owner Review While PR Merge Continues” section to trttmagic.html. PR #261 removed that section. The section is now restored as an append-only historical trace in this branch; no prior memory-log entries are rewritten.
+- **Current main read-back:** trttmagic.html has one doctype, one html opening/closing tag, one body opening/closing tag, and zero duplicate IDs. Its final closing tags are at end-of-file. The memory log still contained stale statements saying PR #262 was open and the source PRs had not been closed; this correction records the current PR state instead of altering historical entries.
+- **Source PR inventory:** The 24 source PRs (#8, #109, #117, #134, #135, #149, #166, #179, #180, #181, #184, #190, #206, #208, #209, #210, #211, #212, #213, #214, #215, #216, #218, #219) were returned by GitHub's current is:open search. They remain open even though their combined content was merged through PR #259. They are NOT closed by this task; owner decision is required before closing them.
+- **CI status:** No workflow-run/status evidence was returned for the relevant audit heads in the inspected results. Automated CI is NOT VERIFIED; no success is claimed.
+- **Branch:** feature/audit-revert-unverified-20261130.
+- **Scope:** GitHub only. No main-branch write, merge, source-PR closure, deployment, GitLab backup, Blogger publication, Telegram delivery, secret access or production setting change.
+- **Verification plan:** Read back both updated files and validate HTML tag counts/IDs before opening the owner-review PR. Browser rendering and automated CI remain NOT TESTED unless actual run evidence appears.
+- **Marker:** trtt-revert-unverified-audit-correction-20261130
+
+## Revert-chain inventory addendum — 2026-11-30
+
+- **PRs #244–#258:** All fifteen PRs are CLOSED/MERGED. #244 added the 45-line owner-review record. The fourteen subsequent PRs #245–#258 alternated deletion/addition of those 45 lines: odd-numbered steps #245, #247, #249, #251, #253, #255, #257 deleted the record; even-numbered steps #246, #248, #250, #252, #254, #256, #258 restored it. Thus #258 left the #244 record restored.
+- **PR #261:** CLOSED/MERGED; it reverts commit #258 (146e4c3335b4a8d0fb1212df8c3dcb7e9cf1fd60) but its actual patch deleted only the 10-line HTML section. The corresponding memory-log record remained. This audit PR restores that HTML history as a new append-only section.
+- **PR #263:** OPEN, mergeable=true on latest metadata; head 176a8d876e63ff786df8964360fe8169325080e2 at initial verification. The final head advances with this addendum commit.
+- **Remaining open items:** The 24 source PRs listed above are still OPEN; they are consolidated duplicates but have not been closed. Closing them is intentionally left to Owner authorization. Automated CI has no returned run/status evidence and remains NOT VERIFIED; browser/device rendering remains NOT TESTED.
