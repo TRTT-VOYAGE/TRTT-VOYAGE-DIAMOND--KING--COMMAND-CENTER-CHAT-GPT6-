@@ -27,3 +27,8 @@ Do not push directly to the default branch. Production, account, DNS, billing, p
 - [ ] Risks and recovery notes are documented.
 
 Use dependencies only when justified. Review maintenance, permissions, licenses, and known vulnerabilities. Do not copy code or assets without permission and required attribution.
+
+
+## Legacy pull request exclusion
+
+Do not reintroduce historical pull requests labelled `legacy-excluded` into a new merge queue. Only PRs created after the 2026-11-29 22:37 CET cutoff and not carrying that label may enter the new queue. The label does not close or merge a PR. Follow [the Legacy PR Exclusion Policy](docs/LEGACY-PR-EXCLUSION-POLICY.md) and independently verify code, checks, reviews, branch protection and deployment risks.
