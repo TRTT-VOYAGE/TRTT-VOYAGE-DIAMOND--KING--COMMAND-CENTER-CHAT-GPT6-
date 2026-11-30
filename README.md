@@ -252,3 +252,17 @@ The architecture is a blueprint until dispatcher/workers, permissions, dry-run t
 ## Merge Queue Reset — 2026-11-29
 
 All pull requests that were open at the 2026-11-29 22:37 CET cutoff are classified as legacy and excluded from future merge queues with the `legacy-excluded` label. Legacy PRs remain open; they are not merged, closed, deleted, rebased or retargeted by this policy. New queue discovery must filter out this label and audit new PRs independently. See [Legacy Pull Request Exclusion Policy](docs/LEGACY-PR-EXCLUSION-POLICY.md).
+
+
+---
+
+## Central OS memory and rules
+
+Shared DR-DK / TRTT Voyage operating rules and cross-project memory are maintained in one place:
+
+- [Central Operating Policy](docs/CENTRAL-OS-OPERATING-POLICY-001.md)
+- [Central Memory & Repository Index](docs/CENTRAL-MEMORY-AND-REPOSITORY-INDEX-001.md)
+- [Append-only Memory Log](Diamond%20King/memory/trtt_memory_log.md)
+- [Command Trace](Diamond%20King/trttmagic.html)
+
+Shared governance is batched in the Command Center; it is not copied into every repository through repeated PRs. Product-specific source code and technical evidence remain in their own repositories. Private Vault material remains private.
