@@ -79,3 +79,59 @@ Recommended sequence:
 
 **Motto:** ONE TEAM. ONE VISION. ONE JOURNEY.  
 **Marker:** diamond-king-command-center-canonical-multisystem-hub-batch-20261127
+
+
+## Addendum — Three-repository bridge 001 (2026-11-28)
+
+The active three-repository scope is now explicitly:
+
+1. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) — canonical coordination, memory and governance.
+2. [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) — Learning Universe, Idea Universe and curated learning records.
+3. [TRTT Voyage Travelpayout](https://github.com/TRTT-VOYAGE/Travelpayout) — travel partner catalog and outbound referral hub.
+
+The Command Center owns the shared registry and project memory; each module owns its own source data. Reciprocal repository links and a common record contract are being added through feature branches. This does not create automated synchronization. The detailed contract is in [DIAMOND-KING-THREE-REPOSITORY-BRIDGE-001.md](DIAMOND-KING-THREE-REPOSITORY-BRIDGE-001.md), with the current machine-readable registry at [data/diamond-king-three-repo-registry.json](../data/diamond-king-three-repo-registry.json).
+
+**Current status:** source-level bridge changes are pending PR review; merge, production deployment and live runtime synchronization are not claimed.
+
+
+## Addendum — Four-repository bridge (2026-11-28)
+
+The Diamond King source-level project bridge now includes four module repositories:
+
+1. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) — canonical coordination, memory, decisions and registry.
+2. [Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) — Learning Universe, Idea Universe and curated learning records.
+3. [Travelpayout](https://github.com/TRTT-VOYAGE/Travelpayout) — travel partner catalog and outbound referral hub.
+4. [Amazon Picks](https://github.com/TRTT-VOYAGE/AMAZON) — six-item Owner-approved Amazon catalog, disclosure and referral UI.
+
+The machine-readable registry in `data/diamond-king-three-repo-registry.json` is retained at its historical path for compatibility, but now records all four modules. Each repository remains the source of truth for its own data. Reciprocal navigation and bridge guides are manual, version-controlled references—not automatic sync, webhooks, background agents, or ChatGPT Memory synchronization.
+
+**Verification status:** branch changes are being prepared for review; no runtime synchronization, production deployment, Pages activation, or restore automation is claimed.
+
+**Marker:** diamond-king-four-repository-bridge-20261128
+
+
+## Addendum — Fifth module: TRTT Blogger Publishing — 2026-11-28
+
+The connected repository set now includes a fifth module:
+
+| Repository | Role | Owns |
+|---|---|---|
+| [TRTT Blogger Package](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG) | TRTT Voyage Blogger publishing source package | Original Diamond Horizon theme candidate, static page sources, editorial/affiliate rules, draft validation and DRAFT-only Blogger workflow |
+
+The Blogger module stores versioned snapshots of the authoritative Travelpayout and Amazon catalogs; it does not replace those source repositories. Command Center remains the canonical memory and governance hub. Learning Journey remains the learning/idea source of truth.
+
+**Bridge mode:** manual, version-controlled references only. No automatic cross-repository replication, webhook, background agent or ChatGPT Memory synchronization is implemented.
+
+**Current evidence:** Blog repository PR #1 is open and unmerged. Its GitHub Actions validator and 13 tests passed (run 46105082563). Blogger import, page installation, API credentials, live rendering and production deployment are NOT TESTED.
+
+**Marker:** trtt-blogger-ready-package-v1-20261128
+
+
+## Fifth-module merge status — 2026-11-28
+
+TRTTVOYAG-BLOG package PR #1 has now been merged to its main branch. Merge commit: `d1c290cace951e31e720cc962801aee6253f0047`. The central fifth-module registry/dashboard update remains in PR #112 until merged. This confirms GitHub source availability only; it does not install the theme or static pages in Blogger.
+
+
+## Final five-repository bridge merge — 2026-11-28
+
+Command Center PR #112 merged to main at `6eb0cc4fc0b2445a596e7823a89a026db2d065c5`. TRTTVOYAG-BLOG PR #1 merged to its main at `d1c290cace951e31e720cc962801aee6253f0047`. The registry contains five modules. Bridge mode remains manual/version-controlled links only; automatic replication and ChatGPT Memory synchronization are not implemented. Blogger theme/page installation and production deployment remain NOT TESTED.

@@ -21,3 +21,8 @@ TRTT Voyage application/theme source and other product code should remain in the
 - Use feature branches for changes.
 - Link to a project only when the URL has been verified.
 - Keep a clear distinction between source code, documentation, backups, and release artifacts.
+
+
+## Connected six-repository portfolio
+
+The canonical routing index is [CONNECTED-REPOSITORY-REGISTRY.md](./CONNECTED-REPOSITORY-REGISTRY.md). It maps the six Owner-identified TRTT Voyage repositories, their distinct roles, verified GitHub metadata and safe inspection workflow. Each repository remains an independent source of truth; this Command Center stores the map and decision history, not duplicate copies of all project files.
