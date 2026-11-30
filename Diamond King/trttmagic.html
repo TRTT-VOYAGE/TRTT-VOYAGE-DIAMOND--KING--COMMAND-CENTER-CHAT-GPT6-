@@ -2279,6 +2279,8 @@ Marker: amazon-picks-hub-build-20261128
 <p><strong>Safety:</strong> Append-only correction proposed through a feature branch; no direct main write, deployment, external publishing or secret access.</p>
 
 <p><strong>Static HTML repair:</strong> The prior read-back found a premature closing body/html pair before later appended history and a duplicate section ID. The premature close was moved to the document end (content retained), and the later duplicate ID was made unique without deleting either history section. Final static validation: one doctype, one html open/close, one body open/close, no duplicate IDs, and closing tags at EOF.</p>
+
+<p><strong>Owner-review PR:</strong> PR <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/279">#279</a> is OPEN on branch <code>feature/reconcile-post-merge-audit-20261130</code>, targeting <code>main</code>. Initial PR metadata reported mergeable=true; CodeQL run #385 was IN PROGRESS at the latest check. Owner merge required.</p>
 </section>
 
 </body>
