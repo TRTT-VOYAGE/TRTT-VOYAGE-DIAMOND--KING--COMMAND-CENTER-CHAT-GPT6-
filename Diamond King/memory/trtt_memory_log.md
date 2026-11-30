@@ -3009,3 +3009,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Verification boundaries:** GitHub repository access and write permissions were confirmed. Branch-protection API reads returned 403 (Resource not accessible by integration), so branch protection is NOT VERIFIED. No default branch is modified. Qatar job title/duties, exact education credential, SEO outcome metrics, and full 196-project inventory remain NOT VERIFIED.
 - **External stages:** GitLab backup, Blogger draft and Telegram publication are outside this CV task and NOT TESTED.
 - **PR status at entry:** Feature branches created; file writes, read-back and PR creation to be recorded in the verification addendum.
+
+
+### Verification Addendum — Evidence-Based CV Update — 2026-11-30
+
+- **CV PR:** [#15 — Add Abu Taher's evidence-based CV](https://github.com/TRTT-VOYAGE/abu-taher/pull/15), OPEN, not merged; GitHub reports mergeable=true at inspection.
+- **Memory/dashboard PR:** [#243 — Append verified CV update to Diamond King memory](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/243), OPEN, not merged; GitHub reports mergeable=true at inspection.
+- **CV PR diff:** 2 files changed (CV.md, README.md), 122 additions, 0 deletions. Both files were read back from the feature branch.
+- **Memory PR diff:** 2 files changed (Diamond King/memory/trtt_memory_log.md, Diamond King/trttmagic.html), 23 additions, 0 deletions at initial PR creation. Both files were read back from the feature branch.
+- **Checks:** CV PR combined status has no status entries and no PR workflow runs returned; CI is NOT TESTED. Memory PR combined status has no status entries; CodeQL workflow run #286 was IN_PROGRESS at inspection. Do not report checks as passed.
+- **Branch protection:** NOT VERIFIED; GitHub API returned 403 Resource not accessible by integration for both repositories' branch-protection endpoints.
+- **Main branches:** No direct commits or merges performed. Both PRs remain open for review.
+- **GitLab backup / Blogger draft / Telegram publication:** NOT TESTED and not part of this task.
