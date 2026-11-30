@@ -212,3 +212,8 @@ Initially prohibited: bulk fan-out, delete/rename/mass overwrite, GitLab writes,
 - Blogger and Telegram: not configured or tested in this stage.
 
 **Truth rule:** A documented design is a blueprint. Only a successful run with inspectable evidence can be reported as implemented or verified.
+
+
+## 10. Legacy PR exclusion and forward-only merge queue
+
+All PRs that were open at 2026-11-29 22:37 CET are marked with the `legacy-excluded` label and must be excluded from future merge-queue discovery. The initial inventory contained 31 PRs across Command Center, Blogger Backup and News; all 31 label operations returned success. The label is non-destructive: no PR is closed, merged, deleted, rebased or retargeted. New queue candidates must be created after the cutoff, lack the legacy label, and pass the full review/check/branch-protection/deployment-risk audit. See [Legacy Pull Request Exclusion Policy](LEGACY-PR-EXCLUSION-POLICY.md).
