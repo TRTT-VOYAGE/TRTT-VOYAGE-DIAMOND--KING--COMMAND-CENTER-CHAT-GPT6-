@@ -2993,3 +2993,19 @@ Verification: Source files were fetched from the feature branch before update. P
 - File changes: Add docs/LEGACY-PR-EXCLUSION-POLICY.md; update README.md, CONTRIBUTING.md, docs/AUTOMATED-GITOPS-AI-CONTENT-PIPELINE.md; append this memory and mirror it in Diamond King/trttmagic.html on feature/legacy-pr-exclusion-policy-20261129.
 - Verification: Label API returned success for all 31 PRs. File read-back and PR creation pending. No PR was merged or closed.
 - GitLab backup: NOT TESTED. Blogger draft: NOT TESTED. Telegram publish: NOT TESTED.
+
+
+## 2026-11-30 10:50 CET — Evidence-Based Abu Taher CV Update
+
+- **Project:** DR-TRTT-OPS-001 / TRTT Voyage.
+- **Trigger:** Owner requested the CV be updated on GitHub and emphasized a fully truthful presentation, with the GitHub portfolio as proof.
+- **Owner corrections preserved:** Approximately 12 years refers to overall professional experience, not 12 years of SEO. KDS Logistics (Bangladesh, 2011–2017) includes Civil Engineer work and SEO involvement for the company website. Diet House Qatar (2018–2022) is included without inventing a job title or duties. Europe (2022–present) is described as an independent project journey and TRTT Voyage development, not unverified salaried employment.
+- **Portfolio wording:** “Portfolio is the Proof — Don't Just Read My CV. Explore My Work.”
+- **OS portfolio accuracy:** The reported 196-project OS portfolio is explicitly described as a mix of original projects, forks, adaptations, experiments and integrations. The count and authorship classifications remain subject to repository-by-repository verification; no claim that all were independently built from scratch.
+- **AI/AEO accuracy:** Diamond King is described as ChatGPT configuration through custom instructions, governance and workflows—not model-weight retraining. No unverified AEO rankings or search outcomes are claimed.
+- **GitHub target:** Public profile repository `TRTT-VOYAGE/abu-taher`; CV artifact `CV.md`; profile README receives a link to the CV.
+- **Feature branch:** `feature/abu-taher-verified-cv-20261130` for the CV and profile README; `feature/diamond-king-cv-memory-20261130` for this append-only memory and command-center HTML trace.
+- **Changed files planned:** `CV.md`, `README.md`, `Diamond King/memory/trtt_memory_log.md`, and `Diamond King/trttmagic.html`.
+- **Verification boundaries:** GitHub repository access and write permissions were confirmed. Branch-protection API reads returned 403 (Resource not accessible by integration), so branch protection is NOT VERIFIED. No default branch is modified. Qatar job title/duties, exact education credential, SEO outcome metrics, and full 196-project inventory remain NOT VERIFIED.
+- **External stages:** GitLab backup, Blogger draft and Telegram publication are outside this CV task and NOT TESTED.
+- **PR status at entry:** Feature branches created; file writes, read-back and PR creation to be recorded in the verification addendum.
