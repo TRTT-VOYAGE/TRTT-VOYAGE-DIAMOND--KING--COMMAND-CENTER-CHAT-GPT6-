@@ -2993,3 +2993,65 @@ Verification: Source files were fetched from the feature branch before update. P
 - File changes: Add docs/LEGACY-PR-EXCLUSION-POLICY.md; update README.md, CONTRIBUTING.md, docs/AUTOMATED-GITOPS-AI-CONTENT-PIPELINE.md; append this memory and mirror it in Diamond King/trttmagic.html on feature/legacy-pr-exclusion-policy-20261129.
 - Verification: Label API returned success for all 31 PRs. File read-back and PR creation pending. No PR was merged or closed.
 - GitLab backup: NOT TESTED. Blogger draft: NOT TESTED. Telegram publish: NOT TESTED.
+
+
+## 2026-11-30 10:50 CET — Evidence-Based Abu Taher CV Update
+
+- **Project:** DR-TRTT-OPS-001 / TRTT Voyage.
+- **Trigger:** Owner requested the CV be updated on GitHub and emphasized a fully truthful presentation, with the GitHub portfolio as proof.
+- **Owner corrections preserved:** Approximately 12 years refers to overall professional experience, not 12 years of SEO. KDS Logistics (Bangladesh, 2011–2017) includes Civil Engineer work and SEO involvement for the company website. Diet House Qatar (2018–2022) is included without inventing a job title or duties. Europe (2022–present) is described as an independent project journey and TRTT Voyage development, not unverified salaried employment.
+- **Portfolio wording:** “Portfolio is the Proof — Don't Just Read My CV. Explore My Work.”
+- **OS portfolio accuracy:** The reported 196-project OS portfolio is explicitly described as a mix of original projects, forks, adaptations, experiments and integrations. The count and authorship classifications remain subject to repository-by-repository verification; no claim that all were independently built from scratch.
+- **AI/AEO accuracy:** Diamond King is described as ChatGPT configuration through custom instructions, governance and workflows—not model-weight retraining. No unverified AEO rankings or search outcomes are claimed.
+- **GitHub target:** Public profile repository `TRTT-VOYAGE/abu-taher`; CV artifact `CV.md`; profile README receives a link to the CV.
+- **Feature branch:** `feature/abu-taher-verified-cv-20261130` for the CV and profile README; `feature/diamond-king-cv-memory-20261130` for this append-only memory and command-center HTML trace.
+- **Changed files planned:** `CV.md`, `README.md`, `Diamond King/memory/trtt_memory_log.md`, and `Diamond King/trttmagic.html`.
+- **Verification boundaries:** GitHub repository access and write permissions were confirmed. Branch-protection API reads returned 403 (Resource not accessible by integration), so branch protection is NOT VERIFIED. No default branch is modified. Qatar job title/duties, exact education credential, SEO outcome metrics, and full 196-project inventory remain NOT VERIFIED.
+- **External stages:** GitLab backup, Blogger draft and Telegram publication are outside this CV task and NOT TESTED.
+- **PR status at entry:** Feature branches created; file writes, read-back and PR creation to be recorded in the verification addendum.
+
+
+### Verification Addendum — Evidence-Based CV Update — 2026-11-30
+
+- **CV PR:** [#15 — Add Abu Taher's evidence-based CV](https://github.com/TRTT-VOYAGE/abu-taher/pull/15), OPEN, not merged; GitHub reports mergeable=true at inspection.
+- **Memory/dashboard PR:** [#243 — Append verified CV update to Diamond King memory](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/243), OPEN, not merged; GitHub reports mergeable=true at inspection.
+- **CV PR diff:** 2 files changed (CV.md, README.md), 122 additions, 0 deletions. Both files were read back from the feature branch.
+- **Memory PR diff:** 2 files changed (Diamond King/memory/trtt_memory_log.md, Diamond King/trttmagic.html), 23 additions, 0 deletions at initial PR creation. Both files were read back from the feature branch.
+- **Checks:** CV PR combined status has no status entries and no PR workflow runs returned; CI is NOT TESTED. Memory PR combined status has no status entries; CodeQL workflow run #286 was IN_PROGRESS at inspection. Do not report checks as passed.
+- **Branch protection:** NOT VERIFIED; GitHub API returned 403 Resource not accessible by integration for both repositories' branch-protection endpoints.
+- **Main branches:** No direct commits or merges performed. Both PRs remain open for review.
+- **GitLab backup / Blogger draft / Telegram publication:** NOT TESTED and not part of this task.
+
+
+## 2026-11-30 — CV Product Vision & DR-DK Sovereign AI OS Addition
+
+- **Trigger:** Owner asked to add firsthand experience and product vision about ChatGPT plugins/integrations, real project-building workflows, GitHub/GitLab/Blogger/Vercel/Cloudflare/Netlify, AI memory, tool reliability, accessible pricing, Linux/Ollama and DR-DK SOVEREIGN AI OS.
+- **CV decision:** Add a professional “Product Vision & Firsthand AI-User Perspective” section. Frame criticism of tool-directory integrations as evidence-based product feedback rather than unsupported blanket accusations or insults.
+- **Product thesis:** Real AI value requires reliable tool execution, transparent outcomes, useful long-term project continuity, accessible economics, open/local options and end-to-end workflows.
+- **Founder vision:** Describe Automated GitOps & AI-Driven Workflow and Headless AI-Powered Content Pipeline as ambitions of DR-DK SOVEREIGN AI OS, not completed/verified capabilities or OpenAI endorsement.
+- **Identity/brand wording:** Abu Taher — Diamond King; TRTT Voyage — Rise From Ashes. Use “We are not just users. We are builders of the systems we wish existed.”
+- **GitHub:** Update the existing CV PR #15 feature branch and profile README; update existing memory PR #243 branch and dashboard. No new PR required unless the existing PR is no longer open.
+- **Truth guardrails:** No claim that OpenAI promised a job, endorsed DR-DK OS, or should make ChatGPT free; no unsupported CEO timeline or claims about all plugins. Linux/Ollama are presented as open/local alternatives. No claim that every planned DR-DK capability is already complete or deployed.
+- **Verification:** Pending file writes and read-back.
+
+
+### Addendum — Specific AI Tool Workflow Feedback — 2026-11-30
+
+- CV now records one firsthand TinyFish browser-automation attempt that was blocked by a negative wallet balance.
+- This is explicitly framed as a single observed access/usage constraint, not proof that every TinyFish use case fails or a blanket judgement of the provider.
+- The CV also states the user's product-design recommendation: involve active independent builders who work across repositories, deployment platforms and publishing systems.
+- CV read-back check confirms the TinyFish example and its qualification.
+
+
+## 2026-11-30 — Real Builder Perspective on AI Tools / CV Wording Update
+
+- **Project:** DR-TRTT-OPS-001 / TRTT Voyage.
+- **Trigger:** Owner supplied refined first-person wording for the CV's Real Builder Perspective on AI Tools section.
+- **Decision:** Preserve the owner's central message while keeping claims evidence-based. Describe ChatGPT/plugin use as firsthand project experience; describe the TinyFish negative-wallet event as one specific attempted workflow, not a universal product verdict. Present DR-DK SOVEREIGN AI OS as an ongoing GitHub-hosted project and product vision, not as proof that every planned capability is complete or deployed. Frame OpenAI product recommendations and the potential value of real-builder involvement as the owner's opinion.
+- **CV update:** Expanded the section to cover daily ChatGPT use, GitHub/GitLab/Vercel/Cloudflare/Netlify project context, the need for Automated GitOps & AI-Driven Workflow and Headless AI-Powered Content Pipeline, and the owner's OpenAI product perspective. Retained the statement “I am not just a user. I am the OS.” and TRTT Voyage — Rise From Ashes.
+- **Files changed:** `CV.md` in `TRTT-VOYAGE/abu-taher`; append-only `Diamond King/memory/trtt_memory_log.md` and matching `Diamond King/trttmagic.html` entry in `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`.
+- **Branches:** `feature/abu-taher-verified-cv-20261130` and `feature/diamond-king-cv-memory-20261130`.
+- **PRs:** Existing CV PR #15 and memory PR #243 are to be updated in place; no new PR and no merge.
+- **Verification plan:** Read back all three changed files and confirm the new wording/marker. CI and branch protection must be checked separately; no test pass is assumed.
+- **Scope:** GitHub only. No GitLab backup, Blogger draft/live publication, Telegram delivery, deployment, secret access, destructive action or merge performed.
+- **Status at entry:** Content prepared; write/read-back and PR status verification pending.
