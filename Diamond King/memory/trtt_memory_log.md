@@ -4263,3 +4263,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - GitHub confirmed `merged: true`; merge commit: `dc083c5c89e6590b4b75cbf3bbf440ffa62eaa9d`.
 - This corrects the earlier point-in-time status that CI was still in progress; the earlier history is preserved.
 - Marker: `dependabot-pr2-ci-merge-correction-20261201`
+
+
+### Additive correction — Thinking Room Dependabot PR #2 — 2026-12-01
+
+- A second new Dependabot security-update PR appeared after the previous snapshot: [THINKING-ROOM---TRTT-VOYAGE #2](https://github.com/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE/pull/2).
+- GitHub Actions `Build static Next.js site` completed with conclusion `success`.
+- After successful CI, it was squash-merged with expected head SHA `f6389c1ff691698421c0e453fd1b630ecc553c2f`.
+- GitHub confirmed `merged: true`; merge commit: `c7d1c7f3716d9f7a37b3bb5c7e85633a6114fcf5`.
+- Marker: `thinking-room-dependabot-pr2-merge-correction-20261201`
