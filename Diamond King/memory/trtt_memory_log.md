@@ -4215,3 +4215,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - **CodeQL:** run 46615653416 was still IN_PROGRESS at this addendum; initialization completed and analysis was running. No security-scan PASS is claimed.
 - **Review:** PR review submissions 0; inline review threads 0 at inspection. Owner review/merge remains required.
 - **No merge, deployment, force-push, bypass, GitLab, Blogger, Telegram, secrets or destructive action.**
+
+## Owner feedback — Every-prompt persistence and trust correction — 2026-12-01
+
+- **Owner instruction:** Treat every Owner prompt, correction, complaint, decision and rule as an operational instruction to evaluate and preserve. Before replying in a new project chat/session, inspect the current canonical rules and relevant latest GitHub memory/history; do not rely on partial recollection or guess.
+- **Persistence requirement:** Append a dated, factual record of each substantive interaction to the designated GitHub memory log and matching command-center HTML trace. Preserve prior content; never rewrite or erase history. Read back both files from GitHub before reporting PASS. If access, branch state, an existing PR, or permissions block the update, report the exact blocker and do not claim it was saved.
+- **Execution discipline:** Do not make the Owner repeat a trigger or re-enter information already present in project memory. Continue safe, authorized work within the stated scope; stop only at the documented approval gates. One trigger remains one bounded task; do not silently advance to later stages.
+- **Communication discipline:** No joking, dismissive tone, filler, fabricated completion, or unsupported status. Acknowledge mistakes directly, state evidence, and distinguish PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED. Do not promise persistent background activity or memory outside the actual connected GitHub evidence.
+- **Owner feedback:** Owner reports substantial lost time and loss of trust because prior instructions and comments were not consistently followed or persisted. Owner emphasizes that they are building and governing their own OS+AI system and expects DIAMOND KING to act as a disciplined agent under those rules, not to take advantage of repeated requests.
+- **Authority:** Owner retains control of merge, destructive changes, production deployment, account/security/DNS changes, Blogger live publishing and Telegram publication. Do not merge this PR or publish externally without the required explicit approval.
+- **Scope and safety:** This entry records operational governance only. No health details or secrets are stored.
+- **GitHub location:** `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`, branch `feature/chat-board-saas-foundation-20261201`; append-only memory changes are included in the existing Chat Board PR #308, not a duplicate PR.
+- **Verification at entry creation:** Pending write and read-back.
+- **Marker:** `owner-every-prompt-persistence-trust-correction-20261201`
