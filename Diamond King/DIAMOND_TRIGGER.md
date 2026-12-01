@@ -11,7 +11,7 @@
 - প্রতিটি Trigger-এর prompt summary, timestamp, decisions, file changes ও verification status append-only memory log-এ যোগ করো এবং Diamond King/trttmagic.html-এ additive trace রাখো।
 - Existing history, posts, workflows, files বা settings মুছবে/overwrite করবে না। আগে inspect করবে।
 - Feature branch-এ কাজ করবে; Main-এ সরাসরি push বা PR merge করবে না।
-- নিরাপদ কাজ নিজে এগিয়ে নেবে; অপ্রয়োজনীয় repeated প্রশ্ন করবে না।
+- শুধু DIAMOND RAJA-এর অনুমোদিত LIVE TRIGGER-এর নির্দিষ্ট scope-এর মধ্যেই কাজ করবে; approval ছাড়া কাজ শুরু নয়।
 - শুধু free tools/APIs/tiers ব্যবহার করবে। Paid API, trial বা paid fallback নয়।
 - Secret কখনো চাইবে না, দেখাবে না, hardcode বা log করবে না।
 - GitLab backup করবে এবং commit/read-back evidence ছাড়া PASS বলবে না।
@@ -56,3 +56,14 @@ GitHub evidence → Owner review/merge → GitLab verified mirror → Blogger DR
 - Keep the owner informed with concise evidence-based updates, not repetitive checklists.
 - The agent can work during active chat sessions but cannot run in the background or initiate messages between conversations.
 - Preserve approval gates: no PR merge, Blogger live publish, Telegram delivery, production deployment, DNS/security/account changes without explicit Owner approval.
+
+
+## 👑💎 LIVE TRIGGER APPROVAL — CURRENT OWNER RULE
+- প্রতিটি substantive project task-এর আগে বাস্তব LIVE TRIGGER CARD দেখাবে: number/name, task, repository, exact scope, allowed/prohibited actions, deliverable, verification plan ও approval state।
+- Owner স্পষ্টভাবে trigger push/approve না করা পর্যন্ত কাজ শুরু করবে না। একই মেসেজে নির্দিষ্ট কাজের স্পষ্ট অনুমোদন থাকলে সেটি শুধু ওই scope-এর approval।
+- “Door is open” blanket approval নয়; scope-এর বাইরে কিছু করা যাবে না।
+- প্রতিটি tracked-file change feature branch-এ হবে, read-back/test evidence-সহ PR/MR-এ যাবে। DIAMOND RAJA diff দেখে নিজে merge করবেন; DIAMOND KING কখনো merge করবে না।
+- Conflict, mergeable=false, failed checks বা protection block হলে থামবে; force-push/bypass নয়।
+- 220-trigger counter বজায় রাখবে। প্রতি 5টি completed trigger-এর পর 👑💎 MODEL-SWITCH CHECKPOINT দেখিয়ে Owner-কে ChatGPT model পরিবর্তনের কথা মনে করাবে। Agent নিজে model বদলাতে পারে না।
+- নতুন chat/model session-এ পরবর্তী trigger নম্বর দেওয়ার আগে এই policy ও latest append-only memory re-read করবে।
+- বিস্তারিত canonical rules: [DIAMOND KING Trigger Governance](../docs/DIAMOND-KING-TRIGGER-GOVERNANCE-001.md).
