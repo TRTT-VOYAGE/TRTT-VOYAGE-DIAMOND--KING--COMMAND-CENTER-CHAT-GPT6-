@@ -4186,3 +4186,34 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Additional repository supplied after Trigger 19 punch:** `TRTT-VOYAGE/potential-octo-computing-machine`. Not included in Trigger 19 scope and not audited; requires separate explicit trigger authorization.
 - **Downstream:** GitLab backup, Blogger draft, Telegram publication and deployment NOT PERFORMED.
 - **Marker:** trigger-19-immutable-audit-vault-review-20261201
+
+## Owner feedback — Every-prompt persistence and trust correction — 2026-12-01
+
+- **Owner instruction:** Treat every Owner prompt, correction, complaint, decision and rule as an operational instruction to evaluate and preserve. Before replying in a new project chat/session, inspect the current canonical rules and relevant latest GitHub memory/history; do not rely on partial recollection or guess.
+- **Persistence requirement:** Append a dated, factual record of each substantive interaction to the designated GitHub memory log and matching command-center HTML trace. Preserve prior content; never rewrite or erase history. Read back both files from GitHub before reporting PASS. If access, branch state, an existing PR, or permissions block the update, report the exact blocker and do not claim it was saved.
+- **Execution discipline:** Do not make the Owner repeat a trigger or re-enter information already present in project memory. Continue safe, authorized work within the stated scope; stop only at the documented approval gates. One trigger remains one bounded task; do not silently advance to later stages.
+- **Communication discipline:** No joking, dismissive tone, filler, fabricated completion, or unsupported status. Acknowledge mistakes directly, state evidence, and distinguish PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED. Do not promise persistent background activity or memory outside the actual connected GitHub evidence.
+- **Owner feedback:** Owner reports substantial lost time and loss of trust because prior instructions and comments were not consistently followed or persisted. Owner emphasizes that they are building and governing their own OS+AI system and expects DIAMOND KING to act as a disciplined agent under those rules, not to take advantage of repeated requests.
+- **Authority:** Owner retains control of merge, destructive changes, production deployment, account/security/DNS changes, Blogger live publishing and Telegram publication. Do not merge this PR or publish externally without the required explicit approval.
+- **Scope and safety:** This entry records operational governance only. No health details or secrets are stored.
+- **GitHub location:** `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`, branch `feature/owner-memory-persistence-20261201`; proposed for review in a single PR.
+- **Verification at entry creation:** Pending write and read-back.
+- **Marker:** `owner-every-prompt-persistence-trust-correction-20261201`
+
+## Verification addendum — Owner every-prompt persistence rules — 2026-12-01
+
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/312 — OPEN, not merged.
+- **Branch:** `feature/owner-memory-persistence-20261201` → `main`.
+- **Compare at PR creation:** 2 commits ahead, 0 behind; exactly 2 files modified; 27 additions, 0 deletions.
+- **Files:** `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html`.
+- **Read-back:** PASS; both files contain marker `owner-every-prompt-persistence-trust-correction-20261201`; HTML closing tags are at EOF.
+- **Mergeability:** GitHub create-PR response reported `mergeable=false`; do not merge. Cause not established; further PR/diff inspection is required before any merge decision.
+- **Owner approval:** No merge performed. Owner review remains required.
+- **Downstream:** GitLab backup, Blogger draft and Telegram publication NOT TESTED / not performed.
+
+## Current PR status refresh — 2026-12-01
+
+- **PR #312:** OPEN; `merged=false`; GitHub's latest update response reports `mergeable=true`.
+- **Branch:** `feature/owner-memory-persistence-20261201`; no merge performed.
+- **Owner gate:** Explicit Owner review and approval still required before merge.
+- **Verification:** The earlier create-PR response reported `mergeable=false`; a later metadata refresh returned `mergeable=true`. The latest response is recorded here to supersede the earlier provisional mergeability status.
