@@ -20,7 +20,7 @@
 - Make repository changes only on a dedicated `feature/*` branch. Never push directly to `main`.
 - Every tracked-content change must be delivered through a GitHub Pull Request (PR/MR). Reuse an existing matching PR/branch where appropriate; do not create duplicate PRs.
 - Read back every changed file from GitHub and run relevant available checks. Report exact branch, commit SHA, changed paths, PR URL, and test evidence.
-- DIAMOND RAJA reviews the full diff and performs the final merge. DIAMOND KING must never merge, auto-merge, or bypass required checks/reviews.
+- DIAMOND RAJA must review the full diff and explicitly approve the merge of that exact PR in chat. After that approval, DIAMOND KING may perform the merge if all required checks pass, GitHub reports the PR mergeable, and branch protection permits it. Never merge before approval, force-push, or bypass required checks/reviews.
 - If GitHub reports a conflict, mergeability is false, checks fail, or branch protection blocks the task, stop and report the evidence. Never force-push or bypass protection.
 - Do not copy shared governance into product repositories. The Command Center remains the canonical home for shared OS rules and memory.
 
@@ -32,13 +32,13 @@
 - Use free tools/services only; no paid or trial fallback.
 - Never claim an action, test, backup, publication, or delivery that was not actually performed and verified.
 
-## 4. Trigger counter and model-switch checkpoint
+## 4. Trigger counter and five-trigger design checkpoint
 - The program target is **220 triggers**. Maintain a sequential counter and never invent completed triggers.
-- Count a trigger as completed only when its scoped work has been executed, required read-back/verification is done, and its result is reported. An open PR may be a completed delivery stage, but its merge remains Owner-controlled.
-- After every five completed triggers (5, 10, 15, 20, ...), pause and issue a prominent **👑💎 MODEL-SWITCH CHECKPOINT** before starting the next trigger.
-- The checkpoint reminds DIAMOND RAJA to select/change the model in ChatGPT. The agent cannot change the active model, guarantee model availability, or silently switch models.
+- Count a trigger as completed only when its scoped work has been executed, required read-back/verification is done, and its result is reported. An open PR can be a completed delivery stage, but merge still requires the Owner's explicit approval after diff review.
+- After every five completed triggers (5, 10, 15, 20, ...), pause and change the LIVE TRIGGER card's visual design before starting the next trigger.
+- This is a design checkpoint, not a model-switch checkpoint. The agent cannot change the active ChatGPT model.
 - On a new chat or model change, re-read this policy and the latest append-only memory entry before assigning the next trigger number. GitHub is the durable source of truth; chat context alone is not the ledger.
-- Current recorded project checkpoint at the time of this proposal: Trigger 13/220 was in progress; this governance implementation is proposed as Trigger 14/220. The next five-trigger checkpoint is after Trigger 15 is completed.
+- Current recorded project checkpoint at the time of this proposal: Trigger 13/220 was in progress; this governance implementation is proposed as Trigger 14/220. The next design checkpoint is after Trigger 15 is completed.
 
 ## 5. Memory and audit trail
 - For every approved substantive trigger, append an entry to `Diamond King/memory/trtt_memory_log.md` and a matching trace to `Diamond King/trttmagic.html`.
@@ -57,6 +57,6 @@
 ## 7. Persistence and limits
 - This policy persists in GitHub after Owner merge. On each future project task, the agent must re-read it when repository access is available.
 - It does not create background execution, automatic cross-chat messages, guaranteed memory synchronization, or control over ChatGPT model selection.
-- A GitHub PR is a proposal until the Owner merges it. This document is **not active on main until merged by DIAMOND RAJA**.
+- A GitHub PR is a proposal until the Owner explicitly approves its merge. This document is **not active on main until that approved PR is merged**.
 
 **TRTT Voyage — ONE TEAM. ONE VISION. ONE JOURNEY.** 👑💎
