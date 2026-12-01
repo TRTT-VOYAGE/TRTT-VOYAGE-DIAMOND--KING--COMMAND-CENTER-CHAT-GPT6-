@@ -4210,3 +4210,10 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Mergeability:** GitHub create-PR response reported `mergeable=false`; do not merge. Cause not established; further PR/diff inspection is required before any merge decision.
 - **Owner approval:** No merge performed. Owner review remains required.
 - **Downstream:** GitLab backup, Blogger draft and Telegram publication NOT TESTED / not performed.
+
+## Current PR status refresh — 2026-12-01
+
+- **PR #312:** OPEN; `merged=false`; GitHub's latest update response reports `mergeable=true`.
+- **Branch:** `feature/owner-memory-persistence-20261201`; no merge performed.
+- **Owner gate:** Explicit Owner review and approval still required before merge.
+- **Verification:** The earlier create-PR response reported `mergeable=false`; a later metadata refresh returned `mergeable=true`. The latest response is recorded here to supersede the earlier provisional mergeability status.
