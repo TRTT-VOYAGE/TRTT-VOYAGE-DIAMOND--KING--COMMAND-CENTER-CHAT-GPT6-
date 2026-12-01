@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Diamond Horizon</title>
+  <desc id="desc">A diamond mark in TRTT Voyage pink, gold and cyan on Royal Midnight.</desc>
+  <rect width="160" height="160" rx="28" fill="#11152D"/>
+  <path d="M80 17 137 80 80 143 23 80Z" fill="none" stroke="#D6A542" stroke-width="3"/>
+  <path d="M80 36 119 80 80 124 41 80Z" fill="#E98BAF" fill-opacity=".16" stroke="#E98BAF" stroke-width="3"/>
+  <path d="M80 36 80 124M41 80H119" stroke="#67E8F9" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="80" cy="80" r="8" fill="#D6A542"/>
+</svg>
