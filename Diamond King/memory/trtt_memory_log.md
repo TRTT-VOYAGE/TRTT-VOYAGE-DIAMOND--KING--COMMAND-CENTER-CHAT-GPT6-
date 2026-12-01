@@ -4121,3 +4121,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - Merge actions in this audit: NONE. No currently open PR met the combined requirements of correct central architecture, no conflict, and verified passing checks. No PR was force-merged, closed, or deleted.
 - GitLab, Blogger, Telegram, production deployment, browser/mobile rendering: NOT TESTED.
 - Marker: open-pr-audit-merge-readiness-20261130
+
+
+## 2026-12-01 — DIAMOND KING LIVE TRIGGER GOVERNANCE (Trigger 14/220)
+- **Owner instruction:** Establish a durable approval-first LIVE TRIGGER process; the Owner reviews and merges every GitHub PR; after each five completed triggers, pause for a model-switch checkpoint.
+- **Decision:** One approved trigger = one bounded task. Present a complete trigger card before work; explicit approval authorizes only its stated scope. No generic activation grants blanket authority. The Owner alone merges PRs.
+- **Model checkpoint:** At 5, 10, 15, 20, ... completed triggers, pause and remind the Owner to select/change the ChatGPT model. The agent cannot change the active model.
+- **Repository:** TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-
+- **Branch:** `feature/diamond-trigger-governance-20261201` (created from `main` after inspecting repository metadata, current tree, relevant governance files, and open PRs).
+- **Files proposed:** `docs/DIAMOND-KING-TRIGGER-GOVERNANCE-001.md`, `Diamond King/DIAMOND_TRIGGER.md`, `AGENTS.md`, `docs/CENTRAL-OS-OPERATING-POLICY-001.md`, `Diamond King/memory/trtt_memory_log.md`, `Diamond King/trttmagic.html`.
+- **Verification at append time:** Existing rule files and current blob SHAs inspected; full post-write read-back and PR checks pending.
+- **PR:** Pending creation; no merge performed. Owner retains final review/merge.
+- **No action:** No GitLab backup, Blogger draft/publication, Telegram delivery, deployment, DNS/security/account change, or secret access.
+- **Marker:** diamond-trigger-governance-20261201
