@@ -1,0 +1,171 @@
+name: Verified Commit Writer
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch_name:
+        description: Existing feature/* branch to update (main is never allowed)
+        required: true
+        type: string
+      commit_message:
+        description: Commit headline
+        required: true
+        type: string
+      changes_json:
+        description: JSON array of { "path": "relative/file", "content": "full UTF-8 file content" } objects; maximum 10 files
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  signed-commit:
+    name: Create GitHub-signed commit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate requested branch and file changes
+        id: validate
+        shell: bash
+        env:
+          BRANCH_NAME: ${{ inputs.branch_name }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+          CHANGES_JSON: ${{ inputs.changes_json }}
+        run: |
+          set -euo pipefail
+
+          if [[ ! "$BRANCH_NAME" =~ ^feature/[A-Za-z0-9._/-]+$ ]]; then
+            echo "Only existing feature/* branches are allowed." >&2
+            exit 1
+          fi
+          if [[ -z "${COMMIT_MESSAGE//[[:space:]]/}" ]]; then
+            echo "Commit message cannot be empty." >&2
+            exit 1
+          fi
+
+          printf '%s' "$CHANGES_JSON" > "$RUNNER_TEMP/changes.json"
+
+          jq -e '
+            type == "array" and length >= 1 and length <= 10 and
+            all(.[];
+              type == "object" and
+              (.path | type == "string" and length > 0) and
+              (.content | type == "string") and
+              (.path | startswith("/") | not) and
+              (.path | contains("..") | not) and
+              (.path | startswith(".git/") | not) and
+              (.path | startswith(".github/workflows/") | not)
+            )
+          ' "$RUNNER_TEMP/changes.json" >/dev/null
+
+          duplicate_count="$(jq '[.[].path] | length - (unique | length)' "$RUNNER_TEMP/changes.json")"
+          if [[ "$duplicate_count" != "0" ]]; then
+            echo "Duplicate file paths are not allowed." >&2
+            exit 1
+          fi
+
+          jq -c '[.[] | {path: .path, contents: (.content | @base64)}]' \
+            "$RUNNER_TEMP/changes.json" > "$RUNNER_TEMP/additions.json"
+
+      - name: Create a GitHub-signed commit with GraphQL
+        id: commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          BRANCH_NAME: ${{ inputs.branch_name }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
+        run: |
+          set -euo pipefail
+
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+
+          HEAD_QUERY='query($owner: String!, $name: String!, $qualifiedName: String!) {
+            repository(owner: $owner, name: $name) {
+              ref(qualifiedName: $qualifiedName) {
+                target { oid }
+              }
+            }
+          }'
+
+          head_payload="$(jq -n \
+            --arg query "$HEAD_QUERY" \
+            --arg owner "$OWNER" \
+            --arg name "$REPO" \
+            --arg qualifiedName "refs/heads/$BRANCH_NAME" \
+            '{query: $query, variables: {owner: $owner, name: $name, qualifiedName: $qualifiedName}}')"
+
+          head_response="$(curl --fail-with-body --silent --show-error \
+            https://api.github.com/graphql \
+            -H "Authorization: bearer $GH_TOKEN" \
+            -H "Content-Type: application/json" \
+            --data "$head_payload")"
+
+          if ! jq -e '(.errors == null or (.errors | length == 0)) and (.data.repository.ref.target.oid | type == "string")' \
+            <<< "$head_response" >/dev/null; then
+            echo "Could not resolve the requested feature branch head." >&2
+            exit 1
+          fi
+          EXPECTED_HEAD="$(jq -er '.data.repository.ref.target.oid' <<< "$head_response")"
+
+          MUTATION='mutation($input: CreateCommitOnBranchInput!) {
+            createCommitOnBranch(input: $input) {
+              commit {
+                oid
+                url
+                signature { isValid state }
+              }
+            }
+          }'
+
+          ADDITIONS="$(cat "$RUNNER_TEMP/additions.json")"
+          payload="$(jq -n \
+            --arg query "$MUTATION" \
+            --arg repository "$GITHUB_REPOSITORY" \
+            --arg branchName "$BRANCH_NAME" \
+            --arg expectedHeadOid "$EXPECTED_HEAD" \
+            --arg headline "$COMMIT_MESSAGE" \
+            --argjson additions "$ADDITIONS" \
+            '{
+              query: $query,
+              variables: {
+                input: {
+                  branch: {
+                    repositoryNameWithOwner: $repository,
+                    branchName: $branchName
+                  },
+                  expectedHeadOid: $expectedHeadOid,
+                  message: {headline: $headline},
+                  fileChanges: {additions: $additions}
+                }
+              }
+            }')"
+
+          response="$(curl --fail-with-body --silent --show-error \
+            https://api.github.com/graphql \
+            -H "Authorization: bearer $GH_TOKEN" \
+            -H "Content-Type: application/json" \
+            --data "$payload")"
+
+          if ! jq -e '(.errors == null or (.errors | length == 0)) and (.data.createCommitOnBranch.commit.oid | type == "string")' \
+            <<< "$response" >/dev/null; then
+            echo "GitHub GraphQL did not create the commit; inspect the workflow log." >&2
+            exit 1
+          fi
+
+          if ! jq -e '.data.createCommitOnBranch.commit.signature.isValid == true' \
+            <<< "$response" >/dev/null; then
+            echo "Commit was created but GitHub did not report a valid signature; failing closed." >&2
+            exit 1
+          fi
+
+          COMMIT_SHA="$(jq -er '.data.createCommitOnBranch.commit.oid' <<< "$response")"
+          COMMIT_URL="$(jq -er '.data.createCommitOnBranch.commit.url' <<< "$response")"
+          {
+            echo "commit_sha=$COMMIT_SHA"
+            echo "commit_url=$COMMIT_URL"
+            echo "signature_valid=true"
+          } >> "$GITHUB_OUTPUT"
+
+          echo "GitHub reports a valid commit signature for $COMMIT_SHA"
