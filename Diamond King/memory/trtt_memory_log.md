@@ -4186,3 +4186,9 @@ Verification: Source files were fetched from the feature branch before update. P
 - Build/runtime/browser/security/market validation: NOT TESTED. No claim of full application build or product readiness.
 - No merge, deployment, GitLab backup, Blogger, Telegram, production, DNS/security/account changes, or secret access.
 - Owner review and explicit merge approval remain required.
+
+
+## Trigger 20 — CI scope clarification (2026-12-01)
+- Correction to the preceding verification note: CodeQL run #415 SUCCESS was associated with the earlier PR head 536d2d20358dd6b8334804c924a60aa24b68b2b8, before the two append-only memory/HTML verification commits.
+- The current PR head after those commits has no workflow run returned by the PR-commit workflow lookup. Therefore CI on the current head is NOT VERIFIED; do not describe CodeQL as passing on the current head.
+- Current PR #291 remains OPEN and draft; owner review/merge approval is required.
