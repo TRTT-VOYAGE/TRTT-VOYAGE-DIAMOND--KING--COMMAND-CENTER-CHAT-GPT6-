@@ -45,18 +45,3 @@ GitHub is the durable source of truth. This registry stores links, roles, routin
 ## Scope boundary
 
 Current project operating scope is GitHub only. Do not run GitLab backup, Blogger import/publish, Telegram distribution, production deployment, DNS or account/security changes unless a separate applicable Owner trigger authorizes that operation.
-
-
----
-
-## Expanded public GitHub discovery index — 2026-12-01
-
-The six-repository core portfolio above remains the curated operational map. The expanded public repository discovery snapshot is maintained separately:
-
-- [Human-readable public repository index](TRTT-GITHUB-PUBLIC-REPOSITORY-INDEX-2026-12-01.md)
-- [Machine-readable public repository registry](../data/trtt-github-public-repository-registry-2026-12-01.json)
-- [Blogger-ready portfolio HTML draft](../blogger-drafts/trtt-voyage-github-portfolio-2026-12-01.html)
-
-GitHub discovery found 213 repositories under the authenticated `TRTT-VOYAGE` user account (206 public, 7 private) and 8 additional public repositories owned by the `Trttvoyage` organization. The public index contains 214 unique public links; private repositories are excluded.
-
-This is a navigation index, not an automation allowlist or permission grant. Repository ownership is not proof of original authorship; fork/upstream attribution was not verified for every entry. The 100-SaaS ambition is a future roadmap target, not an existing product count. Search-engine crawling/indexing/ranking are not guaranteed.
