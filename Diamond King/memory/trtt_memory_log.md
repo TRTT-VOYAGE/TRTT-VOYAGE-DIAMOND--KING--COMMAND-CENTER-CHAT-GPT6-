@@ -4254,3 +4254,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Memory branch:** `feature/org-open-pr-merge-audit-20261201`, created from Command Center main `77161609e56997457600c9aa125a2dbd5fe1ddd1`. This append-only record and matching HTML trace are proposed via a PR; they are not yet merged into main.
 - **Owner action:** Review the remaining conflicted/draft PRs and allow CI to finish on Dependabot #2; no automated conflict resolution or deployment was performed.
 - **Marker:** `org-open-pr-merge-audit-20261201`
+
+
+### Additive correction — Dependabot CI and merge outcome — 2026-12-01
+
+- Dependabot PR [Mobile-GitHub-Trigger-Console #2](https://github.com/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console/pull/2) completed its GitHub Actions run `Build static Next.js site` with conclusion `success`.
+- After successful CI, the Owner's “All” instruction was applied to this newly surfaced OPEN PR. It was squash-merged with expected head SHA `1f0ca196ac5692d1e1e110b850c111a7ce79a143`.
+- GitHub confirmed `merged: true`; merge commit: `dc083c5c89e6590b4b75cbf3bbf440ffa62eaa9d`.
+- This corrects the earlier point-in-time status that CI was still in progress; the earlier history is preserved.
+- Marker: `dependabot-pr2-ci-merge-correction-20261201`
