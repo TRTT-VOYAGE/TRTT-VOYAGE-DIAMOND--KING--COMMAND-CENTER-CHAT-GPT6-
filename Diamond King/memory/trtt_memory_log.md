@@ -4223,3 +4223,34 @@ Verification: Source files were fetched from the feature branch before update. P
 - **No downstream action:** No GitLab backup, Blogger draft/live publication, Telegram send, merge, production deployment, external storage integration, DNS/security/account change or secret access.
 - **Owner action:** Review product PR #1 and approve merge only when satisfied. No other trigger stage is authorized by this BUILD.
 - **Marker:** `trigger-1-immutable-vault-build-20261201`
+
+
+## Organization-wide OPEN PR merge instruction — 2026-12-01
+
+- **Owner instruction:** The Owner explicitly said “All” in response to the request to merge all OPEN pull requests in the verified `TRTT-VOYAGE` GitHub organization.
+- **Scope snapshot:** Initial organization search returned 28 OPEN PRs. During execution, a new Dependabot security-update PR #2 appeared in `TRTT-VOYAGE/Mobile-GitHub-Trigger-Console`, so the post-merge search returned 12 OPEN PRs. Search results are a live snapshot and may change as automation creates PRs.
+- **Successful merges:** 17 PRs were squash-merged with expected head SHA guards. GitHub returned `merged: true` for each:
+  1. [THINKING-ROOM---TRTT-VOYAGE #1](https://github.com/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE/pull/1) — `855c791f1f43dd4a6447583b79dee62338c05a8a`
+  2. [Mobile-GitHub-Trigger-Console #1](https://github.com/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console/pull/1) — `8b5b6ab3d37e7f0f16cf48a41a90b4e4e292af59`
+  3. [TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE #1](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE/pull/1) — `157940bf300515bceae30e2fd8fc34503567e3d7`
+  4. [TRTT-VOYAGE-ASHES-FALL-KING #3](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ASHES-FALL-KING/pull/3) — `7a5a2ea09911dab142c7692c84eee025511c30d0`
+  5. [TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT #7](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT/pull/7) — `e658ca9bc05b6b5b480eb4c9f351f9163f28c209`
+  6. [TRTT-VOYAGE-MUSE-GIFT #6](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-MUSE-GIFT/pull/6) — `b3b43831cd6808d9a0efdea3354f133369571c0c`
+  7. [AMAZON #3](https://github.com/TRTT-VOYAGE/AMAZON/pull/3) — `e67278565a01ad465185287c67f4ffc71a62439a`
+  8. [TRTT-VOYAGE-MUSE-DIARY #4](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-MUSE-DIARY/pull/4) — `d1cf6f5180f53760c7cbc9132fcd9ebcbd6cec22`
+  9. [TRTT-VOYAGE-FAMILY-PROJECT #4](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-FAMILY-PROJECT/pull/4) — `b5966f65b5eebd45d5450db86bf36740a43765a9`
+  10. [TRTT-VOYAGE-FREE-TOOLS #3](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-FREE-TOOLS/pull/3) — `11c0342e7e9576c089669922000d49812138888e`
+  11. [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER #12](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/pull/12) — `6403bbdb05e3c266b8579932fb29cbcfb5666aac`
+  12. [TRTT-VOYAGE-BLOGGER-BACK-UP #4](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP/pull/4) — `2c05b4d076ee3a17ad95940aa389a9c5531474ed`
+  13. [TRTT-VOYAGE-AFFILIATE-COMPASS #1](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS/pull/1) — `7db0119dde696df55f3f9f1c9118eaffdfde4114`
+  14. [Travelpayout #3](https://github.com/TRTT-VOYAGE/Travelpayout/pull/3) — `018a34c6b51e4843f19e89d745126fe5c946045c`
+  15. [TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO #5](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-RISE-FROM-ASHES-STUDIO/pull/5) — `47c3f54c193a87922704da0d7d22037ff21e293c`
+  16. [TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO #1](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO/pull/1) — `5567b937b87e4d45a5dba4443c7bd32b5dd316dc`
+  17. [TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML #4](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML/pull/4) — `9f13633756830b3fc0f86f2a1b52e5e0e6ae6117`
+- **Earlier merged work:** Product [Immutable-Audit-Trail-Changelog-Vault #1](https://github.com/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault/pull/1) was read back as merged at `e97b33e08e71f645a73e3daa41b785f4c6b27a5c`; Command Center memory [#295](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/295) was read back as merged at `5b445d2090762882a9e5eafe53d25649602ca18f`. Total verified merge API successes in this operation context: 19, including those two earlier PRs.
+- **Remaining blockers at final search:** 11 pre-existing PRs remained OPEN: Command Center #294, #292, #291, #290, #289, #288, #287, #286; TRTT-VOYAGE-NEWS-MY-FIRST-PROJECT #9 and #8; TRTT-VOYAGE-BLOGGER-BACK-UP #1. Reasons: #294/#292/#287/#286/#9/#8/#1 report dirty merge conflicts; #291/#290/#289/#288 are draft and dirty. NEWS PRs #8 and #9 share the same head SHA and same 29-file change set, so they are overlapping duplicate candidates; neither was force-merged. #294 is an older intake-only memory PR whose record is already included in merged #295; it remains conflicted and was not force-merged.
+- **New Dependabot PR:** [Mobile-GitHub-Trigger-Console #2](https://github.com/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console/pull/2) appeared during the operation, updating Next.js 15.5.7→15.5.29 and PostCSS 8.5.6→8.5.23. It is mergeable but merge state was unstable and the associated CI run was still in progress at last check; it was not merged pending completed successful checks.
+- **Safety:** No conflict was bypassed, no draft was force-merged, no branch protection was bypassed, no direct main write was made for this memory record, and no deployment, GitLab backup, Blogger publishing, Telegram sending, DNS/security/account change or secret access was performed.
+- **Memory branch:** `feature/org-open-pr-merge-audit-20261201`, created from Command Center main `77161609e56997457600c9aa125a2dbd5fe1ddd1`. This append-only record and matching HTML trace are proposed via a PR; they are not yet merged into main.
+- **Owner action:** Review the remaining conflicted/draft PRs and allow CI to finish on Dependabot #2; no automated conflict resolution or deployment was performed.
+- **Marker:** `org-open-pr-merge-audit-20261201`
