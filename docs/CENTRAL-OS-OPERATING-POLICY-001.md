@@ -89,3 +89,14 @@ This policy centralizes shared governance and supersedes older conflicting instr
 
 **TRTT Voyage — ONE TEAM. ONE VISION. ONE JOURNEY.**  
 **Marker:** drdk-central-os-policy-20261130
+
+
+## 10. Owner-issued LIVE TRIGGER and five-trigger model checkpoint
+- No substantive task starts without a real LIVE TRIGGER CARD showing number, task, repository, exact scope, allowed/prohibited actions, deliverable, verification plan, and approval state.
+- The Owner's explicit push/approval authorizes only the listed scope. A generic activation or “door is open” does not authorize unrelated work. If scope changes, obtain a revised approval.
+- One trigger equals one bounded task; do not silently continue to another trigger or downstream stage.
+- All tracked changes are made on feature branches and submitted through one appropriate PR. The Owner reviews the full diff and performs the merge. The agent never merges, auto-merges, force-pushes, or bypasses protection.
+- Maintain the sequential 220-trigger counter. After every five completed triggers (5, 10, 15, 20, ...), pause and prompt the Owner to switch the selected ChatGPT model before continuing. The agent cannot change the active model.
+- On each new chat/model session, re-read the canonical trigger policy and latest memory entry before assigning the next trigger.
+- Canonical details: [DIAMOND KING Trigger Governance](DIAMOND-KING-TRIGGER-GOVERNANCE-001.md).
+- This is a dated addendum; historical policy entries remain intact.
