@@ -42,7 +42,7 @@ Historical records must remain intact. A newer decision is recorded as a dated a
 - Do not propagate `.github/TRTT-SOVEREIGN-CORE.md` or equivalent duplicate governance files across the repository portfolio as a routine synchronization method.
 - Do not automatically create PRs in product repositories. A product-repository code change requires a clear task scope and must follow that repository's technical safety rules; do not use product PRs merely to distribute central rules.
 - No direct write to `main`, no force-push, no branch-protection bypass, and no automatic merge.
-- The Owner retains final merge authority for the central PR and any other protected change.
+- DIAMOND KING may merge a specific PR only after DIAMOND RAJA has reviewed its exact diff and explicitly approved that PR's merge in chat. Required checks, mergeability, and branch protections must be respected; no merge before approval and no bypass.
 - Existing PRs are not automatically merged, closed, or deleted by this policy. Preserve their state and history until separately reviewed.
 
 ## 5. Memory and merge evidence
@@ -72,7 +72,7 @@ Do not rewrite old entries. If a previous entry becomes stale, add a correction 
 - Never assume a secret exists because a workflow references its name.
 - Keep TRTT Voyage and FlightScoutPro credentials and workflows isolated.
 - Keep private family, health, contact, account, and recovery information out of public repositories.
-- Explicit Owner approval remains required for destructive changes, merges where not delegated, production deployment, live Blogger publication, Telegram publication, DNS, account/security/permission changes, billing, and legal commitments.
+- Explicit Owner approval remains required before every PR merge (after exact diff review), destructive change, production deployment, live Blogger publication, Telegram publication, DNS, account/security/permission change, billing, or legal commitment.
 - Preserve immutable files and historical records. Stop if a protected asset or unexpected state is encountered.
 
 ## 8. Reporting and verification
@@ -89,3 +89,15 @@ This policy centralizes shared governance and supersedes older conflicting instr
 
 **TRTT Voyage — ONE TEAM. ONE VISION. ONE JOURNEY.**  
 **Marker:** drdk-central-os-policy-20261130
+
+
+## 10. Owner-issued LIVE TRIGGER and five-trigger design checkpoint
+- No substantive task starts without a real LIVE TRIGGER CARD showing number, task, repository, exact scope, allowed/prohibited actions, deliverable, verification plan, and approval state.
+- The Owner's explicit push/approval authorizes only the listed scope. A generic activation or “door is open” does not authorize unrelated work. If scope changes, obtain a revised approval.
+- One trigger equals one bounded task; do not silently continue to another trigger or downstream stage.
+- All tracked changes are made on feature branches and submitted through one appropriate PR. DIAMOND KING may merge that exact PR only after the Owner reviews the diff and explicitly approves its merge in chat. Required checks and branch protections must pass; no force-push or bypass.
+- Maintain the sequential 220-trigger counter. After every five completed triggers (5, 10, 15, 20, ...), pause and change the LIVE TRIGGER card's visual design before continuing. This is a design checkpoint, not a model-switch checkpoint.
+- The agent cannot change the active ChatGPT model.
+- On each new chat/model session, re-read the canonical trigger policy and latest memory entry before assigning the next trigger.
+- Canonical details: [DIAMOND KING Trigger Governance](DIAMOND-KING-TRIGGER-GOVERNANCE-001.md).
+- This is a dated addendum; historical policy entries remain intact.
