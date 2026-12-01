@@ -266,8 +266,3 @@ Shared DR-DK / TRTT Voyage operating rules and cross-project memory are maintain
 - [Command Trace](Diamond%20King/trttmagic.html)
 
 Shared governance is batched in the Command Center; it is not copied into every repository through repeated PRs. Product-specific source code and technical evidence remain in their own repositories. Private Vault material remains private.
-
-
-## Diamond King Chat Board — first SaaS foundation
-
-The first local-first Chat Board foundation is under review on [feature branch](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/tree/feature/chat-board-saas-foundation-20261201). See [foundation scope and readiness](docs/CHAT-BOARD-SAAS-FOUNDATION-001.md) and [the app](apps/chat-board/index.html). This is not yet a production SaaS: AI provider, accounts, cloud storage, tenant isolation, billing and deployment are not implemented.
