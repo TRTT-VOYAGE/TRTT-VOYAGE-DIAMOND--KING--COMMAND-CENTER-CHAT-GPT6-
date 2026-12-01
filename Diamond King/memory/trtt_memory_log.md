@@ -4194,3 +4194,32 @@ Verification: Source files were fetched from the feature branch before update. P
 - **No action:** No merge, no existing PR closure/modification, no GitLab, Blogger, Telegram, deployment, DNS/security/account change or secret access.
 - **Owner action:** Review PR #293; do not merge until current-head checks finish and exact diff is reviewed.
 - **Marker:** trigger-21-pr293-submission-verification-20261201
+
+
+## Trigger 1 — BUILD intake — 2026-12-01 04:34 Europe/Rome (UTC+01:00)
+
+- **Project:** DR-TRTT-OPS-001.
+- **Owner trigger:** The Owner issued `TRIGGER 1 — BUILD` and requested that the required workflow be handled, with questions only for essential missing information or approval.
+- **Repository identity verification:** The authenticated GitHub account login is `TRTT-VOYAGE`; the canonical Command Center repository inspected is `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`, default branch `main`. Do not infer identity from older repository URLs or historical file text.
+- **Preflight:** Inspected the canonical memory log, command-center HTML, repository metadata, available branches and open pull requests. Current `main` head at intake: `7f5f1323dca95a5b72a58ff607b1f86d2089ca5c`. Existing open PRs include #292 and #293; neither was modified. Branch-protection read was denied by the GitHub integration (403), so protection configuration is NOT VERIFIED.
+- **Scope constraint:** The Owner has three separate software projects in hand: Evidence-Linked Decision Memory; AI Hallucination Fact Check Gatekeeper; Immutable Audit Trail Changelog Vault. They must remain separate. This BUILD trigger did not name which project or deliverable to build; no project was selected by inference.
+- **Action:** Recorded this intake as an append-only memory/command-center trace on a dedicated feature branch. No product code or existing PR was changed. Build execution is BLOCKED pending the Owner's selection of the one project/task.
+- **Files:** `Diamond King/memory/trtt_memory_log.md`; `Diamond King/trttmagic.html`.
+- **Verification boundary:** Files must be read back from the feature branch and PR metadata checked. No tests were run because no build target was specified. No merge, GitLab backup, Blogger draft/live publish, Telegram send, deployment, DNS/security/account change, or secret access.
+- **Owner action:** Select exactly one of the three named projects and specify the desired build outcome.
+
+
+## Trigger 1 — Immutable Audit Trail Changelog Vault build — 2026-12-01 04:42 Europe/Rome
+
+- **Owner selection:** The Owner explicitly selected only **Immutable Audit Trail Changelog Vault** for this BUILD. Evidence-Linked Decision Memory and AI Hallucination Fact Check Gatekeeper remain separate and untouched.
+- **Canonical product repository verified:** `TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault`, public, default branch `main`, repository ID `1478671792`. Initial main commit `d3dc3e5c5346e287ed7a4c4e8057f83d9d916e99`.
+- **Preflight:** Only `main` existed before work; no open or closed PRs, no issues, only `README.md` in the tree. Main branch protection flag was `false`. Existing source code/tests were absent.
+- **Build:** Created isolated MVP on `feature/trigger-1-immutable-audit-vault-mvp-20261201`: `vault.py` CLI (append/verify/export), SHA-256 chained JSONL events, six unit tests, README/security boundaries, `pyproject.toml`, read-only GitHub Actions CI for Python 3.11/3.12, and `.gitignore`.
+- **Security boundary:** MVP is tamper-evident, not WORM/independently immutable storage. A privileged full-file rewrite can recompute hashes. Single-writer only; external signed checkpoints, independent timestamping and retention lock are deferred. No legal/compliance certification claim.
+- **Tests:** Six local unit tests passed. GitHub Actions workflow run #2 (ID `46570270158`) completed SUCCESS for PR #1 head `c17f466965ac89463b35e05db8ecbf24161b6470`.
+- **PR:** [#1 — Build MVP: append-only tamper-evident audit vault](https://github.com/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault/pull/1), branch `feature/trigger-1-immutable-audit-vault-mvp-20261201`, head `c17f466965ac89463b35e05db8ecbf24161b6470`; OPEN, not merged.
+- **Read-back:** All six product files fetched from the feature branch. Product PR file list confirms six changed paths.
+- **Command Center trace:** This memory entry and HTML trace are being appended on `feature/trigger-1-immutable-vault-build-memory-20261201`; no direct main write.
+- **No downstream action:** No GitLab backup, Blogger draft/live publication, Telegram send, merge, production deployment, external storage integration, DNS/security/account change or secret access.
+- **Owner action:** Review product PR #1 and approve merge only when satisfied. No other trigger stage is authorized by this BUILD.
+- **Marker:** `trigger-1-immutable-vault-build-20261201`
