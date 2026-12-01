@@ -15,18 +15,21 @@ For a new task:
 4. Identify the exact requested outcome. Do not invent a task from a greeting, compliment, or general activation message.
 5. Use free tools and services only. Do not start trials, use paid APIs, or silently fall back to paid services.
 
-## 2. Short Trigger Format
-The Owner can keep future chat triggers short:
-```text
-Read AGENTS.md in Cocvghuj/trttvoyage-diamond-king-chatgpt-6 and execute Trigger: [TASK].
-```
-Replace `[TASK]` with one concrete outcome. If the Owner provides no distinct task, acknowledge the activation and ask only for the missing task; do not start unrelated work. A trigger authorizes routine, safe work within its stated scope, not protected actions below.
+## 2. Live Trigger and Owner Approval Gate
+Before any substantive project work:
+1. Present a real LIVE TRIGGER CARD with trigger number/name, exact task, repository, scope, allowed and prohibited operations, deliverable, verification plan, and approval state.
+2. Wait for DIAMOND RAJA to explicitly push/approve that trigger (for example, `👉 PUNCH TRIGGER 14/220`). An explicit instruction in the same message that authorizes the exact scoped operation counts as approval only for that operation.
+3. Do not treat greetings, “send trigger”, emojis, or a general “door is open” as permission for unrelated work.
+4. If the task scope changes, stop and obtain approval for the revised scope.
+5. On every new project chat/model session, re-read the canonical trigger governance and latest append-only memory before starting or assigning the next trigger number.
+
+A trigger authorizes one bounded task and its safe dependencies only. Do not silently execute the next trigger or downstream stages.
 
 ## 3. Execution Rules
 - Prefer GitHub as the source of truth for this command-center repository. Inspect before editing.
 - Work on a clearly named `feature/*` branch. Never commit directly to `main`.
 - Preserve existing files, posts, workflows, settings, and history. Prefer new files or additive dated entries. Never delete or silently replace historical content.
-- Create a GitHub PR with a clear summary and evidence. Never merge it; the Owner reviews and merges.
+- Create or update one GitHub PR for the scoped change with a clear summary and evidence. Never merge it; the Owner reviews the complete diff and merges.
 - After creating the GitHub PR, mirror the relevant branch, changed files, and memory trace to the designated GitLab project when access is available. Verify the GitLab branch and saved file contents. Report GitHub/GitLab history parity separately; do not claim full parity unless checked.
 - Read back every changed file from the remote repository after writing.
 - Run relevant available checks. Distinguish a successful file write from tests, deployment, runtime behavior, or publication.
@@ -92,3 +95,12 @@ Public TRTT content must be in English, fact-checked, and transparent. Include `
 - Repository links are references, not synchronization. Never claim ChatGPT Memory↔GitHub sync, GitLab backup, or disaster recovery unless the relevant operation and read-back/restore test have been verified.
 - **PR batching:** accumulate related safe changes on the existing pending feature branch and create one consolidated PR when the batch is ready. Do not create one PR per prompt or ask the Owner to merge intermediate batches. Never merge on the Owner's behalf.
 - See [the Multi-System Hub Architecture](docs/DIAMOND-KING-MULTI-SYSTEM-HUB-ARCHITECTURE-001.md) for the current system registry and verification status.
+
+
+## 11. Trigger Counter and Model-Switch Checkpoint
+- The program target is 220 sequential triggers. Never invent or skip completed trigger numbers.
+- Count a trigger as complete only after its scoped delivery, required read-back, verification, and report are complete. An open PR can count as a completed delivery stage; the Owner's merge remains separate.
+- After every five completed triggers (5, 10, 15, 20, ...), pause before the next trigger and show **👑💎 MODEL-SWITCH CHECKPOINT** so the Owner can change the selected ChatGPT model.
+- The agent cannot change the active ChatGPT model or guarantee that a model is available. The Owner performs the model selection.
+- Current proposal records Trigger 13/220 as in progress and this governance task as Trigger 14/220; next checkpoint follows completion of Trigger 15.
+- Canonical policy: [DIAMOND KING Trigger Governance](docs/DIAMOND-KING-TRIGGER-GOVERNANCE-001.md).
