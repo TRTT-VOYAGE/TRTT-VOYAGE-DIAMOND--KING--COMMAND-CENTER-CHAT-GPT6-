@@ -4199,3 +4199,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - **GitHub location:** `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`, branch `feature/owner-memory-persistence-20261201`; proposed for review in a single PR.
 - **Verification at entry creation:** Pending write and read-back.
 - **Marker:** `owner-every-prompt-persistence-trust-correction-20261201`
+
+## Verification addendum — Owner every-prompt persistence rules — 2026-12-01
+
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/312 — OPEN, not merged.
+- **Branch:** `feature/owner-memory-persistence-20261201` → `main`.
+- **Compare at PR creation:** 2 commits ahead, 0 behind; exactly 2 files modified; 27 additions, 0 deletions.
+- **Files:** `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html`.
+- **Read-back:** PASS; both files contain marker `owner-every-prompt-persistence-trust-correction-20261201`; HTML closing tags are at EOF.
+- **Mergeability:** GitHub create-PR response reported `mergeable=false`; do not merge. Cause not established; further PR/diff inspection is required before any merge decision.
+- **Owner approval:** No merge performed. Owner review remains required.
+- **Downstream:** GitLab backup, Blogger draft and Telegram publication NOT TESTED / not performed.
