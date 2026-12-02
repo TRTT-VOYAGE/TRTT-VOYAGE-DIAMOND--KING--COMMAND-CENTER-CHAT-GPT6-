@@ -4217,3 +4217,18 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Branch:** `feature/owner-memory-persistence-20261201`; no merge performed.
 - **Owner gate:** Explicit Owner review and approval still required before merge.
 - **Verification:** The earlier create-PR response reported `mergeable=false`; a later metadata refresh returned `mergeable=true`. The latest response is recorded here to supersede the earlier provisional mergeability status.
+
+
+## Current chat memory transfer — Command Center repository — 2026-12-02
+
+- **Project:** DR-TRTT-OPS-001.
+- **Owner request:** Transfer the durable memory from the current ChatGPT conversation into this canonical Command Center repository: `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`.
+- **Repository verification:** Public repository; owner `TRTT-VOYAGE`; default branch `main`; repository ID `1471727658`; Owner connection reported admin/push/maintain permissions. No direct write to `main`.
+- **Current chat decisions:** Owner wants relevant conversations and decisions involving Ashes King to be noted in durable memory, while avoiding spam or unnecessary messages. Record only information actually supplied in the conversation; do not imply access to Ashes King's private conversations or send messages on the Owner's behalf. Keep future notes factual, respectful and concise.
+- **Prior related delivery verified from the preceding conversation context:** In `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`, PR #220 recorded the prior chat reconciliation and the Ashes King conversation-recording instruction in both canonical memory files; its merge was reported with commit `b6b9ca942f8d761c7f727c8f7e5c4caab1243ce7`. This is a recorded cross-repository reference, not a claim that the other repository was modified by this task.
+- **Command Center PR history correction:** Existing PR #312 is CLOSED and MERGED (merge commit `12f52df751616cb0573f91959e32a9be3b6a6039`). Earlier stale memory text on this repository says it was open/not merged; this new entry records the verified correction without rewriting historical entries.
+- **Files updated in this task:** `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html`.
+- **Branch:** `feature/current-chat-memory-transfer-20261202` from main `2b9e412b238b717acfd2d424e6128fbfdb1fe5e7`.
+- **Scope limits:** No Ashes King contact, no other project repository changes, no merge, no deployment, no GitLab backup, no Blogger draft/live post, and no Telegram publication.
+- **Verification:** Append-only updates and remote read-back are required before reporting PASS. PR review/merge remains subject to Owner approval.
+- **Marker:** `current-chat-memory-transfer-command-center-20261202`
