@@ -4280,3 +4280,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - Product PR #255 remains OPEN, DRAFT, unmerged; last observed mergeable=true. Owner review/merge remains required.
 - Command Center memory PR #319 remains OPEN, DRAFT, unmerged; GitHub reported mergeable=false at creation. Cause not established; no merge.
 - **Marker:** \`video-studio-saas-api-final-ci-20261203\`
+
+
+## Product PR #255 merge-state read-back — 2026-12-03
+
+- A later GitHub refresh shows Video Studio PR #255 **CLOSED and MERGED**, with \`merged_at=2026-12-03T21:49:49Z\`. The connector did not return a merge commit SHA.
+- **No merge action was performed by the assistant:** no merge tool was called. The merge occurred externally after the prior status check; the actor is not established by the available response.
+- The five implementation files were fetched from the product repository's \`main\` branch and their blob SHAs match the feature-branch read-back: HTTP API server, PostgreSQL project service, both integration test files and SQL migration.
+- The merged increment contains 622 non-blank code lines by explicit file count: 348 implementation-module lines, 251 test lines and 23 SQL migration lines. README documentation is excluded. This is only this increment, not the whole product total; 500,000 lines remains unmet.
+- Product Factory CI run #246 passed on the merged PR head before merge: Video Studio 209/209, Issue Radar 5/5.
+- Production PostgreSQL execution, actual RLS isolation, identity provider, cloud storage/rendering, billing and deployment remain NOT TESTED / NOT CONNECTED.
+- **Marker:** \`video-studio-saas-api-pr255-merge-readback-20261203\`
