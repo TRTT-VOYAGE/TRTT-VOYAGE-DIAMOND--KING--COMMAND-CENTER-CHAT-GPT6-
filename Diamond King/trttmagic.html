@@ -2476,5 +2476,21 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Marker:</strong> <code>video-studio-saas-api-pr255-merge-readback-20261203</code></p>
 </section>
 
+
+<section id="video-studio-opaque-session-pr256-20261203" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-03 — Video Studio opaque identity-session increment</h2>
+<p><strong>Product PR #256:</strong> <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/256">OPEN, DRAFT, unmerged</a>. Feature branch <code>feature/video-studio-opaque-session-security-20261203</code>. No merge was attempted.</p>
+<ul>
+<li>Added 256-bit opaque bearer sessions; only SHA-256 token digests are persisted.</li>
+<li>Added create, authenticate, expiry, revoke, last-seen and one-time rotation lifecycle.</li>
+<li>Added parameterized PostgreSQL repository adapter with transactional rotation and migration <code>002_video_studio_sessions.sql</code>.</li>
+<li>Added contract tests and documented identity integration boundaries.</li>
+</ul>
+<p><strong>Code count:</strong> 415 non-blank code/SQL lines by read-back, excluding README. GitHub compare: 460 total additions across six files. The 600,000-line target is NOT MET.</p>
+<p><strong>Local tests:</strong> Node.js 22 session service tests 8/8 PASS. Product Factory CI #247 was IN PROGRESS at last check; Video Studio test step was still running. Fake-pool tests do not prove live PostgreSQL behavior.</p>
+<p><strong>NOT TESTED:</strong> live PostgreSQL migration, concurrent rotation races, OIDC/OAuth, MFA, password recovery, browser cookie/CSRF policy and production deployment.</p>
+<p><strong>Marker:</strong> <code>video-studio-opaque-session-pr256-20261203</code></p>
+</section>
+
 </body>
 </html>
