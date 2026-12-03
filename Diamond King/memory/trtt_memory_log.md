@@ -4304,3 +4304,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - Local Node.js 22 run: opaque session service tests **8/8 passed**. Product Factory CI run #247 was IN PROGRESS at last check; Video Studio test step was still running. PostgreSQL adapter tests use a fake pool and do not establish live database behavior.
 - Live PostgreSQL migration execution, concurrent rotation race testing, OIDC/OAuth provider integration, MFA, password/account recovery, browser cookie/CSRF policy and production deployment remain NOT TESTED.
 - **Marker:** `video-studio-opaque-session-pr256-20261203`
+
+
+## Diamond Command Center dashboard refresh — 2026-12-03
+
+- Owner supplied a legacy HTML dashboard draft and delegated implementation judgment.
+- Created a separate dashboard at `Diamond King/command-center.html` to avoid overwriting the existing `Diamond King/trttmagic.html` application (which is a 373 KB Smart Trip Packing Planner with its own UI and script).
+- Corrected canonical owner identity to ABU TAHER / DIAMOND RAJA and replaced stale Cocvghuj repository references with canonical TRTT-VOYAGE repository links.
+- Aligned displayed governance with current rules: GitHub-first, feature branches, append-only memory, owner review/merge, no automatic merge, and no unapproved deployment or paid infrastructure. Removed stale GitLab mirror, Blogger draft and Telegram workflow claims.
+- Dashboard records Video Studio PR #256 as OPEN/DRAFT/UNMERGED, CI #247 PASS, 415 nonblank code/SQL lines in that increment, and 600,000-line target NOT MET. It explicitly states the page is a status snapshot, not a live API feed.
+- New dashboard file commit: `110e03f8d7e8f9da5101fb02aef687ce993b0fe9`.
+- **Marker:** `diamond-command-center-dashboard-refresh-20261203`
