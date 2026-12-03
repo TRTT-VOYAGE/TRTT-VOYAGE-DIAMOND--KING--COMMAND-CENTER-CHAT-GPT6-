@@ -4258,3 +4258,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - Command Center memory PR #319: OPEN, DRAFT, not merged; GitHub reported mergeable=false at creation. Cause not established; no merge.
 - No production provider integrations, persistent SaaS database/RLS, cloud render service, identity provider, billing or deployment were enabled.
 - **Marker:** \`video-studio-saas-api-foundation-500k-20261203-verification-20261203\`
+
+
+## Video Studio PostgreSQL persistence increment — 2026-12-03
+
+- **Scope:** Continue the Owner-authorized 500,000 valid-code Video Studio SaaS build with a tenant-scoped PostgreSQL project persistence adapter, RLS migration and integration-contract tests.
+- **Product PR #255:** \`https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/255\`; current branch \`feature/video-studio-saas-api-foundation-20261203\`; head at entry \`f028ed8c56efcf2c313ff7b2bf2cc6ef10a264f2\`. PR OPEN, DRAFT, unmerged; mergeable=true at last check.
+- **New files:** \`products/trtt-video-studio/prototype/postgres-project-service.mjs\`, \`products/trtt-video-studio/tests/test-postgres-project-service.mjs\`, \`products/trtt-video-studio/migrations/001_video_studio_projects.sql\`. Updated HTTP API to require positive \`expectedRevision\` for PATCH (HTTP 428 if absent); updated README evidence.
+- **Implementation:** Injected PostgreSQL-compatible pool adapter uses per-operation transactions, transaction-local tenant context, parameterized SQL, explicit tenant predicates, revision compare-and-swap and unique-conflict mapping. Migration enables and forces RLS on the project table with tenant-context policy.
+- **Security boundary:** No PostgreSQL server/driver was provisioned or connected. Deployment role must be non-superuser and lack BYPASSRLS. GUC tenant context is defense-in-depth for a trusted app server, not protection against arbitrary SQL execution by a compromised database role. Real migration execution and cross-tenant DB isolation remain NOT TESTED.
+- **CI:** Product Factory run #245 on commit \`b3f2da7cf2503b0db6397e53a205f32db881f0ce\` **PASS**; Video Studio 209/209 and Issue Radar 5/5 passed. README evidence update produced run #246 on \`f028ed8c56efcf2c313ff7b2bf2cc6ef10a264f2\`, IN PROGRESS at entry time.
+- **PR handling:** A metadata/body refresh briefly returned PR #255 as non-draft; immediately converted it back to DRAFT. Latest observed state: OPEN, DRAFT, unmerged, mergeable=true. No merge or deployment.
+- **Marker:** \`video-studio-postgres-persistence-20261203\`
