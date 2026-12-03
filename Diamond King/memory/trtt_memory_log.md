@@ -4232,3 +4232,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Scope limits:** No Ashes King contact, no other project repository changes, no merge, no deployment, no GitLab backup, no Blogger draft/live post, and no Telegram publication.
 - **Verification:** Append-only updates and remote read-back are required before reporting PASS. PR review/merge remains subject to Owner approval.
 - **Marker:** `current-chat-memory-transfer-command-center-20261202`
+
+
+## Owner standing instruction reaffirmed — Follow both canonical repositories and persist memory — 2026-12-03
+
+- **Owner instruction:** For every relevant DR-DK project conversation, follow the current operating rules in both `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` and `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-`; refresh the source rules when repository access is available and preserve substantive owner instructions in durable memory.
+- **Rules inspected:** Read `docs/OWNER-DIRECTED-WORKER-EXECUTION-RULES.md`, `docs/TRTT-OWNER-ONLY-TRIGGER-OPERATING-MODE.md`, and `docs/DR-DK-GOVERNANCE-CORE-CONTRACTS-V1.md` in the Sovereign OS; read `docs/DIAMOND-KING-TRIGGER-GOVERNANCE-001.md` and `docs/WORKFLOW.md` in the Command Center.
+- **Canonical memory location:** Command Center remains the canonical home for shared OS rules and memory, as stated in its governance documentation. This update therefore records the instruction here and does not copy shared governance into the Sovereign OS.
+- **Execution requirements reaffirmed:** Owner-directed scope only; TRTT-VOYAGE-owned repositories only; inspect before editing; feature branch and PR for tracked changes; append-only memory; read back all changes; evidence-backed PASS/FAIL/NOT TESTED/NOT VERIFIED/BLOCKED reporting; no direct main writes, fabricated completion, duplicate PRs, or bypass of approval/security gates.
+- **Approval boundary:** This entry records a standing operating instruction. It does not authorize unrelated work, merge, deletion, force-push, production deployment, live publication, DNS/security/account changes, or secret handling.
+- **Branch:** `feature/owner-rules-memory-sync-20261203`, based on Command Center `main`.
+- **Verification:** Branch creation PASS. Memory/HTML write and read-back are to be verified before reporting completion. No merge performed.
+- **Marker:** `owner-rules-memory-sync-20261203`
