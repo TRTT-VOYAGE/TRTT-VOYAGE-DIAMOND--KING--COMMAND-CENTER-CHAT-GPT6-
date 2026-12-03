@@ -4291,3 +4291,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - Product Factory CI run #246 passed on the merged PR head before merge: Video Studio 209/209, Issue Radar 5/5.
 - Production PostgreSQL execution, actual RLS isolation, identity provider, cloud storage/rendering, billing and deployment remain NOT TESTED / NOT CONNECTED.
 - **Marker:** \`video-studio-saas-api-pr255-merge-readback-20261203\`
+
+
+## Video Studio opaque identity-session increment — 2026-12-03
+
+- Created product PR #256: https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/256
+- Feature branch: `feature/video-studio-opaque-session-security-20261203`; PR is OPEN, DRAFT, unmerged. GitHub initially reported mergeable=false; no merge was attempted.
+- Added an opaque session lifecycle: 256-bit random bearer tokens, SHA-256 digest-only persistence, expiry/revocation checks, last-seen updates and single-use rotation through a repository contract.
+- Added PostgreSQL repository adapter with parameterized SQL and transactional consume-and-replace rotation, plus migration `002_video_studio_sessions.sql`.
+- Added service and repository contract tests; updated Video Studio README with integration and NOT TESTED boundaries.
+- GitHub compare reports 6 changed files and 460 additions. Explicit read-back count: **415 non-blank code/SQL lines** across implementation, tests and migration; README excluded. This is one increment, not the total product count. The requested 600,000-line target is NOT MET.
+- Local Node.js 22 run: opaque session service tests **8/8 passed**. Product Factory CI run #247 was IN PROGRESS at last check; Video Studio test step was still running. PostgreSQL adapter tests use a fake pool and do not establish live database behavior.
+- Live PostgreSQL migration execution, concurrent rotation race testing, OIDC/OAuth provider integration, MFA, password/account recovery, browser cookie/CSRF policy and production deployment remain NOT TESTED.
+- **Marker:** `video-studio-opaque-session-pr256-20261203`
