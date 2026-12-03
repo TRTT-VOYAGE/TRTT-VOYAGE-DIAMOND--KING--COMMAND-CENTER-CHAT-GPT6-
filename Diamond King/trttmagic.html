@@ -2439,5 +2439,18 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Marker:</strong> <code>video-studio-saas-api-foundation-500k-20261203-verification-20261203</code></p>
 </section>
 
+
+
+<section id="video-studio-postgres-persistence-20261203" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-03 — Video Studio PostgreSQL persistence increment</h2>
+<p><strong>Product PR #255:</strong> OPEN, DRAFT, unmerged; branch <code>feature/video-studio-saas-api-foundation-20261203</code>; head at entry <code>f028ed8c56efcf2c313ff7b2bf2cc6ef10a264f2</code>.</p>
+<p><strong>Files:</strong> <code>prototype/postgres-project-service.mjs</code>, <code>tests/test-postgres-project-service.mjs</code>, <code>migrations/001_video_studio_projects.sql</code>; API PATCH requires a positive revision precondition.</p>
+<p><strong>Implementation:</strong> Injected PostgreSQL pool adapter with transaction-local tenant context, explicit tenant predicates, parameterized SQL, revision compare-and-swap and forced row-level security migration.</p>
+<p><strong>Security boundary:</strong> No database or driver provisioned. Real PostgreSQL migration, role configuration and tenant isolation tests remain NOT TESTED. Database GUC context is defense-in-depth only.</p>
+<p><strong>CI:</strong> Run #245 PASS: 209/209 Video Studio tests and 5/5 Issue Radar tests. Run #246 for the documentation evidence update was IN PROGRESS at entry time.</p>
+<p><strong>Governance:</strong> PR #255 restored to DRAFT after metadata refresh; no merge or deployment.</p>
+<p><strong>Marker:</strong> <code>video-studio-postgres-persistence-20261203</code></p>
+</section>
+
 </body>
 </html>
