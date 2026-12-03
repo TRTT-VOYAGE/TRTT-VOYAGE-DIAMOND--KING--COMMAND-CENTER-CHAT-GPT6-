@@ -1,0 +1,19 @@
+{
+  "request_id": "TRTT-CONTENT-EXAMPLE-001",
+  "project_code": "DR-TRTT-OPS-001",
+  "repository_id": "command-center",
+  "task": "prepare_content",
+  "mode": "dry_run",
+  "language": "en",
+  "sources": [
+    {
+      "title": "TRTT Voyage official website",
+      "url": "https://www.trttvoyage.com",
+      "publisher": "TRTT Voyage",
+      "publication_date": "2026-12-03",
+      "retrieval_date": "2026-12-03",
+      "claim_scope": "Identity and public website information only"
+    }
+  ],
+  "status": "review_required"
+}
