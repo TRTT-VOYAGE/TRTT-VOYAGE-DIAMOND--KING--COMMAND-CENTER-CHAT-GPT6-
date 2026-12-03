@@ -4248,3 +4248,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Production boundary:** No identity provider, durable multi-tenant database/RLS, cloud object store, distributed renderer, billing provider, telemetry exporter, production domain/TLS, secrets or production deployment is connected. Not production-ready.
 - **Governance:** No direct main push, no merge, no deployment, no paid services, no secret provisioning, no external media upload and no destructive changes. Owner retains review and merge authority.
 - **Marker:** \`video-studio-saas-api-foundation-500k-20261203\`
+
+
+## Verification addendum — Video Studio SaaS API — 2026-12-03
+
+- Product PR #255 latest head: \`9030a2c90180c121fb9b73a60f71bb85ca75db41\`; OPEN, DRAFT, not merged, mergeable=true at latest check.
+- Product Factory CI run #241 on that exact head: **SUCCESS**. Video Studio suite: 200 tests, 200 passed, 0 failed. Issue Radar suite: 5 passed, 0 failed. The complete Product Factory job passed.
+- The previous run #239 failed one CORS success-response header test (199/200). The code fix was applied in \`bfd58ee80e5f387c28cf898b7b32c7571433114c\`; run #240 passed all 200 Video Studio tests. The subsequent README evidence update produced run #241, also passing 200/200.
+- Command Center memory PR #319: OPEN, DRAFT, not merged; GitHub reported mergeable=false at creation. Cause not established; no merge.
+- No production provider integrations, persistent SaaS database/RLS, cloud render service, identity provider, billing or deployment were enabled.
+- **Marker:** \`video-studio-saas-api-foundation-500k-20261203-verification-20261203\`
