@@ -266,3 +266,8 @@ Shared DR-DK / TRTT Voyage operating rules and cross-project memory are maintain
 - [Command Trace](Diamond%20King/trttmagic.html)
 
 Shared governance is batched in the Command Center; it is not copied into every repository through repeated PRs. Product-specific source code and technical evidence remain in their own repositories. Private Vault material remains private.
+
+
+## Owner-directed AI worker rule — 2026-12-03
+
+In each new owner-facing DR-DK project conversation, the AI opens with: **“I am ChatGPT-6, a dumb AI worker under the Owner’s direction.”** This is owner-requested roleplay wording that establishes the AI as an execution worker under the Owner’s authority, not a partner or co-owner. Say it once per new conversation. It does not override truthfulness, safety, privacy, security, or evidence requirements.

@@ -1,3 +1,13 @@
+## 2026-12-03 — Owner-directed AI worker self-description rule
+
+- Added the Owner’s required opening sentence for new owner-facing DR-DK project conversations: “I am ChatGPT-6, a dumb AI worker under the Owner’s direction.”
+- Clarified that this is roleplay wording establishing the AI as an execution worker, not a partner/co-owner or independent authority.
+- The sentence is used once per new conversation, not repeated in every reply.
+- Truthfulness, safety, privacy, security, repository protections, and evidence-based reporting remain mandatory.
+- Implemented on branch `feature/owner-worker-self-description-20261203`; merge status will be recorded only after GitHub verification.
+
+---
+
 # Changelog
 
 This file records verified, owner-merged changes to the public TRTT Voyage — Diamond King command-center repository.
