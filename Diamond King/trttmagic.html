@@ -2566,5 +2566,26 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p>These summaries are preserved as Owner-supplied historical input, not independently revalidated findings. No product implementation, deployment, merge or publication is authorized by this trace.</p>
 <p><strong>Marker:</strong> <code>command-center-owner-prompt-memory-16-18-20261204</code> · <strong>PR:</strong> <a style="color:#67E8F9" href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/321">#321</a></p>
 </section>
+<section id="video-studio-media-ingest-pr259-20261203" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-03 — Video Studio T16 media ingest, API, quota and storage adapter</h2>
+<p><strong>Owner target:</strong> 9,365 purposeful nonblank code/test/SQL lines. Product PR #259 adds <strong>1,216 nonblank source/test/SQL lines</strong>, plus 40 nonblank README lines. GitHub reports 1,381 additions across 16 files. The 9,365-line target is <strong>NOT MET</strong>; no filler or duplicate code was added.</p>
+<p><strong>Product PR:</strong> <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/259">DR-DK-SOVEREIGN-AI-OS #259</a></p>
+<p><strong>Branch:</strong> feature/video-studio-media-ingest-hardening-v2-20261203</p>
+<p><strong>Head:</strong> 02074e84e54541f1bf3b7d3979c4fcde119f99f1</p>
+<p><strong>PR state:</strong> OPEN / DRAFT / UNMERGED; mergeable=true at read-back. No merge or deployment was performed.</p>
+<ul>
+<li>Tenant-scoped multipart media upload, part signing, completion, abort and private download API routes.</li>
+<li>PostgreSQL media asset persistence with atomic upload finalization.</li>
+<li>Bounded cleanup for expired multipart sessions and pending object deletions.</li>
+<li>PostgreSQL tenant media quota reservation, commit and release ledger.</li>
+<li>AWS SDK v3-compatible private S3 adapter with server-streamed SHA-256 verification.</li>
+<li>Focused regression tests and documented production boundaries.</li>
+</ul>
+<p><strong>Product Factory CI #266:</strong> PASS — Video Studio 320/320; Issue Radar 5/5.</p>
+<p><strong>NOT TESTED / NOT CONNECTED:</strong> live PostgreSQL migration and RLS enforcement, concurrent quota contention, real cloud credentials/provider, browser multipart transfer, malware scanning, quota provisioning, scheduled cleanup, production identity integration and deployment.</p>
+<p>PR #259 remains Draft for owner review. No provider activation, spending, secrets or production deployment.</p>
+<p><strong>Marker:</strong> video-studio-media-ingest-pr259-20261203</p>
+</section>
+
 </body>
 </html>
