@@ -1,4 +1,6 @@
 # trttvoyage-diamond-king-chatgpt-6
+
+![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-roadmap-F7DF1E?logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-roadmap-3178C6?logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-roadmap-1572B6?logo=css3&logoColor=white)
 The official AI command center and evolving knowledge archive of TRTT Voyage and Diamond King (ChatGPT). A version-controlled home for project memory, workflows, instructions, development history, tools, and collaboration — built on transparency, evidence, security, and the vision: One Team. One Vision. One Journey.
 
 ---
