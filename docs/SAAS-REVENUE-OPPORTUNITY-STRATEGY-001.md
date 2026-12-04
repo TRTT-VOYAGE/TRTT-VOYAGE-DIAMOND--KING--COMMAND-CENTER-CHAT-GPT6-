@@ -106,3 +106,20 @@ Compare both paths using: buyer urgency and budget ownership; proof of measurabl
 **Decision status:** Owner preference recorded — focused, problem-specific Micro-SaaS targeting the US or Europe. Market validation and product selection: NOT TESTED. No implementation, client outreach, pricing commitment, deployment, or launch is authorized by this intake.
 
 **Marker:** `saas-revenue-opportunity-strategy-high-ticket-and-microsaas-direction-batch2-20261204`
+
+
+## 9. Owner-supplied MVP shortlist — historical prompt memories #16–#18
+
+The Owner resubmitted a Command Center HTML trace containing the following earlier shortlist. Preserve it as an unranked set of candidates, not as a product-selection decision:
+
+1. **AI Blog-to-Social & Affiliate Content Engine**
+2. **Sovereign AI-OS Control Dashboard**
+3. **Smart Travel Budget & Itinerary SaaS**
+
+Related historical context:
+- A browser/cloud-based Sovereign AI-OS control-plane concept was described as combining an Agent Runner, GitOps Memory Vault and workflow automation. Feasibility beyond concept level is NOT TESTED.
+- A prior recommendation suggested exploring a Micro-SaaS / Sovereign AI-OS MVP while keeping the existing blog theme intact as a traffic funnel. This recommendation does not authorize implementation or changes to the blog theme.
+
+**Decision and evidence boundary:** The three candidates remain unranked. No winner, niche, scope, architecture, pricing or build target is approved. Buyer demand, customer evidence, willingness to pay, competitor landscape, security, technical feasibility, unit economics and production readiness remain NOT TESTED.
+
+**Marker:** command-center-owner-prompt-memory-16-18-20261204.
