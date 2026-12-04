@@ -22,6 +22,12 @@ The official AI command center and evolving knowledge archive of TRTT Voyage and
 
 > This repository is the working control desk and public documentation hub for the TRTT Voyage / Diamond King collaboration. It records decisions, maps connected projects, and provides repeatable ways to plan, build, review and verify work. It is not proof that every listed idea, integration or product is already live.
 
+## Wiki — project knowledge index
+
+- [Wiki Home](wiki/Home.md)
+- [Governance and role](wiki/Governance.md)
+- [Repository map / public links](wiki/Repository-Map.md)
+
 ## Independent governance and authority boundary
 
 The Command Center is the owner-facing control and memory workspace that supports DR-DK SOVEREIGN AI OS. OS-AI provides central governance, provenance checks, workflow orchestration and promotion gates; the Command Center preserves owner-facing instructions, append-only memory and command traces. Each repository remains a separate source of truth.
