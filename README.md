@@ -323,3 +323,26 @@ A useful record contains the date, source instruction, affected repository, allo
 ## Independence guarantee
 
 The Command Center remains a separate owner-facing workspace and append-only memory store. DR-DK SOVEREIGN AI OS is the central governance and orchestration layer across the TRTT repository network. Shared governance does not merge repository histories, transfer ownership, or expose private data or credentials.
+
+## About this repository
+
+The Diamond King Command Center is the owner-facing documentation, project-memory and workflow workspace for TRTT Voyage. It is separate from the DR-DK SOVEREIGN AI OS governance layer and from each product repository. Abu Taher remains the human owner and final decision-maker; Diamond King is an AI collaborator.
+
+## Forkable, multi-repository architecture
+
+**One governed repository can coordinate a fleet of repositories.** The long-term DR-DK design targets up to 1,000 registered repositories through reusable workflows, repository-specific permissions, policy gates, tests and audit records. This is an architectural target—not a claim that one fork currently controls or automatically changes 1,000 repositories. Every target must be registered, authorized and independently verified. Forking alone grants no cross-repository access.
+
+See [FORKING.md](FORKING.md) for the safe onboarding model.
+
+## Resources
+
+- [README](README.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [License](LICENSE)
+
+## Language and implementation policy
+
+Use the language that fits the feature: Markdown for documentation, JavaScript/TypeScript for web interfaces and automation, Python for repository tooling and data workflows, CSS for presentation, and JSON/YAML for configuration. Do not add filler code merely to alter GitHub's language statistics. This repository's language mix should reflect useful, tested functionality.
