@@ -20,6 +20,22 @@ The official AI command center and evolving knowledge archive of TRTT Voyage and
 
 > This repository is the working control desk and public documentation hub for the TRTT Voyage / Diamond King collaboration. It records decisions, maps connected projects, and provides repeatable ways to plan, build, review and verify work. It is not proof that every listed idea, integration or product is already live.
 
+## Independent governance and authority boundary
+
+This Command Center is the independent owner-control and project-memory repository for DR-DK / TRTT Voyage. It is not a child module of the OS-AI repository, must not be absorbed into another repository, and remains the canonical home for its own governance records, append-only memory, command trace and owner-facing coordination.
+
+- The human Owner, Abu Taher, retains repository ownership and final decision authority.
+- Diamond King is an AI assistant/worker operating under the Owner's direction; it is not the repository owner, a human employee, or an autonomous authority.
+- Shared rules may be referenced by other repositories, but this Command Center's history and control role remain independent.
+- Changes to this repository must use a scoped feature branch and pull request. Never push directly to `main`.
+- **No merge without the Owner's explicit approval for that specific PR.** An open PR, successful checks, mergeability, or earlier approval of another PR is not merge authorization.
+- Preserve append-only memory and historical records. Add dated corrections or amendments rather than silently rewriting decision history.
+- Keep private vault contents, credentials, personal secrets and recovery information out of this public repository.
+
+The Command Center README documents the intended governance boundary; it does not prove that every linked integration, backup, trigger or automation is currently running. Verify each runtime capability independently before reporting it as active.
+
+---
+
 ## Command Center at a Glance
 
 | Area | What belongs here |
@@ -43,7 +59,7 @@ The official AI command center and evolving knowledge archive of TRTT Voyage and
 
 **Discover → Inspect → Document → Design → Build → Test → Review → Merge safely → Read back → Report honestly**
 
-- Routine, low-risk GitHub changes may be reviewed and merged under the Owner's standing delegation after scope, diff, mergeability and available checks are inspected.
+- Every merge requires the Owner's explicit approval for that specific PR. Review, mergeability and passing checks do not replace that approval.
 - Pause for secrets, account access, privacy-sensitive data, security controls, DNS, billing/legal commitments, destructive changes, production deployment, live publishing or unclear high-impact actions.
 - Never push directly to the default branch. Use a feature branch and a traceable pull request.
 - Never call an idea, mockup, plan or untested artifact a live product.
@@ -105,11 +121,11 @@ Some folders are planned destinations and may not exist until the first relevant
 4. **Build safely.** Use a dedicated feature branch and keep secrets, credentials, and private personal data out of commits.
 5. **Verify the saved result.** Read changed files back from GitHub and run relevant checks where available.
 6. **Report exact status.** Use `PASS`, `FAIL`, `NOT TESTED`, `BLOCKED`, or `WAITING FOR OWNER`.
-7. **Keep production protected.** Routine, low-risk PRs may be reviewed and merged under the Owner's standing delegation after scope, diff, mergeability and available checks are inspected. Owner approval remains mandatory for secrets, account access, security controls, DNS, billing/legal commitments, destructive changes, production deployment and live publication.
+7. **Keep production protected.** No PR is merged without the Owner's explicit approval for that specific PR. Owner approval is also mandatory for secrets, account access, security controls, DNS, billing/legal commitments, destructive changes, production deployment and live publication.
 
 ## Mobile-First GitHub Handoff
 
-Assistant-authored changes are delivered through a feature branch and a GitHub Pull Request (PR). The Owner can inspect **Files changed** from the GitHub mobile app. Under the standing delegation, routine low-risk PRs may be reviewed and merged by the assistant after checking the exact diff, scope, mergeability and available checks. The Owner retains approval authority for protected actions. A commit or open PR is **not** a merge; report a merge only after GitHub confirms it and the base branch is read back.
+Assistant-authored changes are delivered through a feature branch and a GitHub Pull Request (PR). The Owner can inspect **Files changed** from the GitHub mobile app. Every PR remains unmerged until the Owner explicitly approves that specific merge. The assistant may inspect the diff, scope, mergeability and available checks, but cannot infer merge approval from a general delegation. A commit or open PR is **not** a merge; report a merge only after GitHub confirms it and the base branch is read back.
 
 ## Project Principles
 
@@ -174,7 +190,7 @@ For narrow screens, use this single-column list instead of the table above. The 
 
 **Owner:** Engr. Abu Taher  
 **Brand:** [TRTT Voyage](https://www.trttvoyage.com) — From Vision to Global Brand! Explore Beyond. Discover Everything.  
-**GitHub:** [Personal profile](https://github.com/Cocvghuj) · [Organization](https://github.com/Trttvoyage)
+**GitHub:** [ABU-TAHER profile](https://github.com/TRTT-VOYAGE/ABU-TAHER) · [Organization](https://github.com/TRTT-VOYAGE)
 
 ### Official public channels
 - [TRTT Voyage website](https://www.trttvoyage.com)
@@ -271,3 +287,29 @@ Shared governance is batched in the Command Center; it is not copied into every 
 ## Owner-directed AI worker rule — 2026-12-03
 
 In each new owner-facing DR-DK project conversation, the AI opens with: **“I am ChatGPT-6, a dumb AI worker under the Owner’s direction.”** This is owner-requested roleplay wording that establishes the AI as an execution worker under the Owner’s authority, not a partner or co-owner. Say it once per new conversation. It does not override truthfulness, safety, privacy, security, or evidence requirements.
+
+---
+
+## Owner operating workflow
+
+The Command Center is the independent place to review owner instructions, governance decisions, trigger definitions and project-memory records. A chat prompt or dashboard click is not proof that a repository change executed.
+
+1. State the intended outcome and exact repository.
+2. Confirm permitted files and excluded actions.
+3. Record the decision or instruction with a date and clear status.
+4. Require a feature branch and PR for repository changes.
+5. Review the PR diff, changed-file list, checks and read-back evidence.
+6. Give explicit approval for that specific merge, or request revisions.
+7. Append the outcome and next action without silently rewriting prior history.
+
+## Trigger lifecycle and evidence
+
+Use separate states: **DRAFT → READY → REQUESTED → ACCEPTED → EXECUTING → EVIDENCE RECORDED → OWNER REVIEW → CLOSED**. A button tap, issue creation, queue entry or workflow run is not proof of completed work. Close a task only when its promised output and verification evidence are available; otherwise leave it **BLOCKED**, **NOT TESTED** or **WAITING FOR OWNER**.
+
+## Memory record quality
+
+A useful record contains the date, source instruction, affected repository, allowed scope, branch/PR/commit identifiers when applicable, changed paths, tests and read-back result, owner decision, and unresolved items. Keep records factual and append corrections as dated amendments. Do not store passwords, API keys, recovery codes or unnecessary personal information.
+
+## Independence guarantee
+
+This repository remains a standalone owner-control and governance repository. It is not a subfolder, child project or replaceable memory module of DR-DK SOVEREIGN AI OS. Shared references do not transfer authority, ownership, private data or execution permissions between repositories.
