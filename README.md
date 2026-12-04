@@ -354,3 +354,8 @@ See [FORKING.md](FORKING.md) for the safe onboarding model.
 ## Language and implementation policy
 
 Use the language that fits the feature: Markdown for documentation, JavaScript/TypeScript for web interfaces and automation, Python for repository tooling and data workflows, CSS for presentation, and JSON/YAML for configuration. Do not add filler code merely to alter GitHub's language statistics. This repository's language mix should reflect useful, tested functionality.
+
+
+## DR-DK SOVEREIGN AI OS 👑💎
+
+This repository is part of the governed TRTT Voyage ecosystem. The central governance, architecture, repository registry and cross-repository operating rules are maintained in [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS). This link does not imply shared deployment, credentials, databases or automatic cross-repository execution.
