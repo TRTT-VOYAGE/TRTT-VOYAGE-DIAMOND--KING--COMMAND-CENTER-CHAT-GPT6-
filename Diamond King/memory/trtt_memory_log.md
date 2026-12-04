@@ -4356,3 +4356,18 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Next research criteria:** Confirm buyer/pain, frequency, measurable value, competitors/substitutes, willingness to pay, delivery cost, integrations/compliance, and acquisition channel before ranking.
 - **Branch:** `feature/saas-revenue-opportunity-strategy-20261204`; update remains within existing PR #321.
 - **Marker:** `saas-revenue-opportunity-strategy-categories-batch1-20261204`
+
+
+---
+
+## Entry — 2026-12-04 — SaaS strategy batch 2: high-ticket service package and focused Micro-SaaS direction
+
+- **Project:** DR-TRTT-OPS-001.
+- **Source:** Owner supplied a second SaaS strategy input for the existing strategy PR #321.
+- **High-ticket service concept:** Website plus AI chatbot, automated booking calendar, SEO structure and lead form for client markets in the United States, United Kingdom, Germany and Australia; positioned beyond a basic five-page website.
+- **Preferred product direction:** A small Micro-SaaS solving one specific problem for a defined profession or a travel/content niche, targeting the United States or Europe.
+- **Business-model distinction:** The website/automation package is a project-based service concept; focused Micro-SaaS is a repeatable software-product concept. A service-to-product learning path is only a hypothesis, not an approved execution decision.
+- **Evidence boundary:** Pricing power, market demand, best-return claims, niche choice, geography priority, unit economics and willingness to pay are NOT TESTED. No customer research or competitor validation is claimed.
+- **Repository handling:** Append to the existing branch `feature/saas-revenue-opportunity-strategy-20261204` and existing PR #321; do not create a duplicate PR. Preserve earlier records.
+- **Approval boundary:** No product implementation, client outreach, price commitment, deployment, launch, merge or external publication.
+- **Marker:** `saas-revenue-opportunity-strategy-high-ticket-and-microsaas-direction-batch2-20261204`
