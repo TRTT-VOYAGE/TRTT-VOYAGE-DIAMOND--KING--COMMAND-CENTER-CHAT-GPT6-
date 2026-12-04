@@ -4415,3 +4415,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - Production boundaries remain NOT TESTED / NOT CONNECTED: live PostgreSQL migration execution and RLS enforcement; real concurrent quota reservations; S3/R2/GCS credentials or cloud account; actual browser multipart transfer; malware scanning; quota-limit provisioning; scheduled reconciliation; live media download/deletion; production API identity integration and deployment.
 - Keep PR #259 in Draft for owner review. No automatic merge, provider activation, spending, secrets or production deployment.
 - **Marker:** video-studio-media-ingest-pr259-20261203
+
+
+## Four-repository consolidation decision — 2026-12-04
+
+- Owner approved a target portfolio of **three active repositories plus one archive**.
+- Canonical OS-AI target: `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-` (Command Center).
+- Private ideas warehouse: `TRTT-VOYAGE/DK-IDEAS-GODOWN`; preserve private visibility and do not expose its contents publicly.
+- Active SaaS/product target: `TRTT-VOYAGE/DR-DK-SAAS-NEW`; integrate product modules selectively after inventory and review.
+- Previous OS-AI `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` is a migration source pending full audit; do not delete, archive, rename or overwrite it without separate explicit approval.
+- Fourth slot is a new archive repository; exact name and visibility must be set after repository inventory and inclusion classification.
+- This approval authorizes read-only inventory and preparation of non-destructive plans. It does not authorize repository retirement, destructive changes, default-branch pushes or PR merges.
+- Use feature branches and PRs; owner retains final merge and irreversible-action approval.
+- **Marker:** four-repository-consolidation-decision-20261204
