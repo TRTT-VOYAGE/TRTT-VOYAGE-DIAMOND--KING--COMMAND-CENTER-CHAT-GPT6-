@@ -4342,3 +4342,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Not tested:** Browser runtime, market demand, willingness to pay, customer interviews, product implementation, deployment.
 - **Owner gate:** Review the exact PR diff. No merge, deployment, paid service, customer outreach or external publication performed.
 - **Marker:** `saas-revenue-opportunity-strategy-intake-20261204-pr321-verification`
+
+## SaaS strategy — Owner Micro-SaaS category batch 1 — 2026-12-04
+
+- **Context:** Continuation of Command Center PR #321, not a new project or duplicate PR.
+- **Owner input:** Three Micro-SaaS opportunity categories for monthly subscription revenue:
+  1. AI content and social automation for small businesses, real-estate agents and e-commerce owners; automatic blog, product-description and social-post generation.
+  2. Travel and booking assistant: flight-price alerts, custom trip planner, affiliate-link/deal tracker.
+  3. Lead generation plus invoice/quotation tools for local service businesses (plumbing, cleaning, construction and rental), including rapid quotations and client follow-up.
+- **Source preservation:** Original Bangla wording and working English interpretations are recorded in `docs/SAAS-REVENUE-OPPORTUNITY-STRATEGY-001.md`.
+- **Decision:** Preserve all three as unranked candidate categories. No winner selected; no product implementation initiated.
+- **Evidence boundary:** Owner-supplied ideas only. Market demand, competition, pricing, willingness to pay, recurring retention, revenue projections and geographic fit are NOT TESTED.
+- **Next research criteria:** Confirm buyer/pain, frequency, measurable value, competitors/substitutes, willingness to pay, delivery cost, integrations/compliance, and acquisition channel before ranking.
+- **Branch:** `feature/saas-revenue-opportunity-strategy-20261204`; update remains within existing PR #321.
+- **Marker:** `saas-revenue-opportunity-strategy-categories-batch1-20261204`
