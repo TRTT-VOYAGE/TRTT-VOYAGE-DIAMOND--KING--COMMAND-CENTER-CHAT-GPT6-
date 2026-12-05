@@ -94,3 +94,23 @@ All seven PR heads are based on the same main base SHA above. All remain unmerge
 - **Current PR CI:** CodeQL Security Analysis run #419 (ID `46568329490`) is IN_PROGRESS for head `a1fdc83d4c91c1e7c68bbf516250e117ad3e7013`; combined commit status array is empty. CI is NOT VERIFIED until the run completes.
 - **Browser/mobile rendering:** NOT TESTED.
 - **Owner gate:** PR #293 remains OPEN for Owner review. No merge or downstream stage performed.
+
+
+---
+
+## Correction addendum — 2026-12-04 — Post-merge status of PRs #286–#293
+
+This addendum supersedes only the historical “current state” statements in this report; the original snapshot is retained unchanged.
+
+A fresh GitHub pull-request API read on 2026-12-04 confirms:
+- PR #286 (Trigger 15) CLOSED / MERGED at `c0757047bbd73e00e07bee25440412a3c1af1990`.
+- PR #287 (Trigger 16) CLOSED / MERGED at `b477923dff12b2292e0a2ebd6ddea46acce58ef8`.
+- PR #288 (Trigger 17) CLOSED / MERGED at `f7c19142b8c67ce3c6ce2e912c267f480e74f932`.
+- PRs #289 and #290 (overlapping Trigger 19 submissions) CLOSED / MERGED at `95ff40bb8599e425fcf54a7e9f8837dccd2c2cf3` and `de8e1d049615a16798984664b64e8a382e86b850`.
+- PR #291 (Trigger 20) CLOSED / MERGED at `af8c63125d71c64210082f27c1c2fd8ba3ebd416`.
+- PR #292 (Trigger 420 proposal) CLOSED / MERGED at `ce36b11810c815a190b571e85e65c1a1aed6db06`; it is outside the Trigger 14–219 range, and canonical governance still says 220.
+- PR #293 (Trigger 21 queue reconciliation) CLOSED / MERGED at `7f5f1323dca95a5b72a58ff607b1f86d2089ca5c`.
+
+Therefore the earlier table's “OPEN” statuses for #286–#292 and its “unmerged proposal” statement for #292 are historical snapshots, not current state. Trigger 18 remains NOT VERIFIED. Triggers 22–219 remain undefined in the reviewed canonical task registry. The merged PR states do not prove that the current memory/HTML files retained every earlier entry; the range audit records the observed history-integrity defect.
+
+**Marker:** `trigger-14-219-range-audit-correction-20261204`
