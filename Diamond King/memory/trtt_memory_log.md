@@ -4587,3 +4587,13 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Safety:** no deployment, publication, production callback, secret access, cross-repository task execution, or runtime activation.
 - **Central trace:** Command Center PR pending review/CI.
 - **Marker:** `dk008-callback-integrity-audit-20261205`.
+
+
+## 2026-12-05 — Local OS-AI gateway error-contract fix merged
+
+- **Implementation:** [DR-DK-SOVEREIGN-AI-OS PR #322](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/322) merged as `4da5c2fd4bf4b07ff68300fbf1f882571f8b3b28`.
+- **CI:** Local Brain Starter CI run [47506069688](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47506069688) PASS. Python tests job completed 138 tests, OK; includes all eight new `tests/test_main_api.py` loopback HTTP integration cases, health tests, and Diamond Brain tests. Four PR checks completed SUCCESS.
+- **Fix:** strict JSON content type/object/string validation; exact Content-Length; preserved request/message size limits; typed Ollama-unavailable error mapped to sanitized 503; unexpected internal failures return sanitized 502; Ollama response structure/non-empty content validation.
+- **Main read-back:** `main.py`, `diamond_brain.py`, workflow, API tests, health tests, Diamond Brain tests and OS-AI memory fetched from main; expected code and marker confirmed.
+- **Safety:** ephemeral loopback HTTP server and mocked model calls only. No external Ollama, production runtime, Cloudflare, secrets, or deployment contacted.
+- **Marker:** `local-gateway-error-contract-20261205`.
