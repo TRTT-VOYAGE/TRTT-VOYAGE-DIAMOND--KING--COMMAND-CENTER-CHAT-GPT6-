@@ -4503,3 +4503,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - Existing Command Center dispatcher and content-pipeline documents are architecture/blueprints; dispatcher is dry-run-only. End-to-end multi-repository AI execution and headless live publishing remain NOT TESTED.
 - No other repositories were enrolled, written to, deployed, published, deleted, or had settings/visibility/secrets changed.
 - Marker: `t31-github-ecosystem-inventory-20261205`
+
+
+### T-1 — GitHub deep audit snapshot — 2026-12-05
+
+- Re-audited the six exact Owner-supplied repository identities. Five were found; `TRTT-VOYAGE/DDR-DK-SOVEREIGN-AI-OS` returned GitHub API 404 through the connected account. The older `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (ID 1475803227) is distinct and was not substituted.
+- Confirmed Command Center (1471727658), Learning Journey (1474749756), DR-DK-SAAS-NEW (1475402329), ALL-LIVE (1397728099), and Private Vault (1471738231). Private Vault currently reports PUBLIC. Historical ABU-TAHER and private DK-IDEAS-GODOWN were also checked.
+- Workflow/root inspection: ALL-LIVE has a large publishing/automation workflow set; direct Blogger publish workflow is explicitly disabled; Telegram forwarding requires a manual owner-confirmation input; master-control creates Blogger drafts, not live posts; nightly pipeline backup step only creates a local archive and does not prove remote backup/restore. Old DR-DK OS-AI execution worker is test/probe-oriented and does not prove fleet-wide autonomous execution.
+- Main branch protection snapshot: Command Center, old DR-DK OS-AI, Learning Journey and DR-DK-SAAS-NEW report `protected=false`. ALL-LIVE response is inconsistent (`protected=true` but protection disabled and required checks enforcement off). Other repository branch protection NOT VERIFIED.
+- ALL-LIVE latest inspected CI evidence: CodeQL run 47490931972 FAILURE (configuration error); Pages safe-build run 47490931940 FAILURE (Node syntax error: Unexpected token 'function'); T4 source validation run 47490931929 FAILURE (legacy/third-party hostname residue). Separate dynamic Pages run 47490928476 SUCCESS does not clear those failures.
+- Earlier T-31 inventory records 237 owner repositories (226 forks, 11 first-party candidates), but the current connected owner-list endpoint returned 100 at offset 0 and empty at offset 100. Therefore 237 was NOT independently revalidated in T-1. Full fork-parent, licensing, provenance and commercial rights audit remains NOT TESTED.
+- No secrets were accessed. No repo settings, visibility, branches, production deployments, publications, deletes, archives, or merges were changed. Private Vault remains PUBLIC pending Owner decision.
+- Full report: `docs/T1-GITHUB-DEEP-AUDIT-2026-12-05.md`.
+- Marker: `t1-github-deep-audit-20261205`.
