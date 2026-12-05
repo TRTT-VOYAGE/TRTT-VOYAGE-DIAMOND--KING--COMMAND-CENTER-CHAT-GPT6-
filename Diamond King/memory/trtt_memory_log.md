@@ -4516,3 +4516,12 @@ Verification: Source files were fetched from the feature branch before update. P
 - No secrets were accessed. No repo settings, visibility, branches, production deployments, publications, deletes, archives, or merges were changed. Private Vault remains PUBLIC pending Owner decision.
 - Full report: `docs/T1-GITHUB-DEEP-AUDIT-2026-12-05.md`.
 - Marker: `t1-github-deep-audit-20261205`.
+
+
+### T-1 CI root-cause follow-up — 2026-12-05
+- Marker: `t1-ci-root-cause-followup-20261205`.
+- Read-only logs confirmed ALL-LIVE CodeQL upload conflict: advanced workflow analysis is rejected while GitHub CodeQL default setup is enabled. Both language jobs fail at SARIF upload; three JavaScript source parse errors are also reported.
+- Read-only source inspection confirmed Pages safe-build fails because `trtt-blog-menu.js` has malformed function/braces structure; the syntax check fails before production build and Pages deploy, which are skipped.
+- Read-only validator/log inspection confirmed Blogger theme validation rejects a legacy Vercel hostname still present in the theme XML. The canonical replacement destination is not assumed; owner confirmation is required.
+- No source files, workflow settings, theme files, publishing or deployment settings were changed. T-1 remains PARTIAL; fleet inventory reconciliation, full provenance/licensing, secret scanning, backup/restore and cross-repository execution remain NOT TESTED / NOT VERIFIED.
+- Evidence addendum: `docs/T1-CI-ROOT-CAUSE-FOLLOWUP-2026-12-05.md`.

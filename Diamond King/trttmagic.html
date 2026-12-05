@@ -2681,3 +2681,17 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Standing rule:</strong> Agent performs no PR merge or merge attempt, no PR close/reopen/rebase, no force-push or branch deletion. No PR state was changed by this T-24 audit.</p>
 <p><strong>Marker:</strong> <code>t24-pr-1-334-memory-reconciliation-20261205</code></p>
 </section>
+
+
+<section id="t1-ci-root-cause-followup-20261205">
+<h2>T-1 — CI root-cause follow-up | 2026-12-05</h2>
+<p><strong>Status:</strong> READ-ONLY DIAGNOSTIC ADDENDUM — T-1 REMAINS PARTIAL.</p>
+<ul>
+<li>CodeQL: advanced workflow configuration conflicts with enabled GitHub default setup; both language jobs fail SARIF upload. Three JavaScript parse errors also reported.</li>
+<li>Pages safe-build: malformed function/braces structure in <code>trtt-blog-menu.js</code> fails Node syntax check; production build and deployment steps are skipped.</li>
+<li>Blogger theme validation: a legacy Vercel hostname remains in theme XML and is rejected by the validator. Canonical replacement requires Owner confirmation.</li>
+<li>Read-only diagnosis only. No source files, workflow settings, publication or deployment settings changed.</li>
+<li>Full follow-up: <code>docs/T1-CI-ROOT-CAUSE-FOLLOWUP-2026-12-05.md</code>.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t1-ci-root-cause-followup-20261205</code></p>
+</section>
