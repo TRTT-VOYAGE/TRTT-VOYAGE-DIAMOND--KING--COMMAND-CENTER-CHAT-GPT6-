@@ -2695,3 +2695,18 @@ Marker: open-pr-audit-merge-readiness-20261130
 </ul>
 <p><strong>Marker:</strong> <code>t1-ci-root-cause-followup-20261205</code></p>
 </section>
+
+
+<section id="t2-gitops-headless-editorial-pr-first-20261205">
+<h2>T-2 — GitOps &amp; Headless Editorial PR-First Hardening | 2026-12-05</h2>
+<p><strong>Status:</strong> IMPLEMENTATION PR OPEN — OWNER REVIEW REQUIRED — CI PENDING.</p>
+<ul>
+<li>Implementation repository: <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS">TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS</a>.</li>
+<li>PR: <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314">#314 — T-2: harden headless editorial automation with PR-first GitOps</a>.</li>
+<li>Template workflow now separates read-only evidence/draft generation from a narrowly permissioned job that proposes a date-scoped draft PR. Direct git commit/push removed.</li>
+<li>Offline governance tests and a dedicated CI workflow added. Changed files read back from feature branch; GitHub Actions runs were still in progress at trace time.</li>
+<li>Template remains nested under the OS-AI repository; its daily schedule is NOT ACTIVE there. Copy to a standalone repository root is required before execution.</li>
+<li>No merge, Blogger publication, production deployment, secret/settings change or cross-repository write performed.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t2-gitops-headless-editorial-pr-first-20261205</code></p>
+</section>
