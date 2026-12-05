@@ -486,7 +486,7 @@ This is a **PR-by-PR delivery workflow blueprint**, not a claim that all 335 PRs
 - **Delivery workflow:** Use PR title/body and status only; do not infer changed files or implementation; retrieve missing patch/commit evidence before claiming a complete workflow.
 - **Inputs:** Owner request and PR scope; existing base-branch files; acceptance criteria available in the PR description. Exact patch inputs unavailable.
 - **Changed outputs:** NOT VERIFIED — patch/file list unavailable in this read
-- **Automation evidence:** NO workflow file identified in available patch
+- **Automation evidence:** NOT VERIFIED — patch unavailable; workflow-file changes cannot be determined.
 - **Verification recorded in PR:** No explicit verification section found in retrieved PR description; NOT VERIFIED.
 - **Evidence level:** METADATA ONLY — NOT VERIFIED
 
@@ -1338,7 +1338,7 @@ This is a **PR-by-PR delivery workflow blueprint**, not a claim that all 335 PRs
 - **Delivery workflow:** Use PR title/body and status only; do not infer changed files or implementation; retrieve missing patch/commit evidence before claiming a complete workflow.
 - **Inputs:** Owner request and PR scope; existing base-branch files; acceptance criteria available in the PR description. Exact patch inputs unavailable.
 - **Changed outputs:** NOT VERIFIED — patch/file list unavailable in this read
-- **Automation evidence:** NO workflow file identified in available patch
+- **Automation evidence:** NOT VERIFIED — patch unavailable; workflow-file changes cannot be determined.
 - **Verification recorded in PR:** No explicit verification section found in retrieved PR description; NOT VERIFIED.
 - **Evidence level:** METADATA ONLY — NOT VERIFIED
 
@@ -3198,7 +3198,7 @@ This is a **PR-by-PR delivery workflow blueprint**, not a claim that all 335 PRs
 - **Delivery workflow:** Identify the exact prior change and affected paths; compare intended rollback; preserve unrelated content; inspect resulting diff; verify repository state and audit trail.
 - **Inputs:** Owner request and PR scope; existing base-branch files; acceptance criteria available in the PR description. Exact patch inputs unavailable.
 - **Changed outputs:** NOT VERIFIED — patch/file list unavailable in this read
-- **Automation evidence:** NO workflow file identified in available patch
+- **Automation evidence:** NOT VERIFIED — patch unavailable; workflow-file changes cannot be determined.
 - **Verification recorded in PR:** No explicit verification section found in retrieved PR description; NOT VERIFIED.
 - **Evidence level:** METADATA ONLY — NOT VERIFIED
 
@@ -3210,7 +3210,7 @@ This is a **PR-by-PR delivery workflow blueprint**, not a claim that all 335 PRs
 - **Delivery workflow:** Identify the exact prior change and affected paths; compare intended rollback; preserve unrelated content; inspect resulting diff; verify repository state and audit trail.
 - **Inputs:** Owner request and PR scope; existing base-branch files; acceptance criteria available in the PR description. Exact patch inputs unavailable.
 - **Changed outputs:** NOT VERIFIED — patch/file list unavailable in this read
-- **Automation evidence:** NO workflow file identified in available patch
+- **Automation evidence:** NOT VERIFIED — patch unavailable; workflow-file changes cannot be determined.
 - **Verification recorded in PR:** No explicit verification section found in retrieved PR description; NOT VERIFIED.
 - **Evidence level:** METADATA ONLY — NOT VERIFIED
 
@@ -3222,7 +3222,7 @@ This is a **PR-by-PR delivery workflow blueprint**, not a claim that all 335 PRs
 - **Delivery workflow:** Identify the exact prior change and affected paths; compare intended rollback; preserve unrelated content; inspect resulting diff; verify repository state and audit trail.
 - **Inputs:** Owner request and PR scope; existing base-branch files; acceptance criteria available in the PR description. Exact patch inputs unavailable.
 - **Changed outputs:** NOT VERIFIED — patch/file list unavailable in this read
-- **Automation evidence:** NO workflow file identified in available patch
+- **Automation evidence:** NOT VERIFIED — patch unavailable; workflow-file changes cannot be determined.
 - **Verification recorded in PR:** No explicit verification section found in retrieved PR description; NOT VERIFIED.
 - **Evidence level:** METADATA ONLY — NOT VERIFIED
 
@@ -3234,7 +3234,7 @@ This is a **PR-by-PR delivery workflow blueprint**, not a claim that all 335 PRs
 - **Delivery workflow:** Identify the exact prior change and affected paths; compare intended rollback; preserve unrelated content; inspect resulting diff; verify repository state and audit trail.
 - **Inputs:** Owner request and PR scope; existing base-branch files; acceptance criteria available in the PR description. Exact patch inputs unavailable.
 - **Changed outputs:** NOT VERIFIED — patch/file list unavailable in this read
-- **Automation evidence:** NO workflow file identified in available patch
+- **Automation evidence:** NOT VERIFIED — patch unavailable; workflow-file changes cannot be determined.
 - **Verification recorded in PR:** No explicit verification section found in retrieved PR description; NOT VERIFIED.
 - **Evidence level:** METADATA ONLY — NOT VERIFIED
 
