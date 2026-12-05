@@ -2820,3 +2820,16 @@ Marker: open-pr-audit-merge-readiness-20261130
 </ul>
 <p><strong>Marker:</strong> <code>local-gateway-error-contract-20261205</code></p>
 </section>
+
+
+<section id="local-gateway-static-file-allowlist-20261205">
+<h2>Local Gateway Static-File Exposure Fix — 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — 7/7 CHECKS PASS — MAIN READ-BACK PASS.</p>
+<ul>
+<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/323">PR #323</a> merged as <code>9a82385f92ecd65485590daf93cbeeaa35286c0e</code>.</li>
+<li>Python suite: 142 tests passed; static allowlist and private-path/HEAD denial covered.</li>
+<li>Only <code>/</code>, <code>/index.html</code>, <code>/styles.css</code> and <code>/app.jsx</code> are web-served. Repository source, tests, config, manifests, memory and <code>.git</code> return 404.</li>
+<li>CI contract PASS does not prove the revised code is installed on a local machine or deployed runtime; those remain NOT TESTED.</li>
+</ul>
+<p><strong>Marker:</strong> <code>local-gateway-static-file-allowlist-20261205</code></p>
+</section>
