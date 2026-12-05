@@ -4490,3 +4490,16 @@ Verification: Source files were fetched from the feature branch before update. P
 - No product repository was changed; no secret values were accessed; no visibility, settings, deployment, publication, transfer, deletion, archive or merge was performed. No existing PR was modified; this audit PR is submitted separately for Owner review.
 - Audit is limited to the nine designated repositories and selected default-branch paths. Full recursive history/branch/workflow/secret/security/backup/deployment verification remains NOT TESTED / NOT VERIFIED.
 - **Marker:** `t29-nine-repository-rules-memory-audit-20261205`
+
+
+### T-31 — GitHub ecosystem inventory and OS-AI baseline — 2026-12-05
+
+- GitHub owner search returned 237 unique repositories under `TRTT-VOYAGE`: 226 forks and 11 first-party candidates by `fork:only` / `fork:false` cross-check. Five additional org-member repositories under owner `Trttvoyage` were excluded from the owner count.
+- Machine-readable inventory: `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/inventory/t31-github-owner-inventory-2026-12-05.json`.
+- All 237 entries are discovery-only, not enrolled, runtime disabled, inspect/dry-run only. Parent metadata, licence/provenance, product roles, security and upstream sync remain NOT VERIFIED.
+- OS-AI PR #310 was merged on 2026-12-05T07:35:49Z; merge commit `cc14f041e75a5146bcaba758a8f6488338d3399c`. GitHub read-back confirmed PR closed/merged and main points to that merge commit.
+- PR #310 checks: eight check runs completed SUCCESS on head `137e5f3fcaeffae1e9f07cdf80c15264794d896f`. A separate earlier T-31 validation attempt failed due a test assertion wording mismatch; the assertion was corrected and the final eight checks passed.
+- OS-AI workflow run 47491633040 (execution worker) and 47491632130 (control-plane validation) had FAILURE conclusions in the earlier run snapshot; root causes remain NOT VERIFIED. Auto-pilot run 47491634065 was SUCCESS. Do not claim end-to-end autonomous execution is proven.
+- Existing Command Center dispatcher and content-pipeline documents are architecture/blueprints; dispatcher is dry-run-only. End-to-end multi-repository AI execution and headless live publishing remain NOT TESTED.
+- No other repositories were enrolled, written to, deployed, published, deleted, or had settings/visibility/secrets changed.
+- Marker: `t31-github-ecosystem-inventory-20261205`
