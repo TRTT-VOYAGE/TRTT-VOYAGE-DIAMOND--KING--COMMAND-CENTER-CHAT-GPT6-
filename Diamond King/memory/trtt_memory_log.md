@@ -4428,3 +4428,18 @@ Verification: Source files were fetched from the feature branch before update. P
 - This approval authorizes read-only inventory and preparation of non-destructive plans. It does not authorize repository retirement, destructive changes, default-branch pushes or PR merges.
 - Use feature branches and PRs; owner retains final merge and irreversible-action approval.
 - **Marker:** four-repository-consolidation-decision-20261204
+
+
+---
+
+## Entry — 2026-12-05 — Trigger 18/220 evidence recovery
+
+- **Owner instruction:** `T-18`; audit the missing historical Trigger 18 record as the next bounded trigger, within the Owner's stated 270-target direction. This audit does not change canonical main governance from 220.
+- **Result:** Trigger 18 remains **NOT VERIFIED / GAP**. No dedicated Trigger 18 delivery branch, PR, merge commit, task definition or acceptance evidence was found.
+- **Evidence:** OS-AI `wiki/T4-GitHub-First-Program.md` explicitly calls 18/220 a “Trigger 18 gap”, says no dedicated branch/PR was identified, and says Problem Factory was not Owner-confirmed. Command Center PR #289's Trigger 19 audit mentions Evidence-Linked Decision Memory and AI Hallucination Fact Check Gatekeeper as concepts from a prior Trigger 18 audit, but no Trigger 18 delivery PR/commit, complete scope or verified repository mapping is provided. PRs #289/#290 are overlapping Trigger 19 work, not Trigger 18 evidence. PR #322 also records the gap but remains open/unmerged and stale/diverged from main.
+- **Searches:** GitHub searches for Trigger 18, trigger-18, 18/220, both concept names and Problem Factory found no dedicated Trigger 18 delivery record; concept references resolve to the Trigger 19 audit. Exact concept-name repository searches returned no matches.
+- **Decision:** Do not fabricate a task, retroactively mark Trigger 18 complete, or treat the unconfirmed Problem Factory approach as authorized. Keep status NOT VERIFIED until primary evidence or an Owner-approved bounded task exists.
+- **No product implementation, source-repository modification, deployment, Blogger, GitLab, Telegram, paid service, secret or settings change was performed.**
+- **Report:** `docs/TRIGGER-18-EVIDENCE-RECOVERY-2026-12-05.md`.
+- **Branch:** `feature/trigger-18-evidence-recovery-20261205`; review PR required. No merge or main write.
+- **Marker:** `trigger-18-evidence-recovery-20261205`.
