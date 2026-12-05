@@ -4542,3 +4542,10 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Checks:** branch read-back PASS; local link audit PASS; CI/workflow runs NOT FOUND / NOT TESTED for these documentation-only heads. PR mergeability was rechecked as true after GitHub recalculation.
 - **State:** both PRs OPEN and unmerged; Owner review required. No `main` push, merge, production deployment, or external publishing performed.
 - **Marker:** `wiki-start-here-refresh-20261205`
+
+
+### Central trace PR reference
+
+- **Command Center PR:** [#346](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/346) — OPEN, unmerged, Owner review required.
+- **Related documentation PRs:** OS-AI #317 and ABU-TAHER #27 — both OPEN and unmerged at this record update.
+- **CI snapshot:** CodeQL for the initial Command Center head was IN_PROGRESS; the updated head must be checked independently.
