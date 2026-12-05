@@ -4607,3 +4607,13 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Limits:** CI verifies the handler contract only. Installation on the owner's machine and any deployed runtime remain NOT TESTED; no production deployment or external service was touched.
 - **Related merged work:** OS-AI PR #321 local chat API error-contract hardening; OS-AI PR #320 DK-100 execution-plan status reconciliation; Command Center PR #350 DK-008 central audit trace.
 - **Marker:** `local-gateway-static-file-allowlist-20261205`.
+
+
+## 2026-12-05 — Public workspace registry route restored under the static-file gate
+
+- **OS-AI PR:** [#328](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/328) merged as `20e87e510a3aaa2d8533a94a2f6d41104585e840`.
+- **CI:** all 4 workflow runs SUCCESS.
+- **Read-back:** the local gateway allowlists only the exact public `platform/navigation/saas-workspaces.json` asset; test parses and verifies all nine workspace entries. Wider `platform/` and all repository-private paths remain denied.
+- **Related security fix:** OS-AI PR #323 restricted root static serving to the explicit UI allowlist and blocked private repository files for GET/HEAD.
+- **Limit:** these are CI and main-branch contract checks. Local installation/deployed runtime are NOT TESTED.
+- **Marker:** `public-workspace-registry-allowlist-20261205`.
