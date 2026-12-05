@@ -2612,3 +2612,17 @@ Marker: open-pr-audit-merge-readiness-20261130
 
 </body>
 </html>
+
+
+<section id="t24-pr-1-334-memory-reconciliation-20261205" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-05 — T-24 Full PR #1–#334 Inventory and Memory Reconciliation</h2>
+<p><strong>Current GitHub inventory:</strong> 334 contiguous PRs (#1–#334); 332 authored-PR entries plus separately fetched Dependabot PRs #127 and #128; no number gaps.</p>
+<p><strong>Current states:</strong> 299 CLOSED / MERGED; 35 CLOSED / NOT MERGED; 0 OPEN. A closed PR is not counted as merged unless GitHub reports merged=true and merged_at.</p>
+<p><strong>Correction:</strong> PRs #331–#334 now report CLOSED / MERGED. Merge commits: #331 <code>d84ff1f7a4a581f0c61dbb84bc7c9355388d8c67</code>; #332 <code>c7e64a2a925126ae90cac489883f800d499da8d3</code>; #333 <code>9d2c13141bc04d80ef743f5ec02fdd43cc7ed07e</code>; #334 <code>1deda04bc90455b7d846a90def38f5072d581dfc</code>. Earlier OPEN/UNMERGED snapshots are stale. This T-24 audit performed no merge action and does not attribute these merges.</p>
+<p><strong>Memory retention gaps:</strong> T18 marker absent in memory and HTML; T19 absent in memory but present in HTML; T20 present in memory but absent in HTML; T21 present in both. These are current-file inconsistencies after merged PRs; future repair must be additive.</p>
+<p><strong>Governance:</strong> PR #322 range audit says T18 is a gap and T22–T219 are blocked because definitions are missing. PR #292 Trigger 420 is merged, but canonical counter remains 220. Owner's 270 target and conditional 200 at T-30 are not a canonical counter update.</p>
+<p><strong>T-23:</strong> OS-AI registry ID 23 says <code>fork-provenance-audit</code>; architecture blueprint item 23 says <code>read-only metadata adapter</code>. Current prompt T-23 scope is NOT VERIFIED.</p>
+<p><strong>Ordered work:</strong> inventory preservation; additive T18–T21 repair; prompt-history recovery; T23 definition reconciliation; triage of 35 closed-unmerged PRs; bounded future queue; Owner decision on counter.</p>
+<p><strong>Standing rule:</strong> Agent performs no PR merge or merge attempt, no PR close/reopen/rebase, no force-push or branch deletion. No PR state was changed by this T-24 audit.</p>
+<p><strong>Marker:</strong> <code>t24-pr-1-334-memory-reconciliation-20261205</code></p>
+</section>
