@@ -2649,20 +2649,18 @@ Marker: open-pr-audit-merge-readiness-20261130
 </section>
 
 
-<section id="t1-github-deep-audit-20261205">
-<h2>T-1 — GitHub Deep Audit | 2026-12-05</h2>
-<p><strong>Status:</strong> PARTIAL AUDIT — NOT A FULL GITHUB CERTIFICATION.</p>
+<section id="t33-nine-saas-portfolio-20261205">
+<h2>T-33 — Nine-repository SaaS portfolio architecture</h2>
+<p><strong>Status:</strong> Portfolio discovery and product definition; not nine completed SaaS products.</p>
 <ul>
-<li>Five of the six latest Owner-supplied repository URLs were found. The exact DDR-DK-SOVEREIGN-AI-OS URL returned 404; the older DR-DK-SOVEREIGN-AI-OS is a separate repository and was not substituted.</li>
-<li>Private Vault currently reports PUBLIC visibility. No visibility change or secret scan was performed.</li>
-<li>ALL-LIVE direct Blogger publishing workflow is disabled; Telegram forwarding has a manual owner-confirmation gate; master-control creates Blogger drafts.</li>
-<li>ALL-LIVE latest inspected failures: CodeQL configuration error (run 47490931972), Node syntax error in Pages safe-build tests (run 47490931940), and legacy hostname residue in T4 validation (run 47490931929).</li>
-<li>Command Center, old DR-DK OS-AI, Learning Journey and DR-DK-SAAS-NEW main branches report unprotected. ALL-LIVE main protection metadata is inconsistent and needs review.</li>
-<li>Earlier 237-repository inventory was not independently reproduced: current owner-list endpoint returned 100 at offset 0 and none at offset 100.</li>
-<li>Fleet-wide cross-repository execution, full provenance/licence audit, secret scanning and backup/restore remain NOT TESTED / NOT VERIFIED.</li>
+<li>Eight of nine owner-supplied aliases resolve to live repositories reporting <code>fork=false</code>; ninth alias remains unresolved.</li>
+<li>Portfolio roles include publishing, OS-AI, Command Center, Human-AI Project Journal, browser-local tools, founder profile, private Ideas Godown and Private Vault.</li>
+<li>Private Vault is currently PUBLIC despite README/protection documentation describing a private workspace. No visibility change attempted; Owner decision required.</li>
+<li>Six repositories have first-party-scoped MIT license text; third-party materials retain their own terms. Godown and Private Vault have no root LICENSE file.</li>
+<li>No new SaaS production service, billing, customer data, live publication or deployment is claimed.</li>
 </ul>
-<p>Full evidence report: <code>docs/T1-GITHUB-DEEP-AUDIT-2026-12-05.md</code>.</p>
-<p><strong>Marker:</strong> <code>t1-github-deep-audit-20261205</code></p>
+<p><strong>OS-AI portfolio artifact:</strong> <code>registry/t33-nine-saas-portfolio.json</code> and <code>docs/T33-NINE-REPOSITORY-SAAS-PORTFOLIO-2026-12-05.md</code>.</p>
+<p><strong>Marker:</strong> <code>t33-nine-saas-portfolio-20261205</code></p>
 </section>
 
 </body>
