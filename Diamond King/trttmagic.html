@@ -2663,6 +2663,19 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Marker:</strong> <code>t33-nine-saas-portfolio-20261205</code></p>
 </section>
 
+
+<section id="browser-ui-no-cdn-20261205">
+<h2>Browser UI Runtime Independence — 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — CI PASS — APPEND-ONLY AUDIT TRACE.</p>
+<ul>
+<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/330">PR #330</a> merged as <code>d5180bdd567f424ef0a1174b041e4911b8c07790</code>.</li>
+<li>External React/Babel CDN scripts replaced by a dependency-free local <code>app.js</code>; bilingual nine-workspace UI and local gateway integration preserved.</li>
+<li>Static allowlist serves only the new browser bundle and no longer exposes the retired JSX path.</li>
+<li>Python tests, native C sanitizer checks and Node syntax check completed SUCCESS.</li>
+<li>Browser E2E, local-device installation, live Ollama inference and production deployment remain NOT TESTED.</li>
+</ul>
+<p><strong>Marker:</strong> <code>browser-ui-no-cdn-20261205</code></p>
+</section>
 </body>
 </html>
 
@@ -2821,15 +2834,28 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Marker:</strong> <code>local-gateway-error-contract-20261205</code></p>
 </section>
 
-<section id="native-ctypes-ci-integration-20261205">
-<h2>Native C ABI Python Integration CI — 2026-12-05</h2>
-<p><strong>Status:</strong> MERGED — ALL NATIVE MATRIX JOBS PASS — MAIN READ-BACK PASS.</p>
+
+<section id="local-gateway-static-file-allowlist-20261205">
+<h2>Local Gateway Static-File Exposure Fix — 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — 7/7 CHECKS PASS — MAIN READ-BACK PASS.</p>
 <ul>
-<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/325">PR #325</a> merged as <code>8bbd06856e5059cb1842eb7818d9ab8ba2edba89</code>.</li>
-<li><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47506670026">Native Core Platform Matrix run 47506670026</a> SUCCESS: Linux/Windows CMake+CTest, Android NDK arm64 cross-build, and Python-to-compiled-C ABI integration.</li>
-<li>Python integration job loaded the built shared library using <code>DRDK_C_CORE_LIBRARY</code> and ran native-core plus Diamond Brain tests.</li>
-<li>Workflow path filters now include Python bridge modules and integration tests.</li>
-<li>CI only: no Ollama/model runtime or Android device/JNI app integration was tested; no production deployment.</li>
+<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/323">PR #323</a> merged as <code>9a82385f92ecd65485590daf93cbeeaa35286c0e</code>.</li>
+<li>Python suite: 142 tests passed; static allowlist and private-path/HEAD denial covered.</li>
+<li>Only <code>/</code>, <code>/index.html</code>, <code>/styles.css</code> and <code>/app.jsx</code> are web-served. Repository source, tests, config, manifests, memory and <code>.git</code> return 404.</li>
+<li>CI contract PASS does not prove the revised code is installed on a local machine or deployed runtime; those remain NOT TESTED.</li>
 </ul>
-<p><strong>Marker:</strong> <code>native-ctypes-ci-integration-20261205</code></p>
+<p><strong>Marker:</strong> <code>local-gateway-static-file-allowlist-20261205</code></p>
+</section>
+
+
+<section id="public-workspace-registry-allowlist-20261205">
+<h2>Public Workspace Registry Route — 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — 4/4 WORKFLOW RUNS PASS — MAIN READ-BACK PASS.</p>
+<ul>
+<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/328">PR #328</a> merged as <code>20e87e510a3aaa2d8533a94a2f6d41104585e840</code>.</li>
+<li>Exactly one additional public file route: <code>/platform/navigation/saas-workspaces.json</code>; nine workspaces parsed and verified.</li>
+<li>All other platform paths and repository-private paths remain blocked by the allowlist.</li>
+<li>CI/main-readback only; local installation and deployed runtime remain NOT TESTED.</li>
+</ul>
+<p><strong>Marker:</strong> <code>public-workspace-registry-allowlist-20261205</code></p>
 </section>

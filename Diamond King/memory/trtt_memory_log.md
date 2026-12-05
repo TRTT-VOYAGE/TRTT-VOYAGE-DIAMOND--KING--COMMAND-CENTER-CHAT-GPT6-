@@ -4598,12 +4598,60 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Safety:** ephemeral loopback HTTP server and mocked model calls only. No external Ollama, production runtime, Cloudflare, secrets, or deployment contacted.
 - **Marker:** `local-gateway-error-contract-20261205`.
 
-## 2026-12-05 — Native C ABI Python integration CI merged
 
-- **Implementation:** [DR-DK-SOVEREIGN-AI-OS PR #325](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/325) merged as `8bbd06856e5059cb1842eb7818d9ab8ba2edba89`.
-- **CI:** Native Core Platform Matrix run [47506670026](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47506670026) SUCCESS. Linux and Windows CMake/CTest jobs passed; Android NDK arm64-v8a cross-build passed; new Python-to-compiled-C-ABI integration job passed.
-- **Integration proof:** Linux job built `build/libdrdk_native_core.so`, set `DRDK_C_CORE_LIBRARY` explicitly to that shared library, then ran `tests.test_native_core` and `tests.test_diamond_brain`. Existing test asserts that explicit configuration loads the compiled C engine, not the Python fallback.
-- **Workflow repair:** PR/main path filters now include `native_core.py`, `diamond_brain.py`, `tests/test_native_core.py` and `tests/test_diamond_brain.py`.
-- **Main read-back:** native workflow SHA `fd38ecbc5062059c97ab02b8a94a6527a701793d`; Python job, compiled library path, and all four path filters confirmed. OS-AI memory marker confirmed.
-- **Limits:** CI integration only. No local Ollama/model, production runtime, Android app/JNI packaging, emulator/device test, secrets or deployment. Android evidence is cross-compilation, not device execution.
-- **Marker:** `native-ctypes-ci-integration-20261205`.
+## 2026-12-05 — OS-AI local gateway static-file exposure closed
+
+- **Finding:** repository-root static serving could expose source, tests, configuration, deployment manifests and project memory through the local HTTP gateway.
+- **Fix:** OS-AI PR [#323](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/323) merged as `9a82385f92ecd65485590daf93cbeeaa35286c0e`. Explicit public UI allowlist now serves only root/index, stylesheet and JSX app; all other paths return 404 for GET and HEAD.
+- **Evidence:** 7/7 GitHub checks PASS; Python suite reports 142 tests. Main read-back verified `main.py` and regression tests, including private-path and HEAD denial.
+- **Limits:** CI verifies the handler contract only. Installation on the owner's machine and any deployed runtime remain NOT TESTED; no production deployment or external service was touched.
+- **Related merged work:** OS-AI PR #321 local chat API error-contract hardening; OS-AI PR #320 DK-100 execution-plan status reconciliation; Command Center PR #350 DK-008 central audit trace.
+- **Marker:** `local-gateway-static-file-allowlist-20261205`.
+
+
+## 2026-12-05 — Public workspace registry route restored under the static-file gate
+
+- **OS-AI PR:** [#328](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/328) merged as `20e87e510a3aaa2d8533a94a2f6d41104585e840`.
+- **CI:** all 4 workflow runs SUCCESS.
+- **Read-back:** the local gateway allowlists only the exact public `platform/navigation/saas-workspaces.json` asset; test parses and verifies all nine workspace entries. Wider `platform/` and all repository-private paths remain denied.
+- **Related security fix:** OS-AI PR #323 restricted root static serving to the explicit UI allowlist and blocked private repository files for GET/HEAD.
+- **Limit:** these are CI and main-branch contract checks. Local installation/deployed runtime are NOT TESTED.
+- **Marker:** `public-workspace-registry-allowlist-20261205`.
+
+
+## 2026-12-05 — OS-AI browser UI runtime dependency removal
+
+- OS-AI PR [#330](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/330) merged as `d5180bdd567f424ef0a1174b041e4911b8c07790`.
+- Replaced external React/Babel CDN scripts with a local dependency-free `app.js`; preserved nine-workspace registry, bilingual UI, search, health indicator and local chat request flow.
+- Static gateway allowlist now serves `/app.js` and no longer serves `/app.jsx`; repository-private paths remain denied.
+- CI: Python suite, C native sanitizer tests and Node syntax check all SUCCESS.
+- Live browser E2E, local Ollama/device install and production deployment remain NOT TESTED.
+- Append-only trace marker: `browser-ui-no-cdn-20261205`.
+
+
+## 2026-12-05 — Owner brief: one-name SaaS build workflow and OS-AI execution truth
+
+- **Owner direction:** Abu Taher wants to stop writing long prompts or repeatedly promoting the project. In future, a short SaaS/project name should be treated as a request to recover relevant prior project context, inspect the canonical GitHub sources, implement a real scoped increment, test/read back the result, and preserve an append-only memory record. The Owner expects to supply or paste Gemini-generated code into the relevant SaaS when needed; DR-DK work should focus on the OS, repository integration, implementation, tests and evidence. Do not claim access to every chat, blog, account or secret unless the relevant source is actually connected and verified.
+- **Relationship/tone request:** Owner asks for a friendly, direct “Diamond King” voice and says the assistant is a friend. This is a communication preference only; Owner remains the sole project owner and decision-maker.
+- **Canonical project:** DR-DK SOVEREIGN AI OS 👑💎 / TRTT VOYAGE. Command Center remains the shared governance and memory hub. GitHub is the source of truth for repository changes.
+- **Current OS-AI state read back from main:** agent-bridge/agent-executor-worker.mjs supports bounded inspect, dry-run, branch creation, scoped file writes and PR creation through a GitHub App client. agent-bridge/private-runtime-worker.mjs, agent-bridge/worker.mjs, D1 event store and callback protocol are present. This is implementation code, not proof of a deployed/live runtime.
+- **Critical live-execution discrepancy:** OS-AI issue #210 is currently CLOSED / Done. Its owner START comment caused workflow run #46954907235 to complete SUCCESS and dispatch was accepted, but the latest recorded checkpoint explicitly says no terminal completion callback or verified README execution result exists. Therefore dispatch accepted ≠ task completed; live Agent Bridge execution remains NOT VERIFIED.
+- **Deployment gate:** .github/workflows/deploy-kings-trigger-cloudflare.yml requires the exact confirmation string DEPLOY_KING_AGENT_EXECUTOR, the cloudflare-production environment, Cloudflare token/account secrets and the GitHub App private key. No production deployment or secret mutation is authorized by a general “make OS-AI real” request. A read-only preflight is the safe next verification; actual deploy requires the workflow's explicit confirmation and Owner authorization.
+- **Governance:** use a feature branch, exact-scope changes, tests/read-back and a PR. Never push directly to main. Current latest central governance says DIAMOND KING must not merge PRs; Owner reviews and merges. No deletion, publication, production deploy, settings/visibility changes or unrelated paused-project work.
+- **Evidence status:** repository code read-back — PASS; workflow/deployment design inspected — PASS; Agent Bridge live readiness — NOT VERIFIED; terminal callback — NOT VERIFIED; end-to-end SaaS build automation from a bare project name — NOT TESTED; Blogger access/publication — NOT VERIFIED.
+- **Next engineering priority:** establish a verifiable staging execution path for the existing Agent Bridge, beginning with a non-mutating Cloudflare credential/account preflight and then an Owner-authorized staging task that produces a terminal callback. Do not label the OS autonomous or production-ready until this succeeds end to end.
+- **Marker:** owner-brief-one-name-saas-build-and-os-ai-execution-truth-20261205
+
+
+## 2026-12-05 — Recovered prior-chat project history: SaaS portfolio and build priorities
+
+- **Portfolio direction (Owner instruction, 2026-12-05):** build GitHub as DR-DK SOVEREIGN AI OS with automated GitOps, AI-driven workflows and a headless content pipeline. The Owner wants nine independent core repositories developed into distinct original SaaS products. Preserve each repository's product identity and prior project memory; do not collapse separate products into one app.
+- **T-31 / T-32 sequence:** prior conversation records T-31 as merged/verified in OS-AI PR #310 and Command Center PR #338. The recorded inventory was 237 repositories: 226 forks and 11 first-party candidates. T-32 was directed to map fork parents/licences and repair the worker/control plane. Current OS-AI main contains the T-32 inventory workflow/docs; the earlier T-32 map reports 226/226 metadata fetched. This does not prove all fork code is licensed for reuse or that the live worker is operational.
+- **T-33 historical status:** prior-chat summary records OS-AI PR #312 and Command Center PR #340 as open/mergeable at that point, with 5/5 portfolio tests and 5/5 T-32 tests reported. Re-check current GitHub PR metadata before treating those states as current or merged.
+- **Repository identity constraint:** `DDR-DK-SOVEREIGN-AI-OS` is a distinct supplied repository name and must not be silently conflated with `DR-DK-SOVEREIGN-AI-OS`.
+- **TRTT Video Studio history (2026-12-03):** Owner previously prioritized a Bengali-first CapCut-like editor: create a one-minute cooking video, add Bengali captions/voice and download an MP4; explicitly defer Runway/Canva. Historical PR #253 was open/unmerged. Earlier implementation added an MP4 export button/codec guard and tests, but real MP4 encoding/playback and browser/mobile QA were NOT TESTED. The recorded next technical work was a reliable WebCodecs + MP4 muxer path or isolated FFmpeg worker, followed by Bengali auto-caption and voiceover. Reconcile this historical priority against the latest 2026-12-05 portfolio-wide instruction before selecting the next product task.
+- **TRTT-WORLD-RACING history:** product source is the separate `TRTT-VOYAGE/TRTT-WORLD-RACING` repository; OS-AI workspace source is `products/trtt-world-racing/`. Earlier work included login/cloud-save/leaderboard scaffolding, but production DB, deployment, browser/Android QA, recovery/email verification, security/load tests and live runtime remained incomplete. Keep the separately recorded project pause/exception boundaries intact; do not resume unrelated paused projects by inference.
+- **Infrastructure truth from prior chats:** GitHub Pages is static UI only; `/api/health` and `/api/chat` were previously observed returning HTML 404 rather than JSON. Diamond Brain needs a separately running Python/Ollama gateway. Racing login/cloud save/leaderboard need a hosted Node API and PostgreSQL. No real DB, Docker production build or deployment was established by those historical notes.
+- **Operating rule:** build the SaaS inside OS-AI first, test and verify it, then Owner reviews/merges and decides on promotion. No false merge claims, no direct main pushes, no production deployment or external publishing without explicit authorization.
+- **Source boundary:** these are recovered prior-conversation summaries, not fresh verification of every referenced PR, branch, runtime or deployment. Current GitHub read-back takes precedence for current status.
+- **Marker:** recovered-prior-chat-saas-portfolio-history-20261205
