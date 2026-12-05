@@ -4597,3 +4597,13 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Main read-back:** `main.py`, `diamond_brain.py`, workflow, API tests, health tests, Diamond Brain tests and OS-AI memory fetched from main; expected code and marker confirmed.
 - **Safety:** ephemeral loopback HTTP server and mocked model calls only. No external Ollama, production runtime, Cloudflare, secrets, or deployment contacted.
 - **Marker:** `local-gateway-error-contract-20261205`.
+
+
+## 2026-12-05 — OS-AI local gateway static-file exposure closed
+
+- **Finding:** repository-root static serving could expose source, tests, configuration, deployment manifests and project memory through the local HTTP gateway.
+- **Fix:** OS-AI PR [#323](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/323) merged as `9a82385f92ecd65485590daf93cbeeaa35286c0e`. Explicit public UI allowlist now serves only root/index, stylesheet and JSX app; all other paths return 404 for GET and HEAD.
+- **Evidence:** 7/7 GitHub checks PASS; Python suite reports 142 tests. Main read-back verified `main.py` and regression tests, including private-path and HEAD denial.
+- **Limits:** CI verifies the handler contract only. Installation on the owner's machine and any deployed runtime remain NOT TESTED; no production deployment or external service was touched.
+- **Related merged work:** OS-AI PR #321 local chat API error-contract hardening; OS-AI PR #320 DK-100 execution-plan status reconciliation; Command Center PR #350 DK-008 central audit trace.
+- **Marker:** `local-gateway-static-file-allowlist-20261205`.
