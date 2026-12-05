@@ -4449,3 +4449,17 @@ Verification: Source files were fetched from the feature branch before update. P
 - **Counter:** current canonical governance on main remains 220. The Owner's latest message states a conditional reduction from 270 to 200 if work is not completed within T-30. This is recorded as a conditional Owner directive, not an instruction to change the canonical counter immediately. The 270 target itself is not currently present in canonical main governance. No counter change is made by this PR.
 - **Scope boundary:** no PR was merged/closed/modified; no source product repositories were changed; no deployment, external publication, GitLab mirror, secret/settings change or destructive action was performed.
 - **Marker:** t21-current-ledger-reconciliation-20261205
+
+
+## T-24 — Full PR #1–#334 inventory and memory reconciliation — 2026-12-05
+
+- Current GitHub inventory: 334 contiguous PR numbers, #1–#334; 332 entries returned by the connected account's authored-PR listing plus separately fetched Dependabot PRs #127 and #128. No number gaps.
+- Current states: 299 CLOSED / MERGED; 35 CLOSED / NOT MERGED; 0 OPEN. Classification uses GitHub state + merged boolean + merged_at. Closed-unmerged PRs are not counted as successful merges.
+- PRs #331–#334 now return CLOSED / MERGED, with merge commits respectively d84ff1f7a4a581f0c61dbb84bc7c9355388d8c67, c7e64a2a925126ae90cac489883f800d499da8d3, 9d2c13141bc04d80ef743f5ec02fdd43cc7ed07e and 1deda04bc90455b7d846a90def38f5072d581dfc. This corrects earlier OPEN/UNMERGED chat snapshots. This T-24 audit did not call any merge operation and does not attribute those merges to a person.
+- PR #322 merged range audit: Triggers 14–17, 19–21 have merge evidence; Trigger 18 remains a gap; Triggers 22–219 are blocked because task definitions are absent; 14–219 overall NOT COMPLETE. PR #292 Trigger 420 is merged but canonical governance remains 220.
+- Current main read-back markers: T18 recovery absent from both memory and HTML; T19 recovery absent from memory but present in HTML; T20 recovery present in memory but absent in HTML; T21 marker present in both. These are retention gaps after merged PRs, not proof the PRs were never merged. Any future repair must be additive.
+- T-23 numbering conflict: OS-AI registry labels ID 23 fork-provenance-audit; OS-AI architecture blueprint labels item 23 read-only metadata adapter. The current prompt T-23 scope is NOT VERIFIED; do not assume either definition is the user's T-23 prompt.
+- Current prompt sequence T-1…T-24 and historical 220-trigger ledger are separate numbering systems. Exact original T-16…T-20 prompts remain unavailable in accessible records. Owner's 270 target and conditional 270→200 at T-30 are not verified as a canonical counter change; main governance remains 220.
+- Ordered next work: (1) preserve full inventory; (2) additive T18–T21 memory/HTML reconciliation; (3) recover prompt sequence from source evidence; (4) resolve T23 definition conflict; (5) read-only triage of 35 closed-unmerged PRs; (6) create bounded queue for undefined future tasks; (7) seek Owner decision on 220/270/200 governance.
+- **Standing Owner rule:** no PR merges by the agent, no merge attempts, no PR close/reopen/rebase, no force-push or branch deletion. This task made no merge or PR-state mutation.
+- **Marker:** t24-pr-1-334-memory-reconciliation-20261205
