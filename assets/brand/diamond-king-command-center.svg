@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">DIAMOND KING COMMAND CENTER — TRTT Voyage</title><desc id="desc">Original DR-DK visual identity for DIAMOND KING COMMAND CENTER. OWNER CONTROL DESK · COMMANDS · MEMORY · AUDIT.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#25213E"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#67E8F9"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/><circle cx="70" cy="40" r="180" fill="#67E8F9" opacity=".06"/><circle cx="1120" cy="290" r="220" fill="#67E8F9" opacity=".05"/>
+<path d="M64 70 H600" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="132" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">DIAMOND KING COMMAND CENTER</text>
+<text x="72" y="174" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">OWNER CONTROL DESK · COMMANDS · MEMORY · AUDIT</text>
+<text x="72" y="258" fill="#FFFFFF" opacity=".72" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="3">TRTT VOYAGE · DR-DK SOVEREIGN AI OS</text>
+<path d="M70 282 H570" stroke="#FFFFFF" stroke-width="1" opacity=".22"/>
+<rect x="700" y="55" width="390" height="190" rx="18" fill="#11152D" stroke="#67E8F9" stroke-width="4"/><path d="M700 95 H1090" stroke="#67E8F9" stroke-width="3"/><g fill="#67E8F9"><circle cx="730" cy="76" r="6"/><circle cx="752" cy="76" r="6"/><circle cx="774" cy="76" r="6"/></g><g fill="#FFFFFF" font-family="monospace" font-size="18"><text x="730" y="130">$ drdk inspect</text><text x="730" y="162">✓ identity locked</text><text x="730" y="194">✓ evidence captured</text><text x="730" y="226">_ awaiting approval</text></g>
+</svg>
