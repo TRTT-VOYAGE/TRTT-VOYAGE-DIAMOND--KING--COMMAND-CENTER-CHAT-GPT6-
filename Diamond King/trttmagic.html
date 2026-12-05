@@ -2620,6 +2620,20 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>PR #336:</strong> OPEN / UNMERGED, one commit ahead of main; Owner review only. No merge or merge attempt by the agent.</p>
 <p><strong>Marker:</strong> <code>t26-pr-1-335-master-workflow-blueprint-20261205</code></p>
 </section>
+
+<section id="t29-nine-repository-rules-memory-audit-20261205" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-05 — T-29 Nine Designated Repository Rules &amp; Memory Audit</h2>
+<p><strong>Scope:</strong> Read-only metadata and selected default-branch governance/memory checks across the nine Owner-designated repositories. No product repository was changed.</p>
+<p><strong>Current mapping:</strong> TRTT-VOYAGE → ALL-LIVE; FREE-TOOLS → DR-DK-SAAS-NEW; ASHES-FALL-KING → DK-IDEAS-GODOWN; DOAMOND-KING--CHAT-GPT6 → ALL-BACK-UP. ABU-TAHER and lowercase abu-taher resolve to the same repository ID 529331693. Full mapping and IDs are in the T-29 audit report.</p>
+<p><strong>High-priority finding:</strong> Diamond King Private Vault repository ID <code>1471738231</code> currently reports PUBLIC, although its README describes a private workspace and older provenance records call it private. No visibility change or content/secret scan was performed; secret exposure is NOT VERIFIED. Owner decision required.</p>
+<p><strong>Merge rule:</strong> Older repository files conflict, but the latest Owner instruction controls: DIAMOND KING must never merge or attempt to merge any PR.</p>
+<p><strong>Counter:</strong> Owner-stated target is 265; canonical main still records 220. Not yet reconciled in canonical governance.</p>
+<p><strong>PR #336 correction:</strong> GitHub now reports CLOSED / MERGED at 2026-12-05T06:50:36Z; the prior T-26 memory/HTML OPEN / UNMERGED status is stale. Merge actor is not attributed.</p>
+<p><strong>T-28:</strong> The OS-AI branch exists but is identical to main (0 commits ahead/behind, 0 changed files); no code or PR was delivered.</p>
+<p><strong>Limitations:</strong> Full recursive branch/history, security/secrets, workflow, deployment and backup-restore audits remain NOT TESTED / NOT VERIFIED. No product, visibility, settings or external changes were made.</p>
+<p><strong>Marker:</strong> <code>t29-nine-repository-rules-memory-audit-20261205</code></p>
+</section>
+
 </body>
 </html>
 

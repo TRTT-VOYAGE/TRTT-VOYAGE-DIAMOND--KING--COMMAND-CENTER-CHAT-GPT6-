@@ -4475,3 +4475,18 @@ Verification: Source files were fetched from the feature branch before update. P
 - T-26 artifact PR #336: OPEN / UNMERGED at last read-back; one commit ahead of main, zero behind; blueprint file read-back contains exactly 335 unique numbered entries (#1–#335), with no missing numbers. Owner review only.
 - No merge, merge attempt, close/reopen, rebase, force-push, branch deletion, deployment or external publication was performed.
 - **Marker:** t26-pr-1-335-master-workflow-blueprint-20261205
+
+
+## T-29 — Nine designated repository rules and memory audit — 2026-12-05
+
+- Audited the nine Owner-designated repository aliases against live GitHub metadata and selected default-branch README/rules/memory paths. Current-name mapping and IDs are recorded in `docs/T29-NINE-REPOSITORY-RULES-AND-MEMORY-AUDIT-2026-12-05.md`.
+- Current mappings: `TRTT-VOYAGE` → `TRTT-VOYAGE-ALL-LIVE`; `TRTT-VOYAGE-FREE-TOOLS` → `DR-DK-SAAS-NEW`; `TRTT-VOYAGE-ASHES-FALL-KING` → `DK-IDEAS-GODOWN`; `TRTT-VOYAGE-DOAMOND-KING--CHAT-GPT6` → `TRTT-VOYAGE-ALL-BACK-UP`. `ABU-TAHER` and lowercase `abu-taher` resolve to the same GitHub repository ID 529331693.
+- Local governance found: ALL-LIVE `AGENTS.md` + `.github/copilot-instructions.md`; OS-AI owner-directed, anti-fabrication, owner-only trigger and governance-contract docs plus append-only memory; Command Center `AGENTS.md`, Central Operating Policy, owner-merge policy, canonical memory and HTML trace; Learning Journey `PROJECT-RULES.md` + `JOURNAL-RULES.md`; Ideas Godown README governance; Private Vault local protection rules, decision log and project-state memory. Other designated repositories had no `AGENTS.md` or expected `Diamond King/memory/trtt_memory_log.md` at the checked paths.
+- **High-priority discrepancy:** Private Vault repository ID 1471738231 currently reports PUBLIC visibility, while its README calls it private and older OS-AI provenance records describe it as private. No visibility change or content/secret scan was performed; secret exposure is NOT VERIFIED. Owner decision required.
+- **Merge precedence:** older docs contain conditional delegated-merge language, but the Owner's latest standing instruction prohibits DIAMOND KING from merging or attempting to merge any PR. This stricter instruction governs.
+- **Counter:** Owner's T-25 instruction states target 265; canonical Command Center main still records 220. The 265 target is recorded as Owner-stated, not as a canonical counter update. Prompt sequence and historical 220 ledger remain distinct.
+- **Correction:** GitHub now reports Command Center PR #336 CLOSED / MERGED at 2026-12-05T06:50:36Z (head a1b07d032159c8a5de10bf5707b1ed4baec0b450); existing main memory/HTML still say OPEN / UNMERGED. Merge actor is not attributed. This is an additive correction only.
+- **T-28 status:** OS-AI branch `feature/t28-os-ai-dashboard-task-feed-20261205` is identical to main (0 ahead, 0 behind, 0 changed files); no code or PR was delivered; branch retained.
+- No product repository was changed; no secret values were accessed; no visibility, settings, deployment, publication, transfer, deletion, archive or merge was performed. No existing PR was modified; this audit PR is submitted separately for Owner review.
+- Audit is limited to the nine designated repositories and selected default-branch paths. Full recursive history/branch/workflow/secret/security/backup/deployment verification remains NOT TESTED / NOT VERIFIED.
+- **Marker:** `t29-nine-repository-rules-memory-audit-20261205`
