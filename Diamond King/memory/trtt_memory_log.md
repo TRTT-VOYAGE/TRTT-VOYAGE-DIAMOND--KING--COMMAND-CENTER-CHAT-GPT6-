@@ -4617,3 +4617,13 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Related security fix:** OS-AI PR #323 restricted root static serving to the explicit UI allowlist and blocked private repository files for GET/HEAD.
 - **Limit:** these are CI and main-branch contract checks. Local installation/deployed runtime are NOT TESTED.
 - **Marker:** `public-workspace-registry-allowlist-20261205`.
+
+
+## 2026-12-05 — OS-AI browser UI runtime dependency removal
+
+- OS-AI PR [#330](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/330) merged as `d5180bdd567f424ef0a1174b041e4911b8c07790`.
+- Replaced external React/Babel CDN scripts with a local dependency-free `app.js`; preserved nine-workspace registry, bilingual UI, search, health indicator and local chat request flow.
+- Static gateway allowlist now serves `/app.js` and no longer serves `/app.jsx`; repository-private paths remain denied.
+- CI: Python suite, C native sanitizer tests and Node syntax check all SUCCESS.
+- Live browser E2E, local Ollama/device install and production deployment remain NOT TESTED.
+- Append-only trace marker: `browser-ui-no-cdn-20261205`.
