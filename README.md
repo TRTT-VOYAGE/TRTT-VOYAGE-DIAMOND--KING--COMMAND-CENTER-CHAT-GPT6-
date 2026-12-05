@@ -24,6 +24,13 @@
 
 </div>
 
+
+<div align="center">
+
+<img src="assets/brand/diamond-king-command-center.svg" alt="DIAMOND KING COMMAND CENTER — original DR-DK brand artwork" width="100%" />
+
+</div>
+
 ---
 
 # trttvoyage-diamond-king-chatgpt-6
