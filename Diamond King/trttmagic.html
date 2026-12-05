@@ -2663,6 +2663,19 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Marker:</strong> <code>t33-nine-saas-portfolio-20261205</code></p>
 </section>
 
+
+<section id="browser-ui-no-cdn-20261205">
+<h2>Browser UI Runtime Independence — 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — CI PASS — APPEND-ONLY AUDIT TRACE.</p>
+<ul>
+<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/330">PR #330</a> merged as <code>d5180bdd567f424ef0a1174b041e4911b8c07790</code>.</li>
+<li>External React/Babel CDN scripts replaced by a dependency-free local <code>app.js</code>; bilingual nine-workspace UI and local gateway integration preserved.</li>
+<li>Static allowlist serves only the new browser bundle and no longer exposes the retired JSX path.</li>
+<li>Python tests, native C sanitizer checks and Node syntax check completed SUCCESS.</li>
+<li>Browser E2E, local-device installation, live Ollama inference and production deployment remain NOT TESTED.</li>
+</ul>
+<p><strong>Marker:</strong> <code>browser-ui-no-cdn-20261205</code></p>
+</section>
 </body>
 </html>
 
