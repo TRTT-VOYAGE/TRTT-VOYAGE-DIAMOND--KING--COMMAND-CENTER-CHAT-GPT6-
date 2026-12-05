@@ -4549,3 +4549,16 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Command Center PR:** [#346](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/346) — OPEN, unmerged, Owner review required.
 - **Related documentation PRs:** OS-AI #317 and ABU-TAHER #27 — both OPEN and unmerged at this record update.
 - **CI snapshot:** CodeQL for the initial Command Center head was IN_PROGRESS; the updated head must be checked independently.
+
+
+## 2026-12-05 — OS-AI control-plane branch policy correction (verified)
+
+- **Implementation:** [DR-DK-SOVEREIGN-AI-OS PR #318](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/318) — CLOSED / MERGED; merge commit `8c4bd58f37dcd3b795e6cb0c7a8872fa05f2c64e`.
+- **Finding corrected:** policy previously rejected `main`, `master`, and `develop` when used as PR base targets, even when writes were directed to a separate `feature/*` branch. PR base and write branch are now treated as separate concepts.
+- **Policy change:** protected branches are allowed as review targets; write-capable `feature_branch` / `draft_pr` requests require a distinct safe `feature/*` ref. Protected, equal-to-base, dot/path-traversal, `.lock`, and malformed refs are rejected.
+- **Contract and tests:** task schema now requires `feature_branch` for write-capable proposals. Regression coverage includes main as valid PR base, protected branch rejection, base/feature equality, and path-traversal rejection.
+- **CI:** all five associated checks completed SUCCESS: Control Plane Validation #47504684486; Local Brain Starter CI #47504684467; Clickable Trigger Control Panel #47504684488; Sovereign Command Router #47504684492; Diamond King Hub Validation #47504684491.
+- **Main read-back:** policy, schema, tests and OS-AI append-only memory fetched from `main`; corrected branch semantics and test markers verified.
+- **Safety:** no direct main write, repository execution, merge automation, secret access, publication, deployment or runtime activation added.
+- **Remaining runtime boundary:** this fixes the policy layer only. Live local Ollama inference, task execution adapters, and cross-repository runtime remain separate capabilities requiring their own tests and explicit enrollment.
+- **Marker:** `osai-control-plane-branch-policy-20261205`.
