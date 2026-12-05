@@ -4575,3 +4575,16 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Runtime boundary:** The editorial workflow remains nested under `templates/DR-DK-FORK-TEMPLATE/`; it is not an active root workflow in OS-AI. Standalone template activation and live daily execution remain NOT TESTED. No Blogger publication or production deployment is claimed.
 - **Wiki scope boundary:** Changes applied to version-controlled `wiki/` folders only; native GitHub Wiki tab content was not independently inspected or edited.
 - **Preservation:** This reconciliation only appends current-state evidence. No historical memory, HTML, Wiki, or project content was deleted or rewritten.
+
+
+## 2026-12-05 — DK-008 Callback Integrity Audit activated in deterministic CI
+
+- **OS-AI implementation PR:** [DR-DK-SOVEREIGN-AI-OS #319](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/319) — CLOSED / MERGED; merge commit `97b22fcab093c994792643a08a0a623decbacadf`.
+- **Trigger registry:** active trigger IDs 1–8; implemented count 8/100; 92 remain planned and fail closed.
+- **Gap fixed:** callback validation handlers and a dedicated callback integrity test suite existed, but DK-008 was marked planned and was not executed by the 100-trigger worker.
+- **Integration:** DK-008 now runs on feature-branch validation and explicit workflow_dispatch. The trigger runner emits a dedicated non-secret receipt with production ingress, runtime, D1 and executor contact flags set false.
+- **CI evidence:** OS-AI execution worker run [#47505300638](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47505300638) — SUCCESS. Step 20 “Run Trigger 008 callback integrity audit”, step 27 receipt creation and step 28 artifact upload all SUCCESS. Receipt artifact `dk-trigger-008-callback-integrity-1013` (ID `15926605481`).
+- **Additional PR checks:** Sovereign Command Router, Engine Foundation Metadata Pilot, Local Brain Starter CI, Clickable Trigger Control Panel, Core-03 Public Metadata Pilot and Diamond King Hub Validation all COMPLETED / SUCCESS.
+- **Main read-back:** registry, worker workflow, receipt runner, trigger plan and append-only OS-AI memory fetched from `main`; DK-008 status and active count verified.
+- **Safety boundary:** tests used in-process handlers, fake stores and synthetic credentials only. No production Cloudflare Worker, D1, secrets, executor, GitHub App, LLM, publishing or deployment was contacted or activated.
+- **Marker:** `dk008-callback-integrity-audit-20261205`.
