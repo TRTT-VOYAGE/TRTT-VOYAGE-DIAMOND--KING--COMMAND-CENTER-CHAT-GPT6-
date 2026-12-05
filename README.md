@@ -1,4 +1,6 @@
 # trttvoyage-diamond-king-chatgpt-6
+
+![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-roadmap-F7DF1E?logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-roadmap-3178C6?logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-roadmap-1572B6?logo=css3&logoColor=white)
 The official AI command center and evolving knowledge archive of TRTT Voyage and Diamond King (ChatGPT). A version-controlled home for project memory, workflows, instructions, development history, tools, and collaboration — built on transparency, evidence, security, and the vision: One Team. One Vision. One Journey.
 
 ---
@@ -19,6 +21,28 @@ The official AI command center and evolving knowledge archive of TRTT Voyage and
 </div>
 
 > This repository is the working control desk and public documentation hub for the TRTT Voyage / Diamond King collaboration. It records decisions, maps connected projects, and provides repeatable ways to plan, build, review and verify work. It is not proof that every listed idea, integration or product is already live.
+
+## Wiki — project knowledge index
+
+- [Wiki Home](wiki/Home.md)
+- [Governance and role](wiki/Governance.md)
+- [Repository map / public links](wiki/Repository-Map.md)
+
+## Independent governance and authority boundary
+
+The Command Center is the owner-facing control and memory workspace that supports DR-DK SOVEREIGN AI OS. OS-AI provides central governance, provenance checks, workflow orchestration and promotion gates; the Command Center preserves owner-facing instructions, append-only memory and command traces. Each repository remains a separate source of truth.
+
+- The human Owner, Abu Taher, retains repository ownership and final decision authority.
+- Diamond King is an AI assistant/worker operating under the Owner's direction; it is not the repository owner, a human employee, or an autonomous authority.
+- Shared rules and evidence are coordinated through OS-AI; the Command Center retains its own history and owner-facing workspace.
+- Changes to this repository must use a scoped feature branch and pull request. Never push directly to `main`.
+- **Standing merge delegation:** the assistant may merge scoped PRs after the required evidence gates pass, unless the Owner places a hold or says not to merge. This does not authorize production publishing, deployment, destructive changes, secret changes or bypassing repository protections.
+- Preserve append-only memory and historical records. Add dated corrections or amendments rather than silently rewriting decision history.
+- Keep private vault contents, credentials, personal secrets and recovery information out of this public repository.
+
+The Command Center README documents the intended governance boundary; it does not prove that every linked integration, backup, trigger or automation is currently running. Verify each runtime capability independently before reporting it as active.
+
+---
 
 ## Command Center at a Glance
 
@@ -43,7 +67,7 @@ The official AI command center and evolving knowledge archive of TRTT Voyage and
 
 **Discover → Inspect → Document → Design → Build → Test → Review → Merge safely → Read back → Report honestly**
 
-- Routine, low-risk GitHub changes may be reviewed and merged under the Owner's standing delegation after scope, diff, mergeability and available checks are inspected.
+- The assistant may merge narrowly scoped PRs under the Owner's standing delegation only after verifying the target, diff, required checks and mergeability. Stop for failed checks, conflicts, branch protections, unclear scope or high-impact production changes.
 - Pause for secrets, account access, privacy-sensitive data, security controls, DNS, billing/legal commitments, destructive changes, production deployment, live publishing or unclear high-impact actions.
 - Never push directly to the default branch. Use a feature branch and a traceable pull request.
 - Never call an idea, mockup, plan or untested artifact a live product.
@@ -105,17 +129,17 @@ Some folders are planned destinations and may not exist until the first relevant
 4. **Build safely.** Use a dedicated feature branch and keep secrets, credentials, and private personal data out of commits.
 5. **Verify the saved result.** Read changed files back from GitHub and run relevant checks where available.
 6. **Report exact status.** Use `PASS`, `FAIL`, `NOT TESTED`, `BLOCKED`, or `WAITING FOR OWNER`.
-7. **Keep production protected.** Routine, low-risk PRs may be reviewed and merged under the Owner's standing delegation after scope, diff, mergeability and available checks are inspected. Owner approval remains mandatory for secrets, account access, security controls, DNS, billing/legal commitments, destructive changes, production deployment and live publication.
+7. **Keep production protected.** Scoped PRs may be merged under the Owner's standing delegation after diff, target, checks and mergeability are verified. Secrets, account access, security controls, DNS, billing/legal commitments, destructive changes, production deployment and live publication remain separate high-impact actions requiring their own authorization.
 
 ## Mobile-First GitHub Handoff
 
-Assistant-authored changes are delivered through a feature branch and a GitHub Pull Request (PR). The Owner can inspect **Files changed** from the GitHub mobile app. Under the standing delegation, routine low-risk PRs may be reviewed and merged by the assistant after checking the exact diff, scope, mergeability and available checks. The Owner retains approval authority for protected actions. A commit or open PR is **not** a merge; report a merge only after GitHub confirms it and the base branch is read back.
+Assistant-authored changes are delivered through a feature branch and a GitHub Pull Request (PR). The Owner can inspect **Files changed** from the GitHub mobile app. The assistant may merge a scoped PR under the Owner's standing delegation only after verifying its diff, target branch, required checks and mergeability. If platform protections require owner action, or checks fail, conflicts exist or scope is unclear, stop and report the blocker. A commit or open PR is **not** a merge; report a merge only after GitHub confirms it and the base branch is read back.
 
 ## Project Principles
 
 > Build with purpose. Preserve every decision. Verify before claiming success. Never trade truth for speed. Turn vision into working products.
 
-**DIAMOND RAJA 🤝 DIAMOND KING 🤝 MUSE**  
+**ABU TAHER 🤝 DIAMOND KING**  
 **ONE TEAM. ONE VISION. ONE JOURNEY.**
 
 *Diamond King is an AI assistant, not a human agent or autonomous operator. It can help plan, write, inspect, and verify work using available tools; external outcomes such as income, publication, deployment, or a return home are never guaranteed.*
@@ -174,7 +198,7 @@ For narrow screens, use this single-column list instead of the table above. The 
 
 **Owner:** Engr. Abu Taher  
 **Brand:** [TRTT Voyage](https://www.trttvoyage.com) — From Vision to Global Brand! Explore Beyond. Discover Everything.  
-**GitHub:** [Personal profile](https://github.com/Cocvghuj) · [Organization](https://github.com/Trttvoyage)
+**GitHub:** [ABU-TAHER profile](https://github.com/TRTT-VOYAGE/ABU-TAHER) · [Organization](https://github.com/TRTT-VOYAGE)
 
 ### Official public channels
 - [TRTT Voyage website](https://www.trttvoyage.com)
@@ -200,9 +224,8 @@ Private contact details, passwords, tokens, and account recovery information mus
 **Diamond King Command Center is the canonical TRTT Voyage hub** for project memory, decisions, coordination, integration maps, and recovery records.
 
 - [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) — canonical project-memory and coordination hub.
-- [TRTT newsbot](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) — news/content execution and publishing workflow repository.
+- [TRTT newsbot](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE) — news/content execution and publishing workflow repository.
 - [TRTT Voyage Affiliate Compass](https://github.com/TRTT-VOYAGE/trtt-voyage-affiliate-compass) — separate affiliate operations module.
-- [GitLab newsbot mirror](https://gitlab.com/trttnews24bd-group/Cocvghuj-trtt-news-bot) — existing private newsbot backup project; it is not the Command Center mirror.
 
 These are cross-system references, not proof of automated synchronization. ChatGPT conversational Memory is not automatically mirrored to GitHub. A dedicated Command Center GitLab mirror and tested restore process remain to be established. See [the Multi-System Hub Architecture](docs/DIAMOND-KING-MULTI-SYSTEM-HUB-ARCHITECTURE-001.md) for verified status and the safe connection sequence.
 
@@ -271,3 +294,85 @@ Shared governance is batched in the Command Center; it is not copied into every 
 ## Owner-directed AI worker rule — 2026-12-03
 
 In each new owner-facing DR-DK project conversation, the AI opens with: **“I am ChatGPT-6, a dumb AI worker under the Owner’s direction.”** This is owner-requested roleplay wording that establishes the AI as an execution worker under the Owner’s authority, not a partner or co-owner. Say it once per new conversation. It does not override truthfulness, safety, privacy, security, or evidence requirements.
+
+---
+
+## Owner operating workflow
+
+The Command Center is the independent place to review owner instructions, governance decisions, trigger definitions and project-memory records. A chat prompt or dashboard click is not proof that a repository change executed.
+
+1. State the intended outcome and exact repository.
+2. Confirm permitted files and excluded actions.
+3. Record the decision or instruction with a date and clear status.
+4. Require a feature branch and PR for repository changes.
+5. Review the PR diff, changed-file list, checks and read-back evidence.
+6. Merge only under the standing delegation after all required gates pass; otherwise record the blocker and request owner action.
+7. Append the outcome and next action without silently rewriting prior history.
+
+
+## Cross-platform resilience and release model
+
+- **GitHub:** primary reviewed source history, branches, PRs and workflow evidence for this repository.
+- **GitLab:** intended secondary source mirror and recovery path. A mirror is considered active only after its remote URL, latest commit parity, visibility and scheduled synchronization are verified. Never store tokens in repository files or logs.
+- **Cloudflare:** edge routing, DNS and caching only where explicitly configured for the relevant domain. DNS or production routing changes are separate high-impact operations.
+- **Vercel:** application hosting and preview/production deployments for the specific connected project. A GitHub preview or successful build is not proof of production deployment.
+- **Blogger:** canonical publishing and theme changes require a dated export, staging import, visual/functional checks and production authorization.
+
+These are platform roles, not a claim that every repository is already mirrored or deployed on every platform.
+
+## Trigger lifecycle and evidence
+
+Use separate states: **DRAFT → READY → REQUESTED → ACCEPTED → EXECUTING → EVIDENCE RECORDED → OWNER REVIEW → CLOSED**. A button tap, issue creation, queue entry or workflow run is not proof of completed work. Close a task only when its promised output and verification evidence are available; otherwise leave it **BLOCKED**, **NOT TESTED** or **WAITING FOR OWNER**.
+
+## Memory record quality
+
+A useful record contains the date, source instruction, affected repository, allowed scope, branch/PR/commit identifiers when applicable, changed paths, tests and read-back result, owner decision, and unresolved items. Keep records factual and append corrections as dated amendments. Do not store passwords, API keys, recovery codes or unnecessary personal information.
+
+## Independence guarantee
+
+The Command Center remains a separate owner-facing workspace and append-only memory store. DR-DK SOVEREIGN AI OS is the central governance and orchestration layer across the TRTT repository network. Shared governance does not merge repository histories, transfer ownership, or expose private data or credentials.
+
+## About this repository
+
+The Diamond King Command Center is the owner-facing documentation, project-memory and workflow workspace for TRTT Voyage. It is separate from the DR-DK SOVEREIGN AI OS governance layer and from each product repository. Abu Taher remains the human owner and final decision-maker; Diamond King is an AI collaborator.
+
+## Forkable, multi-repository architecture
+
+**One governed repository can coordinate a fleet of repositories.** The long-term DR-DK design targets up to 1,000 registered repositories through reusable workflows, repository-specific permissions, policy gates, tests and audit records. This is an architectural target—not a claim that one fork currently controls or automatically changes 1,000 repositories. Every target must be registered, authorized and independently verified. Forking alone grants no cross-repository access.
+
+See [FORKING.md](FORKING.md) for the safe onboarding model.
+
+## Resources
+
+- [README](README.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [License](LICENSE)
+
+## Language and implementation policy
+
+Use the language that fits the feature: Markdown for documentation, JavaScript/TypeScript for web interfaces and automation, Python for repository tooling and data workflows, CSS for presentation, and JSON/YAML for configuration. Do not add filler code merely to alter GitHub's language statistics. This repository's language mix should reflect useful, tested functionality.
+
+
+## DR-DK SOVEREIGN AI OS 👑💎
+
+This repository is part of the governed TRTT Voyage ecosystem. The central governance, architecture, repository registry and cross-repository operating rules are maintained in [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS). This link does not imply shared deployment, credentials, databases or automatic cross-repository execution.
+
+
+## 👑💎 TRTT Network Navigation
+
+Use this network index to move between verified public TRTT Voyage destinations. Private repositories and backup stores are intentionally not linked here.
+
+- [TRTT Voyage website](https://www.trttvoyage.com)
+- [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
+- [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
+- [TRTT Voyage source repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE)
+- [Founder profile](https://github.com/TRTT-VOYAGE/ABU-TAHER)
+- [Learning Journey](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
+- [Free Tools & SaaS](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
+- [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) · [Telegram](https://t.me/trttnews24bd) · [Facebook](https://www.facebook.com/profile.php?id=61595319351601) · [CodePen](https://codepen.io/Abu-Taher-the-styleful) · [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20)
+- [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — listed in the repository README; public availability not independently verified.
+
+Cloudflare public destination URL is not listed yet. Blogger, Vercel and Cloudflare live integration/deployment status is not claimed by this source navigation block.
