@@ -2761,3 +2761,19 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p>Command Center central memory/HTML trace is submitted in <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/346">PR #346</a> (OPEN, unmerged). Related Wiki source PRs: OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/317">#317</a> and ABU-TAHER <a href="https://github.com/TRTT-VOYAGE/ABU-TAHER/pull/27">#27</a>. CodeQL on the initial Command Center head was IN_PROGRESS; the new head requires a fresh check.</p>
 <p><strong>Marker:</strong> <code>wiki-start-here-central-pr-346</code></p>
 </section>
+
+
+<section id="osai-control-plane-branch-policy-20261205">
+<h2>OS-AI Control Plane — Branch Policy Correction | 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — FIVE CI CHECKS PASS — MAIN READ-BACK PASS.</p>
+<ul>
+<li>Implementation <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/318">OS-AI PR #318</a> merged as <code>8c4bd58f37dcd3b795e6cb0c7a8872fa05f2c64e</code>.</li>
+<li>Corrected the policy distinction between protected PR base (<code>main</code>/<code>master</code>/<code>develop</code>) and the separate write branch (<code>feature/*</code>).</li>
+<li>Write proposals now require a safe, distinct feature branch. Protected refs, base/feature equality, path traversal and malformed refs fail closed.</li>
+<li>Task schema and regression tests updated. All five related CI checks completed SUCCESS.</li>
+<li>Policy, schema, tests and memory were read back from OS-AI <code>main</code>.</li>
+<li>No direct main write, cross-repository execution, secret access, publication, deployment or runtime activation was added.</li>
+<li>Live local model inference and cross-repository execution remain separate, not verified by this policy fix.</li>
+</ul>
+<p><strong>Marker:</strong> <code>osai-control-plane-branch-policy-20261205</code></p>
+</section>
