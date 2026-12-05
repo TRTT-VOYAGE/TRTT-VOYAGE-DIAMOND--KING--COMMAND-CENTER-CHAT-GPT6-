@@ -4438,3 +4438,14 @@ Verification: Source files were fetched from the feature branch before update. P
 - The five concepts remain historical README-based hypotheses only: portable privacy data vault; undefined `curly-dollop`; affiliate offer/link freshness and disclosure verifier; mobile GitHub review/policy console; privacy-first micro-utility builder. No market validation, customer evidence, code/runtime/security tests, or SaaS operation is established.
 - No changes were made to any of the five source repositories. No product implementation, merge, deployment, external publishing, secrets/settings change, or repository deletion/rename was performed.
 - **Marker:** t20-current-state-recovery-20261205
+
+
+## Trigger 21 — Current ledger reconciliation and prompt-history recovery — 2026-12-05
+
+- **Historical T-21 prompt/scope recovered:** the current prompt sequence and historical 220-trigger ledger are separate numbering systems. OS-AI Wiki `wiki/T4-GitHub-First-Program.md` records T-1…T-15 summaries, exact original T-16…T-20 user text unavailable, and historical Trigger 21/220 as Command Center queue reconciliation for PRs #286–#292. The canonical Command Center report `docs/TRIGGER-QUEUE-RECONCILIATION-2026-12-01.md` provides the full scope and evidence.
+- **Historical delivery:** PR #293 is CLOSED and MERGED (2026-12-01 03:30:22Z), merge commit `7f5f1323dca95a5b72a58ff607b1f86d2089ca5c`; it delivered the queue reconciliation report. This is not a new T-21 task and must not be duplicated.
+- **Current main ledger defect:** at this read-back, current main `Diamond King/memory/trtt_memory_log.md` and `Diamond King/trttmagic.html` contain no Trigger 21 marker, despite PR #293 being merged and the report still existing. This PR adds an additive recovery record; no earlier history is rewritten.
+- **Newer PR status snapshot:** #331 (T18), #332 (T19), and #333 (T20) each currently report OPEN and UNMERGED by the full pull-request payload. Their populated `merge_commit_sha` fields do not override `merged=false` and `merged_at=null`; do not call them merged. All are pending Owner review.
+- **Counter:** current canonical governance on main remains 220. The Owner's latest message states a conditional reduction from 270 to 200 if work is not completed within T-30. This is recorded as a conditional Owner directive, not an instruction to change the canonical counter immediately. The 270 target itself is not currently present in canonical main governance. No counter change is made by this PR.
+- **Scope boundary:** no PR was merged/closed/modified; no source product repositories were changed; no deployment, external publication, GitLab mirror, secret/settings change or destructive action was performed.
+- **Marker:** t21-current-ledger-reconciliation-20261205
