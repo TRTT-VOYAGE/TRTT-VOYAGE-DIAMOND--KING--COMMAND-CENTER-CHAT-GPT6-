@@ -2820,3 +2820,16 @@ Marker: open-pr-audit-merge-readiness-20261130
 </ul>
 <p><strong>Marker:</strong> <code>local-gateway-error-contract-20261205</code></p>
 </section>
+
+<section id="native-ctypes-ci-integration-20261205">
+<h2>Native C ABI Python Integration CI — 2026-12-05</h2>
+<p><strong>Status:</strong> MERGED — ALL NATIVE MATRIX JOBS PASS — MAIN READ-BACK PASS.</p>
+<ul>
+<li>OS-AI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/325">PR #325</a> merged as <code>8bbd06856e5059cb1842eb7818d9ab8ba2edba89</code>.</li>
+<li><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47506670026">Native Core Platform Matrix run 47506670026</a> SUCCESS: Linux/Windows CMake+CTest, Android NDK arm64 cross-build, and Python-to-compiled-C ABI integration.</li>
+<li>Python integration job loaded the built shared library using <code>DRDK_C_CORE_LIBRARY</code> and ran native-core plus Diamond Brain tests.</li>
+<li>Workflow path filters now include Python bridge modules and integration tests.</li>
+<li>CI only: no Ollama/model runtime or Android device/JNI app integration was tested; no production deployment.</li>
+</ul>
+<p><strong>Marker:</strong> <code>native-ctypes-ci-integration-20261205</code></p>
+</section>
