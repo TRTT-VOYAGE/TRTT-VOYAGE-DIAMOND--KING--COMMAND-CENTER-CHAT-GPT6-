@@ -4525,3 +4525,28 @@ Verification: Source files were fetched from the feature branch before update. P
 - Read-only validator/log inspection confirmed Blogger theme validation rejects a legacy Vercel hostname still present in the theme XML. The canonical replacement destination is not assumed; owner confirmation is required.
 - No source files, workflow settings, theme files, publishing or deployment settings were changed. T-1 remains PARTIAL; fleet inventory reconciliation, full provenance/licensing, secret scanning, backup/restore and cross-repository execution remain NOT TESTED / NOT VERIFIED.
 - Evidence addendum: `docs/T1-CI-ROOT-CAUSE-FOLLOWUP-2026-12-05.md`.
+
+
+## 2026-12-05 — T-2 central trace: GitOps and headless editorial PR-first hardening
+
+- **Trigger:** Owner reactivated the DR-DK GitOps and Headless AI-Powered Content Pipeline scope.
+- **Implementation repository:** TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS
+- **Implementation PR:** https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314
+- **Implementation branch:** feature/t2-headless-editorial-pr-first-20261205
+- **Verified change scope:** The fork-template editorial workflow was changed from a single contents-write job with direct git commit/push to a contents-read evidence/draft job plus a separate contents-write/pull-requests-write draft-PR job. Added governance regression tests and dedicated CI workflow; updated README and OS-AI append-only memory.
+- **Important runtime boundary:** The workflow is nested under templates/DR-DK-FORK-TEMPLATE in OS-AI and is not active as a root workflow here. It must be copied into a standalone repository root before its schedule can execute there.
+- **PR state at trace creation:** PR #314 OPEN, not merged; mergeability and CI are subject to fresh checks. No agent merge or merge attempt.
+- **Safety:** No default-branch direct write by the template workflow, no Blogger publication, production deployment, secret/settings change, cross-repository write or destructive action performed.
+- **Verification:** Changed files were fetched from the feature branch. GitHub Actions runs were observed in progress; final conclusions must wait for completed run evidence.
+- **Status:** IMPLEMENTATION PR OPEN; OWNER REVIEW REQUIRED; LIVE SCHEDULE NOT ACTIVE; CI PENDING.
+
+
+## 2026-12-05 — T-2 central verification addendum
+
+- **Implementation PR:** https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314
+- **Task-specific CI:** https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47500167798 — SUCCESS; script compilation and offline editorial/workflow governance tests completed successfully.
+- **Related checks:** Fork Template Validation #47500167769, Diamond King Hub Validation #47500167773 and Trigger Control Panel #47500167747 — SUCCESS.
+- **Implementation PR state:** OPEN, not merged; Owner review required.
+- **Central trace PR:** #344 OPEN; append-only memory and HTML dashboard updates included.
+- **Runtime boundary:** Daily template workflow is nested under the OS-AI repository and is not active from this location. Standalone template-root execution remains NOT TESTED.
+- **No publication, deployment, secret/settings change or merge performed.
