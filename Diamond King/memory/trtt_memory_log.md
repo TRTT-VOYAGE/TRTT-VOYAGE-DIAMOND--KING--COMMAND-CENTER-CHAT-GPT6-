@@ -4503,3 +4503,19 @@ Verification: Source files were fetched from the feature branch before update. P
 - Existing Command Center dispatcher and content-pipeline documents are architecture/blueprints; dispatcher is dry-run-only. End-to-end multi-repository AI execution and headless live publishing remain NOT TESTED.
 - No other repositories were enrolled, written to, deployed, published, deleted, or had settings/visibility/secrets changed.
 - Marker: `t31-github-ecosystem-inventory-20261205`
+
+
+## T-32 — OS-AI workflow repair and GitHub ecosystem build — 2026-12-05
+
+- **Owner trigger:** T-32 “go for build”; scoped to the GitHub ecosystem and DR-DK OS-AI GitOps/content-pipeline foundation.
+- **OS-AI PR:** https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/311 — GitHub reports CLOSED / MERGED.
+- **OS-AI merge commit:** `1b53f6ed985a28d82cd0cacd44368dddd8fe13ea`; merge method squash; main ref read-back matched this SHA.
+- **Verified PR-head checks:** execution worker SUCCESS (run 47495854310); control-plane validation SUCCESS (run 47495858344); auto-pilot, local brain CI, hub validation, sovereign command router, and trigger control panel SUCCESS; 5/5 existing control-plane tests and 5/5 T-32 contract tests PASS; read-only dry-run CLI and audit-ledger verification SUCCESS.
+- **OS-AI main read-back:** worker workflow has no literal backslash-n path entries; control-plane CLI command sets `PYTHONPATH=.`; 226-row map, nine-alias registry and T-32 memory entry are present.
+- **Fork map limitation:** all 226 fork rows remain parent/licence metadata NOT FETCHED. The JSON is a complete discovery work queue only, not a parent/licence audit. Authorship, provenance, licence compatibility and commercial-use rights remain NOT ASSESSED.
+- **Core repository aliases:** eight current mappings carried forward from prior lookup, marked not rechecked in T-32. Ninth alias `TRTT-VOYAGE-DOAMOND-KING--CHAT-GPT6` remains UNRESOLVED after current owner-scoped search returned no match; no substitute was assumed.
+- **Autonomous execution boundary:** this validates the bounded local OS-AI worker and read-only control-plane dry run; it does not prove a connected Agent Bridge wakes ChatGPT, cross-repository task execution, multi-repo writes, or headless live content publishing.
+- **Automatic Pages side effect:** after the OS-AI PR merge, the repository's existing `pages build and deployment` workflow run 47495979315 started on main. No explicit production-deployment approval was given and no manual deployment action was invoked. At this entry, the run is IN PROGRESS; final outcome is NOT VERIFIED.
+- **No other repo changed:** no fork or core product repository was enrolled or modified; no upstream code, secrets, repository settings, visibility, DNS, production content, Blogger or Telegram was changed.
+- **Status:** OS-AI T-32 workflow repair MERGED & VERIFIED; fork parent/licence mapping INCOMPLETE; full autonomous GitHub OS-AI NOT YET PROVEN.
+- **Marker:** `t32-os-ai-workflow-repair-ecosystem-build-20261205`
