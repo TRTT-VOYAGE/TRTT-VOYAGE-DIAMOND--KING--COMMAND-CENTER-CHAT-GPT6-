@@ -2649,20 +2649,18 @@ Marker: open-pr-audit-merge-readiness-20261130
 </section>
 
 
-<section id="t32-os-ai-workflow-repair-ecosystem-build-20261205">
-<h2>T-32 — OS-AI workflow repair and GitHub ecosystem build</h2>
-<p><strong>Status:</strong> OS-AI PR #311 CLOSED / MERGED. Merge commit <code>1b53f6ed985a28d82cd0cacd44368dddd8fe13ea</code>; main ref read-back matched.</p>
+<section id="t33-nine-saas-portfolio-20261205">
+<h2>T-33 — Nine-repository SaaS portfolio architecture</h2>
+<p><strong>Status:</strong> Portfolio discovery and product definition; not nine completed SaaS products.</p>
 <ul>
-<li>Execution worker and control-plane validation: SUCCESS on PR head.</li>
-<li>Five existing control-plane tests and five T-32 contract tests: PASS.</li>
-<li>Read-only dry-run CLI and audit-ledger check: SUCCESS.</li>
-<li>226 fork rows indexed, but parent/licence metadata remains NOT FETCHED; this is not a completed upstream audit.</li>
-<li>Eight core aliases carry forward prior mappings; ninth alias <code>TRTT-VOYAGE-DOAMOND-KING--CHAT-GPT6</code> remains UNRESOLVED. No substitute repository assumed.</li>
-<li>Cross-repository AI execution, connected Agent Bridge, and headless live publishing: NOT PROVEN.</li>
+<li>Eight of nine owner-supplied aliases resolve to live repositories reporting <code>fork=false</code>; ninth alias remains unresolved.</li>
+<li>Portfolio roles include publishing, OS-AI, Command Center, Human-AI Project Journal, browser-local tools, founder profile, private Ideas Godown and Private Vault.</li>
+<li>Private Vault is currently PUBLIC despite README/protection documentation describing a private workspace. No visibility change attempted; Owner decision required.</li>
+<li>Six repositories have first-party-scoped MIT license text; third-party materials retain their own terms. Godown and Private Vault have no root LICENSE file.</li>
+<li>No new SaaS production service, billing, customer data, live publication or deployment is claimed.</li>
 </ul>
-<p><strong>Automatic Pages side effect:</strong> existing OS-AI Pages build/deployment run <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47495979315">47495979315</a> started after the main-branch merge. No explicit production-deployment approval was given and no manual deployment action was invoked. At trace creation it is IN PROGRESS; final outcome NOT VERIFIED.</p>
-<p><strong>Safety:</strong> no forks or other product repositories enrolled or modified; no upstream code, secrets, settings, visibility, DNS, Blogger, Telegram or production content changed by T-32.</p>
-<p><strong>Marker:</strong> <code>t32-os-ai-workflow-repair-ecosystem-build-20261205</code></p>
+<p><strong>OS-AI portfolio artifact:</strong> <code>registry/t33-nine-saas-portfolio.json</code> and <code>docs/T33-NINE-REPOSITORY-SAAS-PORTFOLIO-2026-12-05.md</code>.</p>
+<p><strong>Marker:</strong> <code>t33-nine-saas-portfolio-20261205</code></p>
 </section>
 
 </body>
@@ -2680,4 +2678,47 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Ordered work:</strong> inventory preservation; additive T18–T21 repair; prompt-history recovery; T23 definition reconciliation; triage of 35 closed-unmerged PRs; bounded future queue; Owner decision on counter.</p>
 <p><strong>Standing rule:</strong> Agent performs no PR merge or merge attempt, no PR close/reopen/rebase, no force-push or branch deletion. No PR state was changed by this T-24 audit.</p>
 <p><strong>Marker:</strong> <code>t24-pr-1-334-memory-reconciliation-20261205</code></p>
+</section>
+
+
+<section id="t1-ci-root-cause-followup-20261205">
+<h2>T-1 — CI root-cause follow-up | 2026-12-05</h2>
+<p><strong>Status:</strong> READ-ONLY DIAGNOSTIC ADDENDUM — T-1 REMAINS PARTIAL.</p>
+<ul>
+<li>CodeQL: advanced workflow configuration conflicts with enabled GitHub default setup; both language jobs fail SARIF upload. Three JavaScript parse errors also reported.</li>
+<li>Pages safe-build: malformed function/braces structure in <code>trtt-blog-menu.js</code> fails Node syntax check; production build and deployment steps are skipped.</li>
+<li>Blogger theme validation: a legacy Vercel hostname remains in theme XML and is rejected by the validator. Canonical replacement requires Owner confirmation.</li>
+<li>Read-only diagnosis only. No source files, workflow settings, publication or deployment settings changed.</li>
+<li>Full follow-up: <code>docs/T1-CI-ROOT-CAUSE-FOLLOWUP-2026-12-05.md</code>.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t1-ci-root-cause-followup-20261205</code></p>
+</section>
+
+
+<section id="t2-gitops-headless-editorial-pr-first-20261205">
+<h2>T-2 — GitOps &amp; Headless Editorial PR-First Hardening | 2026-12-05</h2>
+<p><strong>Status:</strong> IMPLEMENTATION PR OPEN — OWNER REVIEW REQUIRED — CI PENDING.</p>
+<ul>
+<li>Implementation repository: <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS">TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS</a>.</li>
+<li>PR: <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314">#314 — T-2: harden headless editorial automation with PR-first GitOps</a>.</li>
+<li>Template workflow now separates read-only evidence/draft generation from a narrowly permissioned job that proposes a date-scoped draft PR. Direct git commit/push removed.</li>
+<li>Offline governance tests and a dedicated CI workflow added. Changed files read back from feature branch; GitHub Actions runs were still in progress at trace time.</li>
+<li>Template remains nested under the OS-AI repository; its daily schedule is NOT ACTIVE there. Copy to a standalone repository root is required before execution.</li>
+<li>No merge, Blogger publication, production deployment, secret/settings change or cross-repository write performed.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t2-gitops-headless-editorial-pr-first-20261205</code></p>
+</section>
+
+
+<section id="t2-gitops-headless-editorial-verification-20261205">
+<h2>T-2 — CI Verification Addendum | 2026-12-05</h2>
+<p><strong>Status:</strong> TASK-SPECIFIC CI PASS — IMPLEMENTATION PR OPEN — OWNER REVIEW REQUIRED.</p>
+<ul>
+<li>Task-specific CI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47500167798">run #47500167798</a>: SUCCESS; script compilation and offline editorial/workflow governance tests completed successfully.</li>
+<li>Related checks: Fork Template Validation #47500167769, Diamond King Hub Validation #47500167773 and Trigger Control Panel #47500167747 — SUCCESS.</li>
+<li>Implementation PR <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314">#314</a> remains OPEN and unmerged.</li>
+<li>Central trace PR <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/344">#344</a> remains OPEN and unmerged.</li>
+<li>Nested template daily schedule remains NOT ACTIVE in the OS-AI repository; standalone runtime has not been tested. No publication or deployment performed.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t2-gitops-headless-editorial-verification-20261205</code></p>
 </section>
