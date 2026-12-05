@@ -4597,3 +4597,13 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Main read-back:** `main.py`, `diamond_brain.py`, workflow, API tests, health tests, Diamond Brain tests and OS-AI memory fetched from main; expected code and marker confirmed.
 - **Safety:** ephemeral loopback HTTP server and mocked model calls only. No external Ollama, production runtime, Cloudflare, secrets, or deployment contacted.
 - **Marker:** `local-gateway-error-contract-20261205`.
+
+## 2026-12-05 — Native C ABI Python integration CI merged
+
+- **Implementation:** [DR-DK-SOVEREIGN-AI-OS PR #325](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/325) merged as `8bbd06856e5059cb1842eb7818d9ab8ba2edba89`.
+- **CI:** Native Core Platform Matrix run [47506670026](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47506670026) SUCCESS. Linux and Windows CMake/CTest jobs passed; Android NDK arm64-v8a cross-build passed; new Python-to-compiled-C-ABI integration job passed.
+- **Integration proof:** Linux job built `build/libdrdk_native_core.so`, set `DRDK_C_CORE_LIBRARY` explicitly to that shared library, then ran `tests.test_native_core` and `tests.test_diamond_brain`. Existing test asserts that explicit configuration loads the compiled C engine, not the Python fallback.
+- **Workflow repair:** PR/main path filters now include `native_core.py`, `diamond_brain.py`, `tests/test_native_core.py` and `tests/test_diamond_brain.py`.
+- **Main read-back:** native workflow SHA `fd38ecbc5062059c97ab02b8a94a6527a701793d`; Python job, compiled library path, and all four path filters confirmed. OS-AI memory marker confirmed.
+- **Limits:** CI integration only. No local Ollama/model, production runtime, Android app/JNI packaging, emulator/device test, secrets or deployment. Android evidence is cross-compilation, not device execution.
+- **Marker:** `native-ctypes-ci-integration-20261205`.
