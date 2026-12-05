@@ -4525,3 +4525,13 @@ Verification: Source files were fetched from the feature branch before update. P
 - Read-only validator/log inspection confirmed Blogger theme validation rejects a legacy Vercel hostname still present in the theme XML. The canonical replacement destination is not assumed; owner confirmation is required.
 - No source files, workflow settings, theme files, publishing or deployment settings were changed. T-1 remains PARTIAL; fleet inventory reconciliation, full provenance/licensing, secret scanning, backup/restore and cross-repository execution remain NOT TESTED / NOT VERIFIED.
 - Evidence addendum: `docs/T1-CI-ROOT-CAUSE-FOLLOWUP-2026-12-05.md`.
+
+
+### Core-9 and owned-fork topic automation — 2026-12-05
+- Marker: `core9-fork-ecosystem-inventory-20261205`; project `DR-TRTT-OPS-001`.
+- GitHub owner search returned 237 repository records. The 11 `fork:false` candidates were individually fetched and each confirmed `fork=false`. Two private backup/support repositories are separated from the provisional Core-9 registry.
+- Provisional Core-9: ALL-LIVE; exact `DDR-DK-SOVEREIGN-AI-OS` (NOT FOUND); Command Center; Learning Journey; DR-DK-SAAS-NEW; ABU-TAHER; DK-IDEAS-GODOWN; Private Vault (currently public); Private-Algorithm-Free-Utility-Hub. The existing `DR-DK-SOVEREIGN-AI-OS` repo ID 1475803227 is distinct and was not substituted for DDR-DK.
+- Historical T-31 count was 226 forks among 237 owner repositories. Three sample forks and their upstream parents were freshly confirmed; all 226 fork parents were not individually re-fetched, so current full fork inventory remains NOT VERIFIED.
+- Added dry-run-first manual workflow and script: `.github/workflows/tag-owned-forks.yml`, `scripts/tag_owned_forks.py`, and `tests/test_tag_owned_forks.py`. Default run is dry-run; explicit `apply=true` plus owner-configured `DRDK_REPO_ADMIN_TOKEN` with narrowly scoped Administration: write permission is required for topic writes. Topics are unioned, preserving existing topics. Limit defaults to 200; no scheduled or automatic run.
+- No topic writes, secret access, source changes to forks, upstream changes, publication, deployment, visibility/settings changes, or permission changes were performed. Tests await CI. Core slot 2 remains unresolved; full fork inventory and licenses/provenance remain NOT VERIFIED.
+- Evidence report: `docs/CORE9-FORK-ECOSYSTEM-INVENTORY-2026-12-05.md`.

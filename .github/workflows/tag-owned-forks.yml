@@ -1,0 +1,41 @@
+name: DR-DK — Tag owned fork repositories
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Apply topic additions (false = safe dry run)
+        required: true
+        type: boolean
+        default: false
+      max_repositories:
+        description: Maximum number of owned forks to process
+        required: true
+        type: number
+        default: 200
+
+permissions:
+  contents: read
+
+concurrency:
+  group: drdk-owned-fork-topic-tagging
+  cancel-in-progress: false
+
+jobs:
+  tag-owned-forks:
+    name: Inventory and tag owned forks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout policy and script
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Run read-only plan or approved topic update
+        env:
+          REPOSITORY_OWNER: TRTT-VOYAGE
+          MAX_REPOSITORIES: ${{ inputs.max_repositories }}
+          APPLY_TOPICS: ${{ inputs.apply }}
+          DRDK_REPO_ADMIN_TOKEN: ${{ secrets.DRDK_REPO_ADMIN_TOKEN }}
+        run: python scripts/tag_owned_forks.py
