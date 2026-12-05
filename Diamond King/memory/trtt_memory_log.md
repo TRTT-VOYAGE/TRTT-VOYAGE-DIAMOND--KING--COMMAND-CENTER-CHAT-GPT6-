@@ -4463,3 +4463,15 @@ Verification: Source files were fetched from the feature branch before update. P
 - Ordered next work: (1) preserve full inventory; (2) additive T18–T21 memory/HTML reconciliation; (3) recover prompt sequence from source evidence; (4) resolve T23 definition conflict; (5) read-only triage of 35 closed-unmerged PRs; (6) create bounded queue for undefined future tasks; (7) seek Owner decision on 220/270/200 governance.
 - **Standing Owner rule:** no PR merges by the agent, no merge attempts, no PR close/reopen/rebase, no force-push or branch deletion. This task made no merge or PR-state mutation.
 - **Marker:** t24-pr-1-334-memory-reconciliation-20261205
+
+
+## T-26 — PR #1–#335 master workflow blueprint — 2026-12-05
+
+- Created `docs/T26-PR-1-335-MASTER-WORKFLOW-BLUEPRINT-2026-12-05.md` with 335 numbered PR workflow entries, one for each PR #1–#335.
+- Current GitHub inventory at preparation: 300 CLOSED / MERGED, 35 CLOSED / NOT MERGED, 0 OPEN. PR #335 currently reports merged; this updates the #1–#334 snapshot by one merged PR. No inference is made about who merged it.
+- Evidence: 329 PRs had retrieved patch/diff evidence (327 from the authored-PR listing plus separate Dependabot patch retrieval for #127 and #128). PRs #38, #109, #264, #265, #266 and #267 had no retrieved patch in this pass; their file-level workflow details remain NOT VERIFIED.
+- The blueprint distinguishes delivery workflows from executable GitHub Actions. Only entries whose changed paths include `.github/workflows/` are labelled as workflow-file changes; a changed workflow file does not prove a successful run.
+- Each entry records purpose, workflow family, delivery sequence, outputs/changed paths where available, automation-file evidence, verification claims from the PR body and confidence level. Merge state is not treated as proof of deployment, publication, product operation or tests.
+- T-26 artifact PR #336: OPEN / UNMERGED at last read-back; one commit ahead of main, zero behind; blueprint file read-back contains exactly 335 unique numbered entries (#1–#335), with no missing numbers. Owner review only.
+- No merge, merge attempt, close/reopen, rebase, force-push, branch deletion, deployment or external publication was performed.
+- **Marker:** t26-pr-1-335-master-workflow-blueprint-20261205
