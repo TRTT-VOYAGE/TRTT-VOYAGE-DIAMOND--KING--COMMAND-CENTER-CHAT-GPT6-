@@ -2679,3 +2679,46 @@ Marker: open-pr-audit-merge-readiness-20261130
 <p><strong>Standing rule:</strong> Agent performs no PR merge or merge attempt, no PR close/reopen/rebase, no force-push or branch deletion. No PR state was changed by this T-24 audit.</p>
 <p><strong>Marker:</strong> <code>t24-pr-1-334-memory-reconciliation-20261205</code></p>
 </section>
+
+
+<section id="t1-ci-root-cause-followup-20261205">
+<h2>T-1 — CI root-cause follow-up | 2026-12-05</h2>
+<p><strong>Status:</strong> READ-ONLY DIAGNOSTIC ADDENDUM — T-1 REMAINS PARTIAL.</p>
+<ul>
+<li>CodeQL: advanced workflow configuration conflicts with enabled GitHub default setup; both language jobs fail SARIF upload. Three JavaScript parse errors also reported.</li>
+<li>Pages safe-build: malformed function/braces structure in <code>trtt-blog-menu.js</code> fails Node syntax check; production build and deployment steps are skipped.</li>
+<li>Blogger theme validation: a legacy Vercel hostname remains in theme XML and is rejected by the validator. Canonical replacement requires Owner confirmation.</li>
+<li>Read-only diagnosis only. No source files, workflow settings, publication or deployment settings changed.</li>
+<li>Full follow-up: <code>docs/T1-CI-ROOT-CAUSE-FOLLOWUP-2026-12-05.md</code>.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t1-ci-root-cause-followup-20261205</code></p>
+</section>
+
+
+<section id="t2-gitops-headless-editorial-pr-first-20261205">
+<h2>T-2 — GitOps &amp; Headless Editorial PR-First Hardening | 2026-12-05</h2>
+<p><strong>Status:</strong> IMPLEMENTATION PR OPEN — OWNER REVIEW REQUIRED — CI PENDING.</p>
+<ul>
+<li>Implementation repository: <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS">TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS</a>.</li>
+<li>PR: <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314">#314 — T-2: harden headless editorial automation with PR-first GitOps</a>.</li>
+<li>Template workflow now separates read-only evidence/draft generation from a narrowly permissioned job that proposes a date-scoped draft PR. Direct git commit/push removed.</li>
+<li>Offline governance tests and a dedicated CI workflow added. Changed files read back from feature branch; GitHub Actions runs were still in progress at trace time.</li>
+<li>Template remains nested under the OS-AI repository; its daily schedule is NOT ACTIVE there. Copy to a standalone repository root is required before execution.</li>
+<li>No merge, Blogger publication, production deployment, secret/settings change or cross-repository write performed.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t2-gitops-headless-editorial-pr-first-20261205</code></p>
+</section>
+
+
+<section id="t2-gitops-headless-editorial-verification-20261205">
+<h2>T-2 — CI Verification Addendum | 2026-12-05</h2>
+<p><strong>Status:</strong> TASK-SPECIFIC CI PASS — IMPLEMENTATION PR OPEN — OWNER REVIEW REQUIRED.</p>
+<ul>
+<li>Task-specific CI <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/47500167798">run #47500167798</a>: SUCCESS; script compilation and offline editorial/workflow governance tests completed successfully.</li>
+<li>Related checks: Fork Template Validation #47500167769, Diamond King Hub Validation #47500167773 and Trigger Control Panel #47500167747 — SUCCESS.</li>
+<li>Implementation PR <a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/314">#314</a> remains OPEN and unmerged.</li>
+<li>Central trace PR <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/344">#344</a> remains OPEN and unmerged.</li>
+<li>Nested template daily schedule remains NOT ACTIVE in the OS-AI repository; standalone runtime has not been tested. No publication or deployment performed.</li>
+</ul>
+<p><strong>Marker:</strong> <code>t2-gitops-headless-editorial-verification-20261205</code></p>
+</section>
