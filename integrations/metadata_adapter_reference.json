@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "DRDK-FPI-002",
+  "contract_repository": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
+  "contract_path": "contracts/first-party/drdk-fpi-002.json",
+  "contract_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/contracts/first-party/drdk-fpi-002.json",
+  "contract_blob_sha": "00cd67a5b2250b0d7fc5f5d49d565aac74c926f0",
+  "source_repository": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
+  "source_repository_id": 1471727658,
+  "source_default_branch": "main",
+  "source_visibility": "public",
+  "source_inspected_main_sha": "3cb9e872e76e85011a806f4e371e562aef9f809f",
+  "source_access": "metadata_reference_only",
+  "enrollment_status": "not_enrolled",
+  "runtime_enabled": false,
+  "allowed_operations": ["registry_reference"],
+  "denied_operations": [
+    "code_copy",
+    "source_sync",
+    "secret_read",
+    "private_data_transfer",
+    "publish",
+    "deploy",
+    "delete",
+    "force_push",
+    "write_dispatch",
+    "asset_copy",
+    "memory_export"
+  ]
+}
