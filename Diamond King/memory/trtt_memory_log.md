@@ -4680,3 +4680,15 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Verification at append time:** all seven implementation files read back from the PR branch — PASS. Four GitHub workflow runs were observed IN_PROGRESS; test/CI conclusion pending. No local execution claimed.
 - **Existing work preserved:** Command Center PR #365 remains OPEN and untouched. No main-branch write or merge.
 - **Marker:** command-center-metadata-adapter-prototype-20261206
+
+
+### Verification addendum — 2026-12-06 — metadata adapter PR #366
+
+- **Latest implementation head at addendum:** `3cb9fb44d843fe4fbeef9752ef8b317cc840efb8`.
+- **Adapter validation:** PASS. GitHub Actions run [47611265203](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/actions/runs/47611265203) completed SUCCESS; logs confirm 15/15 synthetic unit tests, Python compilation and JSON parsing succeeded.
+- **Repository documentation validation:** PASS — run [47611265223](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/actions/runs/47611265223).
+- **Documentation Build:** PASS — run [47611265261](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/actions/runs/47611265261).
+- **CodeQL:** IN PROGRESS at this check; no security-analysis pass claimed.
+- **Reference hardening:** contract URL is commit-pinned to OS-AI merge commit `3711cc077ecd496effe55dbd19d43f63b82ac2fa`; adapter rejects mutable URL and altered contract blob SHA.
+- **PR state:** #366 OPEN, mergeable true at check; owner review required. Command Center main remained `3cb9e872e76e85011a806f4e371e562aef9f809f`. No merge or deployment.
+- **Marker:** command-center-metadata-adapter-verification-20261206
