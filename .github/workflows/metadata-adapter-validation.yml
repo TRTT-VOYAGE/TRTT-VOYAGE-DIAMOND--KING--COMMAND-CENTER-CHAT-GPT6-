@@ -1,0 +1,42 @@
+name: Command Center metadata adapter validation
+
+on:
+  pull_request:
+    paths:
+      - "integrations/**"
+      - "tests/test_metadata_adapter.py"
+      - "docs/COMMAND-CENTER-METADATA-ADAPTER.md"
+      - ".github/workflows/metadata-adapter-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "integrations/**"
+      - "tests/test_metadata_adapter.py"
+      - "docs/COMMAND-CENTER-METADATA-ADAPTER.md"
+      - ".github/workflows/metadata-adapter-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-metadata-adapter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile adapter
+        run: python -m py_compile integrations/metadata_adapter.py
+      - name: Parse pinned metadata reference and input schema
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          json.loads(Path("integrations/metadata_adapter_reference.json").read_text())
+          json.loads(Path("integrations/metadata_adapter_input.schema.json").read_text())
+          print("PASS: metadata reference and schema are valid JSON")
+          PY
+      - name: Run metadata adapter tests
+        run: python -m unittest discover -s tests -p "test_metadata_adapter.py" -v
