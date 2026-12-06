@@ -17,6 +17,13 @@ REFERENCE_KEYS = {
     "source_inspected_main_sha", "source_access", "enrollment_status",
     "runtime_enabled", "allowed_operations", "denied_operations",
 }
+EXPECTED_CONTRACT_BLOB_SHA = "00cd67a5b2250b0d7fc5f5d49d565aac74c926f0"
+CONTRACT_COMMIT = "3711cc077ecd496effe55dbd19d43f63b82ac2fa"
+EXPECTED_CONTRACT_URL = (
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/"
+    + CONTRACT_COMMIT
+    + "/contracts/first-party/drdk-fpi-002.json"
+)
 DENIED_OPERATIONS = {
     "code_copy", "source_sync", "secret_read", "private_data_transfer", "publish",
     "deploy", "delete", "force_push", "write_dispatch", "asset_copy", "memory_export",
@@ -36,14 +43,10 @@ def validate_reference(reference: dict[str, Any]) -> None:
         raise ValueError("contract must reference the canonical OS-AI repository")
     if reference["contract_path"] != "contracts/first-party/drdk-fpi-002.json":
         raise ValueError("unexpected contract path")
-    if not isinstance(reference["contract_url"], str) or not reference["contract_url"].startswith(
-        "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/"
-    ):
-        raise ValueError("contract URL must remain on the canonical GitHub repository")
-    if not isinstance(reference["contract_blob_sha"], str) or not re.fullmatch(
-        r"[0-9a-f]{40}", reference["contract_blob_sha"]
-    ):
-        raise ValueError("contract blob SHA must be a full Git object SHA")
+    if reference["contract_url"] != EXPECTED_CONTRACT_URL:
+        raise ValueError("contract URL must remain pinned to the verified OS-AI merge commit")
+    if reference["contract_blob_sha"] != EXPECTED_CONTRACT_BLOB_SHA:
+        raise ValueError("contract blob SHA does not match the verified contract object")
     if reference["source_repository"] != EXPECTED_REPOSITORY:
         raise ValueError("source repository identity mismatch")
     if type(reference["source_repository_id"]) is not int or reference["source_repository_id"] != 1471727658:
