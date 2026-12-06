@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/integrations/metadata_adapter_input.schema.json",
+  "title": "Command Center metadata-only adapter input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["repository_id", "repository", "default_branch", "visibility", "main_sha"],
+  "properties": {
+    "repository_id": {"type": "integer", "const": 1471727658},
+    "repository": {"type": "string", "const": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-"},
+    "default_branch": {"type": "string", "const": "main"},
+    "visibility": {"type": "string", "enum": ["public", "private"]},
+    "main_sha": {"type": "string", "pattern": "^[0-9a-f]{40}$"}
+  }
+}

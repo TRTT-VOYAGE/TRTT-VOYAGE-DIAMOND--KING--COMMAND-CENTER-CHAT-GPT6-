@@ -4668,3 +4668,27 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Next safe engineering sequence:** owner-authorized read-only Cloudflare preflight using the workflow's exact confirmation gate; then select/provision an approved host and persistent store, wire the real GitHub write adapter and approved runtime, and run a controlled staging task through terminal callback and PR creation. Do not label the OS autonomous or production-ready before end-to-end proof.
 - **Governance:** continue feature-branch + PR + tests + read-back + append-only memory. Do not merge PRs, deploy production, change secrets/settings, publish externally, delete data, or resume unrelated paused projects without explicit separate authorization.
 - **Marker:** os-ai-live-boundary-recheck-owner-go-build-direction-20261205
+
+
+## 2026-12-06 — Command Center metadata-only adapter prototype (PR #366)
+
+- **OS-AI dependency:** DR-DK-SOVEREIGN-AI-OS PR [#367](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/367) is CLOSED / MERGED as `3711cc077ecd496effe55dbd19d43f63b82ac2fa`. OS-AI main read-back matched that merge commit.
+- **Command Center implementation:** PR [#366](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/366), branch `feat/command-center-metadata-adapter-20261206`, created from main `3cb9e872e76e85011a806f4e371e562aef9f809f`.
+- **Scope:** added offline metadata-only adapter, strict five-field input schema, a reference-only pointer to OS-AI contract DRDK-FPI-002 (contract blob SHA `00cd67a5b2250b0d7fc5f5d49d565aac74c926f0`), 12 synthetic tests, documentation and read-only Actions validation workflow.
+- **Behavior:** exact repository identity and pinned main SHA produce MATCH; changed main SHA produces STALE. Extra/missing fields, wrong identity, malformed SHA, runtime enablement, broader operations and non-metadata source access fail closed.
+- **Safety:** no network/API calls, source-content copy, private data, secrets, memory export, cross-repository writes, dispatch, publish, deployment or destructive operations. Runtime remains disabled; enrollment remains not_enrolled. This is not a live integration.
+- **Verification at append time:** all seven implementation files read back from the PR branch — PASS. Four GitHub workflow runs were observed IN_PROGRESS; test/CI conclusion pending. No local execution claimed.
+- **Existing work preserved:** Command Center PR #365 remains OPEN and untouched. No main-branch write or merge.
+- **Marker:** command-center-metadata-adapter-prototype-20261206
+
+
+### Verification addendum — 2026-12-06 — metadata adapter PR #366
+
+- **Latest implementation head at addendum:** `3cb9fb44d843fe4fbeef9752ef8b317cc840efb8`.
+- **Adapter validation:** PASS. GitHub Actions run [47611265203](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/actions/runs/47611265203) completed SUCCESS; logs confirm 15/15 synthetic unit tests, Python compilation and JSON parsing succeeded.
+- **Repository documentation validation:** PASS — run [47611265223](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/actions/runs/47611265223).
+- **Documentation Build:** PASS — run [47611265261](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/actions/runs/47611265261).
+- **CodeQL:** IN PROGRESS at this check; no security-analysis pass claimed.
+- **Reference hardening:** contract URL is commit-pinned to OS-AI merge commit `3711cc077ecd496effe55dbd19d43f63b82ac2fa`; adapter rejects mutable URL and altered contract blob SHA.
+- **PR state:** #366 OPEN, mergeable true at check; owner review required. Command Center main remained `3cb9e872e76e85011a806f4e371e562aef9f809f`. No merge or deployment.
+- **Marker:** command-center-metadata-adapter-verification-20261206
