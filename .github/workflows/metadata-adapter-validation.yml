@@ -6,6 +6,7 @@ on:
       - "integrations/**"
       - "tests/test_metadata_adapter.py"
       - "docs/COMMAND-CENTER-METADATA-ADAPTER.md"
+      - "Diamond King/memory/trtt_memory_log.md"
       - ".github/workflows/metadata-adapter-validation.yml"
   push:
     branches: [main]
