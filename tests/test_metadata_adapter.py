@@ -81,6 +81,18 @@ class MetadataAdapterTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "contract blob SHA"):
             validate_reference(invalid)
 
+    def test_mutable_contract_url_is_rejected(self):
+        invalid = copy.deepcopy(self.reference)
+        invalid["contract_url"] = "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/contracts/first-party/drdk-fpi-002.json"
+        with self.assertRaisesRegex(ValueError, "pinned to the verified OS-AI merge commit"):
+            validate_reference(invalid)
+
+    def test_changed_contract_blob_sha_is_rejected(self):
+        invalid = copy.deepcopy(self.reference)
+        invalid["contract_blob_sha"] = "1" * 40
+        with self.assertRaisesRegex(ValueError, "does not match the verified contract object"):
+            validate_reference(invalid)
+
     def test_source_access_cannot_be_broadened(self):
         invalid = copy.deepcopy(self.reference)
         invalid["source_access"] = "read_repository"
