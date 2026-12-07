@@ -223,7 +223,7 @@ These repositories are personal forks of third-party projects. Their upstream ow
 | [Facebook](https://www.facebook.com/profile.php?id=61595319351601) | PASS | Redirects to the public Abu Taher profile. |
 | [CodePen](https://codepen.io/Abu-Taher-the-styleful) | PASS | Public profile resolves. |
 | [Buy Me a Coffee](https://buymeacoffee.com/engrtaher20) | PASS | Public page resolves; current description is Italian. |
-| [TRTT Voyage Super App](https://cocvghuj-trtt-news-bot.vercel.app/super-app) | PASS | Public route returns the TRTT VoyageHub Super App page. |
+| [TRTT Voyage Super App](https://trttvoyage.vercel.app/super-app) | PASS | Public route returns the TRTT VoyageHub Super App page. |
 
 ### 11.2 Live Blogger pages and categories
 
