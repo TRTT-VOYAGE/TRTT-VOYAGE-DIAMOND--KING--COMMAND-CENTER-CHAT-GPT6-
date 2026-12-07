@@ -1,9 +1,9 @@
 # TRTT Voyage — GitHub Portfolio & Repository Readiness Index
 
 **Project:** DR-TRTT-OPS-001  
-**Owner:** Engr. Abu Taher (GitHub: [@Cocvghuj](https://github.com/Cocvghuj))  
+**Owner:** Engr. Abu Taher (GitHub: [@TRTT-VOYAGE](https://github.com/TRTT-VOYAGE))  
 **Brand:** [TRTT Voyage](https://trttvoyage.com) — From Vision to Global Brand! Explore Beyond. Discover Everything.  
-**Organization:** [github.com/Trttvoyage](https://github.com/Trttvoyage)  
+**Organization:** [github.com/Trttvoyage](https://github.com/TRTT-VOYAGE)  
 **Principle:** ONE TEAM. ONE VISION. ONE JOURNEY.
 
 > Inventory snapshot: 2026-11-27. This index records repositories returned by GitHub search and relationships explicitly verified. It is not a claim that every repository has passed a complete code, security, license, or freshness audit.
@@ -11,8 +11,8 @@
 ## 1. Official public links
 
 - [TRTT Voyage website](https://trttvoyage.com)
-- [GitHub personal profile](https://github.com/Cocvghuj)
-- [GitHub organization](https://github.com/Trttvoyage)
+- [GitHub personal profile](https://github.com/TRTT-VOYAGE)
+- [GitHub organization](https://github.com/TRTT-VOYAGE)
 - [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M)
 - [Telegram Channel — TRTT News 24 BD](https://t.me/trttnews24bd)
 - [Facebook](https://www.facebook.com/profile.php?id=61595319351601)
@@ -25,27 +25,27 @@ Private email addresses, phone numbers, credentials, access tokens, and recovery
 
 | Repository | Purpose / current understanding |
 |---|---|
-| [Cocvghuj-trtt-news-bot](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot) | Main TRTT web assets, Blogger-managed content workflows, menu/theme assets, and Vercel project. Read AGENTS.md before touching it. |
-| [trttvoyage-diamond-king-chatgpt-6](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6) | Diamond King command center, append-only memory, project instructions, documentation, and tool prototypes. |
-| [TRTT Rise From Ashes Studio](https://github.com/Cocvghuj/trtt-rise-from-ashes-studio) | Mobile-first writing studio and Blogger DRAFT-only workflow. |
-| [Diamond-King-trttmagic.html](https://github.com/Cocvghuj/Diamond-King-trttmagic.html) | Separate repository whose exact current purpose and deployment status still require inspection. |
-| [trttvoyage--muse-diary](https://github.com/Cocvghuj/trttvoyage--muse-diary) | Separate TRTT/MUSE project; inspect before documenting or changing. |
-| [trtt-muse-gift](https://github.com/Cocvghuj/trtt-muse-gift) | Separate TRTT/MUSE project; inspect before documenting or changing. |
-| [Cocvghuj-trtt-news-bot-fix](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot-fix) | Search returned a zero-size repository; treat as inactive/unverified until inspected. |
+| [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot) | Main TRTT web assets, Blogger-managed content workflows, menu/theme assets, and Vercel project. Read AGENTS.md before touching it. |
+| [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Diamond King command center, append-only memory, project instructions, documentation, and tool prototypes. |
+| [TRTT Rise From Ashes Studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Mobile-first writing studio and Blogger DRAFT-only workflow. |
+| [Diamond-King-trttmagic.html](https://github.com/TRTT-VOYAGE/Diamond-King-trttmagic.html) | Separate repository whose exact current purpose and deployment status still require inspection. |
+| [trttvoyage--muse-diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | Separate TRTT/MUSE project; inspect before documenting or changing. |
+| [trtt-muse-gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Separate TRTT/MUSE project; inspect before documenting or changing. |
+| [TRTT-Voyage-Publishing-Website-fix](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot-fix) | Search returned a zero-size repository; treat as inactive/unverified until inspected. |
 
 ## 3. Organization repositories
 
-GitHub search returned these 7 repositories in [Trttvoyage](https://github.com/Trttvoyage):
+GitHub search returned these 7 repositories in [Trttvoyage](https://github.com/TRTT-VOYAGE):
 
 | Repository | Verified relationship / handling |
 |---|---|
-| [trttvoyage-diamond-king-chatgpt-6](https://github.com/Trttvoyage/trttvoyage-diamond-king-chatgpt-6) | Small public repository (reported size 1); not verified as a fork or synchronized copy of the personal command center. Do not assume equivalence. |
-| [TRTT-Voyage-ARTEX](https://github.com/Trttvoyage/TRTT-Voyage-ARTEX) | Fork of [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX); AGPL-3.0. Preserve upstream attribution and license. |
-| [superpowers](https://github.com/Trttvoyage/superpowers) | Fork of [obra/superpowers](https://github.com/obra/superpowers). Preserve upstream documentation and license. |
-| [Claude-BugHunter](https://github.com/Trttvoyage/Claude-BugHunter) | Fork of [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter). Preserve upstream attribution and security scope. |
-| [DeepTutor](https://github.com/Trttvoyage/DeepTutor) | Fork of [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor). Preserve upstream identity and license. |
-| [plannotator](https://github.com/Trttvoyage/plannotator) | Fork of [backnotprop/plannotator](https://github.com/backnotprop/plannotator). Preserve upstream identity and license. |
-| [stitch-skills](https://github.com/Trttvoyage/stitch-skills) | Fork of [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills). Preserve upstream identity and license. |
+| [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Small public repository (reported size 1); not verified as a fork or synchronized copy of the personal command center. Do not assume equivalence. |
+| [TRTT-Voyage-ARTEX](https://github.com/TRTT-VOYAGE/TRTT-Voyage-ARTEX) | Fork of [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX); AGPL-3.0. Preserve upstream attribution and license. |
+| [superpowers](https://github.com/TRTT-VOYAGE/superpowers) | Fork of [obra/superpowers](https://github.com/obra/superpowers). Preserve upstream documentation and license. |
+| [Claude-BugHunter](https://github.com/TRTT-VOYAGE/Claude-BugHunter) | Fork of [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter). Preserve upstream attribution and security scope. |
+| [DeepTutor](https://github.com/TRTT-VOYAGE/DeepTutor) | Fork of [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor). Preserve upstream identity and license. |
+| [plannotator](https://github.com/TRTT-VOYAGE/plannotator) | Fork of [backnotprop/plannotator](https://github.com/backnotprop/plannotator). Preserve upstream identity and license. |
+| [stitch-skills](https://github.com/TRTT-VOYAGE/stitch-skills) | Fork of [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills). Preserve upstream identity and license. |
 
 The personal account also contains same-name copies of several organization forks. Do not create more duplicates until fork relationships, upstreams, and synchronization state are verified.
 
@@ -125,14 +125,14 @@ GitHub inventory snapshot: 2026-11-27. The authenticated personal account search
 
 | Repository | Role | README status |
 |---|---|---|
-| [Cocvghuj](https://github.com/Cocvghuj) | Public GitHub profile and owner introduction | TRTT Voyage profile refresh merged |
-| [Cocvghuj-trtt-news-bot](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot) | Main TRTT website, Blogger source assets, tools, and Vercel-linked application | English TRTT Voyage README and page refresh proposed in PR #140 |
-| [Cocvghuj-trtt-news-bot-fix](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot-fix) | Legacy troubleshooting placeholder; currently no verified application source | English legacy notice proposed in PR #1 |
-| [trttvoyage-diamond-king-chatgpt-6](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6) | Diamond King command center, memory, documentation, and workflow archive | Public identity addition proposed in PR #33 |
-| [trtt-muse-gift](https://github.com/Cocvghuj/trtt-muse-gift) | Standalone MUSE / Thinking Room creative microsite | English README and archived legacy drafts proposed in PR #3 |
-| [trttvoyage--muse-diary](https://github.com/Cocvghuj/trttvoyage--muse-diary) | MUSE Diamond Legacy single-page keepsake | English README and quotation update proposed in PR #1 |
-| [trtt-rise-from-ashes-studio](https://github.com/Cocvghuj/trtt-rise-from-ashes-studio) | Personal writing studio and Blogger DRAFT-only workflow | TRTT Voyage identity addition proposed in PR #3 |
-| [Diamond-King-trttmagic.html](https://github.com/Cocvghuj/Diamond-King-trttmagic.html) | Standalone TRTT MAGIC command-center presentation page | English README proposed in PR #1 |
+| [TRTT-VOYAGE](https://github.com/TRTT-VOYAGE) | Public GitHub profile and owner introduction | TRTT Voyage profile refresh merged |
+| [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot) | Main TRTT website, Blogger source assets, tools, and Vercel-linked application | English TRTT Voyage README and page refresh proposed in PR #140 |
+| [TRTT-Voyage-Publishing-Website-fix](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot-fix) | Legacy troubleshooting placeholder; currently no verified application source | English legacy notice proposed in PR #1 |
+| [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Diamond King command center, memory, documentation, and workflow archive | Public identity addition proposed in PR #33 |
+| [trtt-muse-gift](https://github.com/TRTT-VOYAGE/trtt-muse-gift) | Standalone MUSE / Thinking Room creative microsite | English README and archived legacy drafts proposed in PR #3 |
+| [trttvoyage--muse-diary](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary) | MUSE Diamond Legacy single-page keepsake | English README and quotation update proposed in PR #1 |
+| [trtt-rise-from-ashes-studio](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio) | Personal writing studio and Blogger DRAFT-only workflow | TRTT Voyage identity addition proposed in PR #3 |
+| [Diamond-King-trttmagic.html](https://github.com/TRTT-VOYAGE/Diamond-King-trttmagic.html) | Standalone TRTT MAGIC command-center presentation page | English README proposed in PR #1 |
 
 ### 9.2 Personal open-source forks
 
@@ -140,46 +140,46 @@ These repositories are personal forks of third-party projects. Their upstream ow
 
 | Personal fork | Upstream project | Declared license |
 |---|---|---|
-| [ARTEX](https://github.com/Cocvghuj/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | AGPL-3.0 |
-| [Claude-BugHunter](https://github.com/Cocvghuj/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | MIT |
-| [superpowers](https://github.com/Cocvghuj/superpowers) | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
-| [CLI-Anything](https://github.com/Cocvghuj/CLI-Anything) | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Apache-2.0 |
-| [minimind](https://github.com/Cocvghuj/minimind) | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Apache-2.0 |
-| [plugins](https://github.com/Cocvghuj/plugins) | [cursor/plugins](https://github.com/cursor/plugins) | Not declared in retrieved metadata |
-| [firecrawl](https://github.com/Cocvghuj/firecrawl) | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AGPL-3.0 |
-| [nginx](https://github.com/Cocvghuj/nginx) | [nginx/nginx](https://github.com/nginx/nginx) | BSD-2-Clause |
-| [openvino](https://github.com/Cocvghuj/openvino) | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | Apache-2.0 |
-| [diagram-design](https://github.com/Cocvghuj/diagram-design) | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT |
-| [last30days-skill](https://github.com/Cocvghuj/last30days-skill) | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | MIT |
-| [stitch-skills](https://github.com/Cocvghuj/stitch-skills) | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 |
-| [app-store-compliance](https://github.com/Cocvghuj/app-store-compliance) | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | No license confirmed in retrieved metadata |
-| [opensre](https://github.com/Cocvghuj/opensre) | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | Apache-2.0 |
-| [AFFiNE](https://github.com/Cocvghuj/AFFiNE) | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | No license confirmed in retrieved metadata |
-| [Ghost-Downloader-3](https://github.com/Cocvghuj/Ghost-Downloader-3) | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | GPL-3.0 |
-| [autoclip](https://github.com/Cocvghuj/autoclip) | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | MIT |
-| [hallmark](https://github.com/Cocvghuj/hallmark) | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | MIT |
-| [security-audit-skill](https://github.com/Cocvghuj/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT |
-| [OpenMausBot](https://github.com/Cocvghuj/OpenMausBot) | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Apache-2.0 |
-| [t3code](https://github.com/Cocvghuj/t3code) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | MIT |
-| [skills](https://github.com/Cocvghuj/skills) | [anthropics/skills](https://github.com/anthropics/skills) | Not declared in retrieved metadata |
-| [claude-mem](https://github.com/Cocvghuj/claude-mem) | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Apache-2.0 |
-| [instagram-agent-skill](https://github.com/Cocvghuj/instagram-agent-skill) | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | MIT |
-| [plannotator](https://github.com/Cocvghuj/plannotator) | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | Apache-2.0 |
-| [dsh-our-free-model](https://github.com/Cocvghuj/dsh-our-free-model) | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | No license confirmed in retrieved metadata |
-| [DeepTutor](https://github.com/Cocvghuj/DeepTutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Apache-2.0 |
-| [magpie](https://github.com/Cocvghuj/magpie) | [yetone/magpie](https://github.com/yetone/magpie) | MIT |
-| [impeccable](https://github.com/Cocvghuj/impeccable) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
-| [sherlock](https://github.com/Cocvghuj/sherlock) | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | MIT |
-| [agent-browser](https://github.com/Cocvghuj/agent-browser) | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 |
-| [framework](https://github.com/Cocvghuj/framework) | [laravel/framework](https://github.com/laravel/framework) | MIT |
-| [cluster-api](https://github.com/Cocvghuj/cluster-api) | [kubernetes-sigs/cluster-api](https://github.com/kubernetes-sigs/cluster-api) | Apache-2.0 |
-| [gatherpress](https://github.com/Cocvghuj/gatherpress) | [GatherPress/gatherpress](https://github.com/GatherPress/gatherpress) | GPL-2.0 |
-| [posthog-js](https://github.com/Cocvghuj/posthog-js) | [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | No license confirmed in retrieved metadata |
-| [undici](https://github.com/Cocvghuj/undici) | [nodejs/undici](https://github.com/nodejs/undici) | MIT |
-| [kubevirt](https://github.com/Cocvghuj/kubevirt) | [kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) | Apache-2.0 |
-| [freeradius-server](https://github.com/Cocvghuj/freeradius-server) | [FreeRADIUS/freeradius-server](https://github.com/FreeRADIUS/freeradius-server) | GPL-2.0 |
-| [DietPi](https://github.com/Cocvghuj/DietPi) | [MichaIng/DietPi](https://github.com/MichaIng/DietPi) | GPL-2.0 |
-| [AntennaPod](https://github.com/Cocvghuj/AntennaPod) | [AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod) | GPL-3.0 |
+| [ARTEX](https://github.com/TRTT-VOYAGE/ARTEX) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | AGPL-3.0 |
+| [Claude-BugHunter](https://github.com/TRTT-VOYAGE/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | MIT |
+| [superpowers](https://github.com/TRTT-VOYAGE/superpowers) | [obra/superpowers](https://github.com/obra/superpowers) | MIT |
+| [CLI-Anything](https://github.com/TRTT-VOYAGE/CLI-Anything) | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Apache-2.0 |
+| [minimind](https://github.com/TRTT-VOYAGE/minimind) | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Apache-2.0 |
+| [plugins](https://github.com/TRTT-VOYAGE/plugins) | [cursor/plugins](https://github.com/cursor/plugins) | Not declared in retrieved metadata |
+| [firecrawl](https://github.com/TRTT-VOYAGE/firecrawl) | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AGPL-3.0 |
+| [nginx](https://github.com/TRTT-VOYAGE/nginx) | [nginx/nginx](https://github.com/nginx/nginx) | BSD-2-Clause |
+| [openvino](https://github.com/TRTT-VOYAGE/openvino) | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | Apache-2.0 |
+| [diagram-design](https://github.com/TRTT-VOYAGE/diagram-design) | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | MIT |
+| [last30days-skill](https://github.com/TRTT-VOYAGE/last30days-skill) | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | MIT |
+| [stitch-skills](https://github.com/TRTT-VOYAGE/stitch-skills) | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 |
+| [app-store-compliance](https://github.com/TRTT-VOYAGE/app-store-compliance) | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | No license confirmed in retrieved metadata |
+| [opensre](https://github.com/TRTT-VOYAGE/opensre) | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | Apache-2.0 |
+| [AFFiNE](https://github.com/TRTT-VOYAGE/AFFiNE) | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | No license confirmed in retrieved metadata |
+| [Ghost-Downloader-3](https://github.com/TRTT-VOYAGE/Ghost-Downloader-3) | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | GPL-3.0 |
+| [autoclip](https://github.com/TRTT-VOYAGE/autoclip) | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | MIT |
+| [hallmark](https://github.com/TRTT-VOYAGE/hallmark) | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | MIT |
+| [security-audit-skill](https://github.com/TRTT-VOYAGE/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT |
+| [OpenMausBot](https://github.com/TRTT-VOYAGE/OpenMausBot) | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Apache-2.0 |
+| [t3code](https://github.com/TRTT-VOYAGE/t3code) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | MIT |
+| [skills](https://github.com/TRTT-VOYAGE/skills) | [anthropics/skills](https://github.com/anthropics/skills) | Not declared in retrieved metadata |
+| [claude-mem](https://github.com/TRTT-VOYAGE/claude-mem) | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Apache-2.0 |
+| [instagram-agent-skill](https://github.com/TRTT-VOYAGE/instagram-agent-skill) | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | MIT |
+| [plannotator](https://github.com/TRTT-VOYAGE/plannotator) | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | Apache-2.0 |
+| [dsh-our-free-model](https://github.com/TRTT-VOYAGE/dsh-our-free-model) | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | No license confirmed in retrieved metadata |
+| [DeepTutor](https://github.com/TRTT-VOYAGE/DeepTutor) | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Apache-2.0 |
+| [magpie](https://github.com/TRTT-VOYAGE/magpie) | [yetone/magpie](https://github.com/yetone/magpie) | MIT |
+| [impeccable](https://github.com/TRTT-VOYAGE/impeccable) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
+| [sherlock](https://github.com/TRTT-VOYAGE/sherlock) | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | MIT |
+| [agent-browser](https://github.com/TRTT-VOYAGE/agent-browser) | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 |
+| [framework](https://github.com/TRTT-VOYAGE/framework) | [laravel/framework](https://github.com/laravel/framework) | MIT |
+| [cluster-api](https://github.com/TRTT-VOYAGE/cluster-api) | [kubernetes-sigs/cluster-api](https://github.com/kubernetes-sigs/cluster-api) | Apache-2.0 |
+| [gatherpress](https://github.com/TRTT-VOYAGE/gatherpress) | [GatherPress/gatherpress](https://github.com/GatherPress/gatherpress) | GPL-2.0 |
+| [posthog-js](https://github.com/TRTT-VOYAGE/posthog-js) | [PostHog/posthog-js](https://github.com/PostHog/posthog-js) | No license confirmed in retrieved metadata |
+| [undici](https://github.com/TRTT-VOYAGE/undici) | [nodejs/undici](https://github.com/nodejs/undici) | MIT |
+| [kubevirt](https://github.com/TRTT-VOYAGE/kubevirt) | [kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) | Apache-2.0 |
+| [freeradius-server](https://github.com/TRTT-VOYAGE/freeradius-server) | [FreeRADIUS/freeradius-server](https://github.com/FreeRADIUS/freeradius-server) | GPL-2.0 |
+| [DietPi](https://github.com/TRTT-VOYAGE/DietPi) | [MichaIng/DietPi](https://github.com/MichaIng/DietPi) | GPL-2.0 |
+| [AntennaPod](https://github.com/TRTT-VOYAGE/AntennaPod) | [AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod) | GPL-3.0 |
 
 ### 9.3 README and About-page policy
 
@@ -194,17 +194,17 @@ These repositories are personal forks of third-party projects. Their upstream ow
 ## 10. Current review links — 2026-11-27
 
 ### TRTT Voyage documentation PRs
-- [Main TRTT app README and About/Contact/Privacy/Disclaimer pages — PR #140](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot/pull/140)
-- [Command center README — PR #33](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6/pull/33)
-- [MUSE Gift English README — PR #3](https://github.com/Cocvghuj/trtt-muse-gift/pull/3)
-- [MUSE Diary English README — PR #1](https://github.com/Cocvghuj/trttvoyage--muse-diary/pull/1)
-- [Rise From Ashes Studio README — PR #3](https://github.com/Cocvghuj/trtt-rise-from-ashes-studio/pull/3)
-- [TRTT MAGIC README — PR #1](https://github.com/Cocvghuj/Diamond-King-trttmagic.html/pull/1)
-- [Legacy fix repository README — PR #1](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot-fix/pull/1)
-- [Complete personal repository catalogue and append-only memory — PR #34](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6/pull/34)
+- [Main TRTT app README and About/Contact/Privacy/Disclaimer pages — PR #140](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot/pull/140)
+- [Command center README — PR #33](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/33)
+- [MUSE Gift English README — PR #3](https://github.com/TRTT-VOYAGE/trtt-muse-gift/pull/3)
+- [MUSE Diary English README — PR #1](https://github.com/TRTT-VOYAGE/trttvoyage--muse-diary/pull/1)
+- [Rise From Ashes Studio README — PR #3](https://github.com/TRTT-VOYAGE/trtt-rise-from-ashes-studio/pull/3)
+- [TRTT MAGIC README — PR #1](https://github.com/TRTT-VOYAGE/Diamond-King-trttmagic.html/pull/1)
+- [Legacy fix repository README — PR #1](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot-fix/pull/1)
+- [Complete personal repository catalogue and append-only memory — PR #34](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/34)
 
 ### Blogger theme
-- [TRTT Voyage Diamond Horizon theme candidate — PR #141](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot/pull/141)
+- [TRTT Voyage Diamond Horizon theme candidate — PR #141](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot/pull/141)
 - Candidate file: `TRTT-Voyage-Generation-2-ULTIMATE.xml`
 - Automated XML, TRTT tests, and build checks: PASS. Blogger preview/import: NOT TESTED.
 
@@ -216,8 +216,8 @@ These repositories are personal forks of third-party projects. Their upstream ow
 | Destination | Result | Notes |
 |---|---|---|
 | [TRTT Voyage](https://trttvoyage.com/) | PASS | Resolves to `https://www.trttvoyage.com/` and serves the live Blogger site. |
-| [GitHub profile](https://github.com/Cocvghuj) | PASS | Public profile resolves. |
-| [GitHub organization](https://github.com/Trttvoyage) | PASS | Public organization resolves. |
+| [GitHub profile](https://github.com/TRTT-VOYAGE) | PASS | Public profile resolves. |
+| [GitHub organization](https://github.com/TRTT-VOYAGE) | PASS | Public organization resolves. |
 | [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) | PASS | Link resolves; current channel title is “This Moment”, not TRTT Voyage. |
 | [Telegram Channel](https://t.me/trttnews24bd) | PASS | Link resolves; current username still contains the legacy `trttnews24bd` handle. |
 | [Facebook](https://www.facebook.com/profile.php?id=61595319351601) | PASS | Redirects to the public Abu Taher profile. |
@@ -228,7 +228,7 @@ These repositories are personal forks of third-party projects. Their upstream ow
 ### 11.2 Live Blogger pages and categories
 
 - Home page is live, but the current first page includes personal `My dairy` posts and legacy PageList/Profile widgets. The Diamond Horizon theme candidate hides personal diary cards and hides the old PageList/Profile widgets without deleting posts or profile data.
-- About, Privacy, and Disclaimer routes resolve but still contain previous TRTT News 24 BD content. English source replacements are in [PR #140](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot/pull/140); they are not live until the Owner installs them.
+- About, Privacy, and Disclaimer routes resolve but still contain previous TRTT News 24 BD content. English source replacements are in [PR #140](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot/pull/140); they are not live until the Owner installs them.
 - `/p/contact-us.html` currently returns 404. A new English Contact source is in PR #140; the theme does not link to it until the live Blogger page exists.
 - News label, Travel search, AI label, and Tools app routes were checked and returned content. The theme uses those existing non-empty destinations.
 
@@ -241,8 +241,8 @@ These repositories are personal forks of third-party projects. Their upstream ow
 
 ### 11.4 Current release gates
 
-- Main app README and public-page source: [PR #140](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot/pull/140) — OPEN, mergeable, CI PASS.
-- Diamond Horizon Blogger theme candidate: [PR #141](https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot/pull/141) — OPEN, mergeable, XML validator + TRTT tests + build PASS.
-- Full personal repository catalogue and append-only memory: [PR #34](https://github.com/Cocvghuj/trttvoyage-diamond-king-chatgpt-6/pull/34) — OPEN, mergeable.
+- Main app README and public-page source: [PR #140](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot/pull/140) — OPEN, mergeable, CI PASS.
+- Diamond Horizon Blogger theme candidate: [PR #141](https://github.com/TRTT-VOYAGE/ABU-TAHER-trtt-news-bot/pull/141) — OPEN, mergeable, XML validator + TRTT tests + build PASS.
+- Full personal repository catalogue and append-only memory: [PR #34](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/34) — OPEN, mergeable.
 - No Blogger live page update or theme import, no social-account update, no production deployment, no DNS/security change, and no secret operation has been performed.
 
