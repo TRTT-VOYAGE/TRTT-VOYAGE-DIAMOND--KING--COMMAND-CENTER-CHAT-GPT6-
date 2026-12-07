@@ -5,24 +5,23 @@ This repository contains public-safe operating documentation and reusable templa
 
 | Area | Purpose |
 |---|---|
-| `docs/` | Charter, workflow, architecture, and contribution guidance |
-| `templates/` | Reusable logs, change records, and test reports |
-| `examples/` | Sanitized examples only; never real credentials or private records |
+| `docs/` | Charter, workflow, architecture and contribution guidance |
+| `templates/` | Reusable logs, change records and test reports |
+| `examples/` | Sanitized examples only; never credentials or private records |
 | `releases/` | Public release notes and version summaries |
 
 ## Private operational vault
-The companion private repository is `Cocvghuj/trtt-diamond-king-private-vault`. It is intended for private project state, internal decision history, and recovery notes. Do not copy its private contents into this public repository.
+The companion private repository is [TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT). It is intended for private project state, internal decision history and recovery notes. Do not copy its private contents into this public repository.
 
 ## Product repositories
-TRTT Voyage application/theme source and other product code should remain in their designated project repositories. This handbook is not a substitute for the source-of-truth code repository.
+The canonical TRTT Voyage publishing source is [TRTT-VOYAGE/TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website). Other product code remains in its own verified source repository. This handbook is not a substitute for source-of-truth code.
 
 ## Repository hygiene
-- Keep the public repository free of secrets and private personal data.
-- Use feature branches for changes.
-- Link to a project only when the URL has been verified.
-- Keep a clear distinction between source code, documentation, backups, and release artifacts.
+- Use `TRTT-VOYAGE` as the canonical public GitHub owner/profile destination.
+- Use feature branches and pull requests.
+- Link to a project only when its current URL has been verified.
+- Keep source code, documentation, backups and release artifacts distinct.
+- Preserve old commit authorship and append-only historical records; add correction notes instead of rewriting history.
 
-
-## Connected six-repository portfolio
-
-The canonical routing index is [CONNECTED-REPOSITORY-REGISTRY.md](./CONNECTED-REPOSITORY-REGISTRY.md). It maps the six Owner-identified TRTT Voyage repositories, their distinct roles, verified GitHub metadata and safe inspection workflow. Each repository remains an independent source of truth; this Command Center stores the map and decision history, not duplicate copies of all project files.
+## Connected portfolio
+The [Connected Repository Registry](./CONNECTED-REPOSITORY-REGISTRY.md) is the routing index. Each repository remains an independent source of truth; this Command Center stores the map and decision history, not duplicate copies of all project files.
