@@ -2,7 +2,7 @@
 
 **Project:** DR-TRTT-OPS-001  
 **Owner:** Abu Taher  
-**Canonical hub:** [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6)  
+**Canonical hub:** [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)  
 **Status date:** 2026-11-27
 
 ## 1. Purpose and authority
@@ -19,10 +19,10 @@ The Owner's hypothetical USD 1,000,000 offer statement is preserved as a persona
 
 | System | Canonical role | Repository / endpoint | Current verified state |
 |---|---|---|---|
-| Diamond King Command Center | Main hub; project memory, decisions, cross-system index, architecture and recovery records | [GitHub repository](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) | GitHub connector access verified; current memory batch branch exists; this architecture change is pending PR/Owner merge |
-| TRTT newsbot | News/content workflow execution, website source, Blogger draft tooling | [GitHub repository](https://github.com/TRTT-VOYAGE/Cocvghuj-trtt-news-bot) | Repository and README inspected; no app-repository change authorized or made |
+| Diamond King Command Center | Main hub; project memory, decisions, cross-system index, architecture and recovery records | [GitHub repository](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | GitHub connector access verified; current memory batch branch exists; this architecture change is pending PR/Owner merge |
+| TRTT newsbot | News/content workflow execution, website source, Blogger draft tooling | [GitHub repository](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Repository and README inspected; no app-repository change authorized or made |
 | Affiliate Compass | Separate affiliate operations module; Travelpayouts-related organization and insights | [GitHub repository](https://github.com/TRTT-VOYAGE/trtt-voyage-affiliate-compass) | Public repository exists on main; size reported as 0 and README only was found; no implementation verified |
-| GitLab | Independent backup/mirror layer | [TRTT Voyage GitLab project](https://gitlab.com/trttnews24bd-group/Cocvghuj-trtt-news-bot) | Existing private project is the newsbot mirror; no dedicated command-center or Affiliate Compass GitLab project was found in the inspected search |
+| GitLab | Independent backup/mirror layer | Historical private TRTT Voyage project (project ID `88270725`; external slug retained in provider history) | Separate GitLab project; not the canonical GitHub repository or an active OS-AI routing target |
 | ChatGPT / Diamond King | AI collaborator interface to authorized tools and project context | This ChatGPT conversation + connected GitHub tools | Current connector access works; automatic bidirectional synchronization of ChatGPT conversational memory is NOT VERIFIED and must not be assumed |
 
 ## 3. Data ownership and flow
@@ -85,7 +85,7 @@ Recommended sequence:
 
 The active three-repository scope is now explicitly:
 
-1. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) — canonical coordination, memory and governance.
+1. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) — canonical coordination, memory and governance.
 2. [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) — Learning Universe, Idea Universe and curated learning records.
 3. [TRTT Voyage Travelpayout](https://github.com/TRTT-VOYAGE/Travelpayout) — travel partner catalog and outbound referral hub.
 
@@ -98,7 +98,7 @@ The Command Center owns the shared registry and project memory; each module owns
 
 The Diamond King source-level project bridge now includes four module repositories:
 
-1. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) — canonical coordination, memory, decisions and registry.
+1. [Diamond King Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) — canonical coordination, memory, decisions and registry.
 2. [Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) — Learning Universe, Idea Universe and curated learning records.
 3. [Travelpayout](https://github.com/TRTT-VOYAGE/Travelpayout) — travel partner catalog and outbound referral hub.
 4. [Amazon Picks](https://github.com/TRTT-VOYAGE/AMAZON) — six-item Owner-approved Amazon catalog, disclosure and referral UI.
