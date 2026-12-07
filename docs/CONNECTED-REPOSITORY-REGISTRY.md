@@ -26,7 +26,7 @@ All nine repository names, owner, default branch `main`, archive status and perm
 ## Historical-name migration policy
 
 - Canonical public GitHub owner/profile destination: `TRTT-VOYAGE`.
-- Historical repository path `TRTT-VOYAGE/Cocvghuj-trtt-news-bot` resolves by GitHub API to the same repository ID as `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`.
+- The canonical Publishing Website repository is `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website` (GitHub repository ID `1397728099`).
 - The historical command-center slug and private-vault slug also appear in older documents; replace active navigation links with the exact current repository names above.
 - Do not rewrite append-only memory, historical audit snapshots, old commit author metadata, upstream fork identities or old PR history. Add dated corrections where historical facts need context.
 - Do not change runtime hostnames, raw/CDN asset URLs, DNS, Vercel aliases, Blogger configuration or GitHub account login until the replacement is verified and approved.
