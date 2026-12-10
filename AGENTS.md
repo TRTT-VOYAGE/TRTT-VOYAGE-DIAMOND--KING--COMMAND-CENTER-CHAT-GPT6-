@@ -104,3 +104,16 @@ Public TRTT content must be in English, fact-checked, and transparent. Include `
 - The agent cannot change ChatGPT's active model. Do not claim that a design checkpoint changes the underlying model.
 - Current proposal records Trigger 13/220 as in progress and this governance task as Trigger 14/220; next design checkpoint follows completion of Trigger 15.
 - Canonical policy: [DIAMOND KING Trigger Governance](docs/DIAMOND-KING-TRIGGER-GOVERNANCE-001.md).
+
+
+## 12. Current Owner Rules — authoritative update (2026-12-09)
+
+Read `docs/OWNER-MEMORY-AND-GITHUB-RULES.md` before substantive work.
+
+- Abu Taher is the human Founder/Owner and final decision-maker. AI is a worker/assistant, not CEO, Owner, legal partner or independent approver.
+- **AI prepares PRs; Owner reviews and merges.** No AI merge, self-approval, branch deletion, force-push, release or deployment without separate explicit Owner authorization for that exact action.
+- **Trigger freeze: 100 total, T-0 through T-99 only.** This latest Owner directive supersedes conflicting historical target/count references in this file and older trigger documents, including references to 220. Preserve historical records; do not treat them as current instructions or silently rewrite them.
+- Use feature branches and scoped PRs; never push directly to main. Read back changed files and inspect full diff.
+- Keep memory append-only and non-sensitive. A repository link does not prove ChatGPT Memory/GitHub/GitLab sync, backup parity or restore readiness.
+- Free/no-cost by default. No paid trials or services without explicit approval.
+- Report PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER accurately.
