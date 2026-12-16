@@ -80,10 +80,6 @@ The Command Center README documents the intended governance boundary; it does no
 
 ---
 
-
-
----
-
 ## Progressive Autonomous GitOps Scaling
 
 <p align="center"><a href="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/Progressive%20Autonomous%20GitOps%20Scaling%20%E2%80%94%20Human-Governed%2C%20AI-Executed%2C%20GitHub-Verifi.jpeg"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/Progressive%20Autonomous%20GitOps%20Scaling%20%E2%80%94%20Human-Governed%2C%20AI-Executed%2C%20GitHub-Verifi.jpeg" alt="Progressive Autonomous GitOps Scaling — Human-Governed, AI-Executed, GitHub-Verified" width="100%" /></a></p>
