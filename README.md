@@ -500,6 +500,30 @@ The Command Center captures owner instructions and exposes workflow status. It r
 
 These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
 
+## Layered TRTT Voyage System Map
+
+**Layer 0 — Human Owner:** Abu Taher retains system ownership, final decisions, PR review and merge authority. AI prepares scoped work and evidence; it does not merge or deploy.
+
+**Layer 1 — Six operational hubs:**
+
+| Hub | Repository | Responsibility |
+|---|---|---|
+| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Owner authority, policy, privacy, security and evidence |
+| AI Factory / GitOps | [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Repository routing, quality gates, tests and PR preparation |
+| CRM Product | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM product runtime, customer workflows and data contracts |
+| Publishing | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |
+| Blogger Theme | [Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger theme source, design system and presentation assets |
+| Registry / Discovery | [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
+
+**Layer 2 — Repository fleet:** each repository owns a distinct responsibility and remains independently versioned. The OS-AI source proposal records a dated snapshot of 104 non-fork repository records, including 89 public records; private repository identifiers and metadata are excluded. This is a snapshot, not a live counter.
+
+**Layer 3 — Governed delivery:** Human Idea → AI Code → Feature Branch → Tests & Read-back → Pull Request → Abu Taher Review → Owner Merge → Deploy (separately authorized) → GitHub Evidence.
+
+**Mandatory routing rule:** before work in any repository, identify its hub, inspect its local instructions and current state, confirm responsibility and dependencies from evidence, check for existing PRs, and stay within the explicitly approved scope. If ownership, scope or dependency is unclear, stop and ask. Repository links and README references are navigation only—not API, database, workflow, deployment or runtime integration.
+
+**Canonical source proposal:** [DR-DK OS-AI layered system map PR #596](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/596) — currently open and awaiting Owner review. The full canonical map is not yet merged into the OS-AI default branch.
+
+
 ---
 
 ## Six-Hub README Image Gallery
