@@ -96,6 +96,20 @@ The Command Center uses this progression as an execution-governance reference: p
 
 **Status boundary:** this artwork and README description document the operating model. They do not prove that autonomous multi-repository orchestration is implemented, enabled or running.
 
+## Governed Workflow Map
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/Flow.jpeg" alt="DR-DK SOVEREIGN AI OS — Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Canonical workflow artwork · Source: DR-DK SOVEREIGN AI OS / Flow.jpeg</sub>
+
+</div>
+
+The flowchart is a shared operating reference for Owner-led intake, scoped AI execution, GitHub evidence, Owner review/merge and post-merge verification. It documents the intended process; it does not assert that every automation or runtime is active.
+
 ## Command Center at a Glance
 
 | Area | What belongs here |
