@@ -80,6 +80,16 @@ The Command Center README documents the intended governance boundary; it does no
 
 ---
 
+## Progressive Autonomous GitOps Scaling
+
+<p align="center"><a href="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/Progressive%20Autonomous%20GitOps%20Scaling%20%E2%80%94%20Human-Governed%2C%20AI-Executed%2C%20GitHub-Verifi.jpeg"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/main/Progressive%20Autonomous%20GitOps%20Scaling%20%E2%80%94%20Human-Governed%2C%20AI-Executed%2C%20GitHub-Verifi.jpeg" alt="Progressive Autonomous GitOps Scaling — Human-Governed, AI-Executed, GitHub-Verified" width="100%" /></a></p>
+
+**HUMAN-GOVERNED · AI-EXECUTED · GITHUB-VERIFIED**
+
+The Command Center uses this progression as an execution-governance reference: prove one bounded task first, then coordinate small batches, and expand only when dependencies, permissions, checks, failure handling and evidence are reliable. The human Owner retains approval authority; GitHub branches, commits, pull requests and verification records provide the audit trail.
+
+**Status boundary:** this artwork and README description document the operating model. They do not prove that autonomous multi-repository orchestration is implemented, enabled or running.
+
 ## Command Center at a Glance
 
 | Area | What belongs here |
