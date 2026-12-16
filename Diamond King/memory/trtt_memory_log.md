@@ -4735,3 +4735,18 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Boundaries:** no main-branch write, merge, force-push, branch deletion, release, deployment or publication.
 - **Next Owner action:** review the PR diff and merge only if satisfied.
 - **Marker:** `command-center-human-governed-artwork-20261216`.
+
+
+### 2026-12-16 — Owner-approved layered system map placement
+
+- Owner instruction: “Approved command center” / “তো বসাও” — scoped approval to place the layered TRTT Voyage System Map in the Command Center.
+- Repository: TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-.
+- Scope: add a concise Layer 0–3 system map and repository-routing rule to README.md; append this record and matching HTML trace.
+- Canonical source: DR-DK SOVEREIGN AI OS PR #596 (911ab8ab7899fa0d97935ddd041ac73b4cb25a11), OPEN and awaiting Owner review at time of placement.
+- Content: Owner authority; six hub responsibilities; dated 104-record / 89-public repository snapshot; governed delivery path; repository boundary and routing instructions.
+- PASS: source PR metadata inspected; Command Center governance files inspected; change prepared on existing feature branch; no default-branch write.
+- NOT TESTED: GitHub rendered Markdown, external link resolution, CI/final-head workflows, live integration or deployment.
+- GitLab mirror: BLOCKED / NOT VERIFIED — no dedicated Command Center GitLab target identified.
+- Safety: no merge, branch deletion, force-push, release, deployment or publication.
+- Next Owner action: review the combined PR diff and merge only if satisfied.
+- Marker: command-center-layered-system-map-20261216.
