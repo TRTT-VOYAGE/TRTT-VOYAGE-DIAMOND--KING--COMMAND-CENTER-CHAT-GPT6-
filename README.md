@@ -22,6 +22,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified — Owner-provided artwork" width="100%" />
+
+</div>
+
 
 <div align="center">
 
@@ -89,6 +95,20 @@ The Command Center README documents the intended governance boundary; it does no
 The Command Center uses this progression as an execution-governance reference: prove one bounded task first, then coordinate small batches, and expand only when dependencies, permissions, checks, failure handling and evidence are reliable. The human Owner retains approval authority; GitHub branches, commits, pull requests and verification records provide the audit trail.
 
 **Status boundary:** this artwork and README description document the operating model. They do not prove that autonomous multi-repository orchestration is implemented, enabled or running.
+
+## Governed Workflow Map
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/Flow.jpeg" alt="DR-DK SOVEREIGN AI OS — Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Canonical workflow artwork · Source: DR-DK SOVEREIGN AI OS / Flow.jpeg</sub>
+
+</div>
+
+The flowchart is a shared operating reference for Owner-led intake, scoped AI execution, GitHub evidence, Owner review/merge and post-merge verification. It documents the intended process; it does not assert that every automation or runtime is active.
 
 ## Command Center at a Glance
 
@@ -494,6 +514,30 @@ The Command Center captures owner instructions and exposes workflow status. It r
 
 These links provide portfolio navigation only. They do not, by themselves, prove a runtime integration, data flow, deployment or automated connection. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
 
+## Layered TRTT Voyage System Map
+
+**Layer 0 — Human Owner:** Abu Taher retains system ownership, final decisions, PR review and merge authority. AI prepares scoped work and evidence; it does not merge or deploy.
+
+**Layer 1 — Six operational hubs:**
+
+| Hub | Repository | Responsibility |
+|---|---|---|
+| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Owner authority, policy, privacy, security and evidence |
+| AI Factory / GitOps | [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Repository routing, quality gates, tests and PR preparation |
+| CRM Product | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM product runtime, customer workflows and data contracts |
+| Publishing | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |
+| Blogger Theme | [Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger theme source, design system and presentation assets |
+| Registry / Discovery | [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue, discovery and verified status links |
+
+**Layer 2 — Repository fleet:** each repository owns a distinct responsibility and remains independently versioned. The OS-AI source proposal records a dated snapshot of 104 non-fork repository records, including 89 public records; private repository identifiers and metadata are excluded. This is a snapshot, not a live counter.
+
+**Layer 3 — Governed delivery:** Human Idea → AI Code → Feature Branch → Tests & Read-back → Pull Request → Abu Taher Review → Owner Merge → Deploy (separately authorized) → GitHub Evidence.
+
+**Mandatory routing rule:** before work in any repository, identify its hub, inspect its local instructions and current state, confirm responsibility and dependencies from evidence, check for existing PRs, and stay within the explicitly approved scope. If ownership, scope or dependency is unclear, stop and ask. Repository links and README references are navigation only—not API, database, workflow, deployment or runtime integration.
+
+**Canonical source proposal:** [DR-DK OS-AI layered system map PR #596](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/596) — currently open and awaiting Owner review. The full canonical map is not yet merged into the OS-AI default branch.
+
+
 ---
 
 ## Six-Hub README Image Gallery
@@ -516,3 +560,10 @@ Each image is the official visual asset used by that hub's own README. Select an
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Repository System Map
+
+![DIAMOND KING COMMAND CENTER system map](assets/diagrams/command-center.svg)
+
+This repository-specific diagram summarizes intended responsibilities and governance boundaries. It is conceptual documentation only; it does not claim that external integrations, security controls, tests, or production deployment are live or verified.
