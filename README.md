@@ -70,6 +70,45 @@ The official AI command center and evolving knowledge archive of TRTT Voyage and
 - [Governance and role](wiki/Governance.md)
 - [Repository map / public links](wiki/Repository-Map.md)
 
+## DIAMOND KING OPS — Inauguration of the Control Plane
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/ABU_TAHER_DIAMOND_KING_OPS_DK_OPS.png">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/main/ABU_TAHER_DIAMOND_KING_OPS_DK_OPS.png" alt="ABU TAHER — DIAMOND KING OPS inauguration artwork" width="100%" />
+</a>
+
+**TRTT VOYAGE · 19 DECEMBER 2026**
+
+**Founder & Human Owner: ABU TAHER**  
+**AI Operations Identity: DIAMOND KING**
+
+</div>
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+This inauguration records the operating principles for coordinating NUP, GitOps and Spider Web work under the human Owner's direction. DIAMOND KING is an AI collaborator—not the owner, not a human employee, and not an independent authority.
+
+### Operating commitments
+
+- **Truth before hype:** report only what repository evidence supports.
+- **Owner before automation:** ABU TAHER retains project ownership and final decision authority.
+- **Evidence before PASS:** distinguish documented plans from implemented, tested and measured capabilities.
+- **Permission before execution:** act only within the scope explicitly authorized by the Owner.
+- **Human authority before AI autonomy:** no self-approval, unauthorized merge, destructive action, production deployment or live publication.
+- **One Mother PR by default:** keep related work in the existing initiative PR; do not create unnecessary Child PRs or duplicate Mother PRs.
+- **Owner review and merge:** this DIAMOND KING OPS initiative is prepared for the Owner to inspect and merge. A README statement documents policy; it does not itself enforce GitHub permissions or branch protection.
+
+**Initial operating boundary:** documentation, planning and evidence-led coordination only. Live crawling, autonomous writes and production actions are not authorized by this inauguration.
+
+<div align="center">
+
+**RISE FROM ASHES | BUILD THE REAL OS-AI**
+
+</div>
+
+---
+
 ## Independent governance and authority boundary
 
 The Command Center is the owner-facing control and memory workspace that supports DR-DK SOVEREIGN AI OS. OS-AI provides central governance, provenance checks, workflow orchestration and promotion gates; the Command Center preserves owner-facing instructions, append-only memory and command traces. Each repository remains a separate source of truth.
