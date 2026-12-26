@@ -57,3 +57,13 @@ The verified parent chain recorded in PR bodies is #726 → #728 → #731 → #7
 ## Next update
 
 Append or revise the relevant PR row only after a fresh GitHub read. Preserve prior verification timestamps and note state changes rather than silently rewriting history.
+
+
+## Command Center delivery record
+
+- This central ledger was delivered through [Command Center PR #386](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/386).
+- Initial PR snapshot: OPEN · DRAFT · unmerged; base main; branch feature/central-pr-ledger-20261226; three files changed.
+- Initial PR head at creation: ab06e950aab5d348f44ae0aeae59e142c2bc13bd.
+- The PR metadata and current head are the live source for its latest status. This row records the creation event and is not a substitute for refreshing GitHub.
+- Initial workflow dispatch on the creation head: Command Center metadata adapter validation RUNNING/QUEUED, CodeQL Security Analysis RUNNING/QUEUED, Documentation Build RUNNING/QUEUED. No check was PASS at that snapshot.
+- Read-back of the ledger, memory log, and HTML trace succeeded on the feature branch before PR creation.
