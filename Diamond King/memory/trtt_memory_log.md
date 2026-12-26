@@ -4777,3 +4777,21 @@ j## T-33 — Nine-repository SaaS portfolio architecture — 2026-12-05
 - **Safety:** no main-branch write, merge, self-approval, force-push, branch deletion, secret access, Blogger operation, Telegram delivery, GitLab sync, deployment, DNS change or production mutation.
 - **Next Owner action:** review and merge each Child PR only under its own repository's review and required-check policy.
 - **Marker:** `spider-web-child-pr-pair-20261221`.
+
+
+## 2026-12-26 — Central PR Ledger initialised
+
+- **Owner instruction:** “তৈরি করো” — create the central Draft PR / registry for one-place PR accounting.
+- **Named task:** CENTRAL PR LEDGER INITIALIZATION. No sequential trigger number assigned; no loop number or parent claimed.
+- **Canonical repository:** TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-; default branch main.
+- **Branch:** feature/central-pr-ledger-20261226.
+- **New ledger:** docs/CENTRAL-PR-LEDGER.md.
+- **Initial source sample:** TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE PRs #726, #728, #731, #740, #741, read directly from GitHub metadata and their pull_request workflow runs.
+- **Verified state exception:** #728 is OPEN, merged=false, draft=false, while #731 is merged and names #728 as its parent. This discrepancy is explicitly recorded; no claim of a fully clean merged lineage is made.
+- **Actions evidence:** successful runs and skipped runs are linked individually. SKIPPED is not PASS.
+- **Command Center baseline:** open PR query returned 0 at initialisation. Historical Command Center PR inventory and other repositories are not yet exhaustively imported.
+- **Safety:** Draft PR only; no Ready transition, merge, main-branch write, branch deletion, force-push, deployment, publication, permission change, or repository connection.
+- **Limitations:** this is a manually maintained evidence register, not automatic cross-repository synchronisation. No claim that 438 repositories are connected.
+- **Checks:** new file and append-only memory/HTML read-back to be verified before reporting; CI status to be checked on the resulting PR head.
+- **Next Owner action:** inspect the Draft PR and its exact diff; decide separately whether it should be marked Ready or merged.
+- **Marker:** central-pr-ledger-initial-20261226
