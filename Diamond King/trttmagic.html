@@ -2956,3 +2956,36 @@ Marker: open-pr-audit-merge-readiness-20261130
 </ul>
 <p><strong>Marker:</strong> <code>spider-web-child-pr-pair-20261221</code></p>
 </section>
+
+
+<section id="central-pr-ledger-initial-20261226" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-26 — Central PR Ledger initialised</h2>
+<ul>
+<li><strong>Owner instruction:</strong> “তৈরি করো” — create a central Draft PR / registry for one-place PR accounting.</li>
+<li><strong>Task:</strong> CENTRAL PR LEDGER INITIALIZATION; no sequential trigger number, Loop number, or parent claimed.</li>
+<li><strong>Repository:</strong> TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-; branch feature/central-pr-ledger-20261226.</li>
+<li><strong>New ledger:</strong> docs/CENTRAL-PR-LEDGER.md.</li>
+<li><strong>Seed records:</strong> Loop PRs #726, #728, #731, #740, #741 in TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE; metadata and Actions runs read directly from GitHub.</li>
+<li><strong>Lineage exception:</strong> #728 currently reports OPEN, merged=false, draft=false, while merged descendant #731 records #728 as its parent. The ledger flags this for reconciliation.</li>
+<li><strong>Check vocabulary:</strong> PASS and SKIPPED are distinguished; skipped runs are never counted as passes.</li>
+<li><strong>Coverage:</strong> partial initial baseline only. Command Center open PR query returned 0; historical PRs and other repositories are not exhaustively imported.</li>
+<li><strong>Safety:</strong> Draft only; no Ready transition, merge, main write, deployment, publication, permissions change or repository connection.</li>
+<li><strong>Truth boundary:</strong> ledger is manually maintained, not automatic cross-repository synchronisation; 438 repositories are not claimed connected.</li>
+<li><strong>Next Owner action:</strong> inspect the Draft PR and exact diff; separately decide Ready/merge.</li>
+</ul>
+<p><strong>Marker:</strong> central-pr-ledger-initial-20261226</p>
+</section>
+
+
+<section id="central-pr-ledger-pr-386-20261226" data-project="DR-TRTT-OPS-001">
+<h2>2026-12-26 — Central PR Ledger PR creation receipt</h2>
+<ul>
+<li><strong>Pull request:</strong> <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/pull/386">#386 — docs: establish central PR ledger</a>.</li>
+<li><strong>State:</strong> OPEN, DRAFT, unmerged; base main; branch feature/central-pr-ledger-20261226; mergeable=true at read-back.</li>
+<li><strong>Initial head:</strong> <code>ab06e950aab5d348f44ae0aeae59e142c2bc13bd</code>.</li>
+<li><strong>Files:</strong> 3 — central PR ledger, append-only memory log, HTML trace; 96 additions and 0 deletions at creation.</li>
+<li><strong>Checks at initial dispatch:</strong> metadata adapter validation, CodeQL Security Analysis and Documentation Build were QUEUED; none was PASS at that snapshot.</li>
+<li><strong>Safety:</strong> Draft remains Draft; no Ready transition, merge, deployment or publication.</li>
+</ul>
+<p><strong>Marker:</strong> central-pr-ledger-pr-386-20261226</p>
+</section>
